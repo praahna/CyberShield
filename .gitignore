@@ -1,0 +1,50 @@
+# Python & Backend
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+!backend/.env.example
+backend/.env
+*.pem
+*.key
+*.crt
+certs/
+.pytest_cache/
+htmlcov/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary media, recordings, uploads & cached ML/OCR models
+tmp/
+uploads/
+backend/uploads/
+*.tmp
+*.wav
+*.mp3
+*.m4a
+*.ogg
+.cache/
+backend/.cache/
+backend/tessdata/
+/models/
+backend/models/
+*.tsbuildinfo

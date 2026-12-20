@@ -1,0 +1,1202 @@
+[
+  {
+    "question_key": "prac_01",
+    "question_bank": "practice",
+    "category": "Phishing",
+    "difficulty": "beginner",
+    "correct_answer": 1,
+    "en": {
+      "category": "Phishing",
+      "question": "What is 'smishing' in cybersecurity?",
+      "options": [
+        "Updating smartphone apps automatically",
+        "Phishing attacks carried out through deceptive SMS text messages",
+        "Encrypting photos on a memory card",
+        "Blocking unknown callers in settings"
+      ],
+      "explanation": "Smishing combines 'SMS' and 'phishing' — attackers send fake bank, courier, or reward texts to steal credentials."
+    },
+    "kn": {
+      "category": "ಫಿಶಿಂಗ್",
+      "question": "ಸೈಬರ್ ಸುರಕ್ಷತೆಯಲ್ಲಿ 'ಸ್ಮಿಶಿಂಗ್' (Smishing) ಎಂದರೇನು?",
+      "options": [
+        "ಸ್ಮಾರ್ಟ್‌ಫೋನ್ ಆ್ಯಪ್‌ಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಅಪ್‌ಡೇಟ್ ಮಾಡುವುದು",
+        "ಮೋಸದ SMS ಪಠ್ಯ ಸಂದೇಶಗಳ ಮೂಲಕ ನಡೆಸುವ ಫಿಶಿಂಗ್ ದಾಳಿ",
+        "ಮೆಮೊರಿ ಕಾರ್ಡ್‌ನಲ್ಲಿ ಫೋಟೋಗಳನ್ನು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡುವುದು",
+        "ಸೆಟ್ಟಿಂಗ್ಸ್‌ನಲ್ಲಿ ಅಪರಿಚಿತ ಕರೆಗಳನ್ನು ಬ್ಲಾಕ್ ಮಾಡುವುದು"
+      ],
+      "explanation": "ಸ್ಮಿಶಿಂಗ್ ಎಂದರೆ SMS ಮೂಲಕ ನಡೆಸುವ ಫಿಶಿಂಗ್ ವಂಚನೆ."
+    },
+    "hi": {
+      "category": "फ़िशिंग",
+      "question": "साइबर सुरक्षा में 'स्मिशिंग' (Smishing) क्या है?",
+      "options": [
+        "स्मार्टफोन ऐप को अपने आप अपडेट करना",
+        "धोखेबाज़ SMS संदेशों के ज़रिए किया जाने वाला फ़िशिंग हमला",
+        "मेमोरी कार्ड में फोटो एन्क्रिप्ट करना",
+        "सेटिंग्स में अनजान कॉल ब्लॉक करना"
+      ],
+      "explanation": "स्मिशिंग का मतलब SMS और फ़िशिंग का मेल है — इसमें नकली टेक्स्ट संदेश से जानकारी चुराई जाती है।"
+    }
+  },
+  {
+    "question_key": "prac_02",
+    "question_bank": "practice",
+    "category": "OTP Fraud",
+    "difficulty": "beginner",
+    "correct_answer": 2,
+    "en": {
+      "category": "OTP Fraud",
+      "question": "What does the acronym OTP stand for and why is it sensitive?",
+      "options": [
+        "Online Transfer Policy — it lists branch timings",
+        "Official Telecom Permit — it improves signal strength",
+        "One-Time Password — it approves logins, resets, or bank debits",
+        "Open Token Protocol — it shares public contacts"
+      ],
+      "explanation": "An OTP works as a temporary authorization key; anyone who gets it can approve actions as you."
+    },
+    "kn": {
+      "category": "OTP ವಂಚನೆ",
+      "question": "OTP ಎಂದರೇನು ಮತ್ತು ಅದು ಏಕೆ ಸೂಕ್ಷ್ಮವಾಗಿದೆ?",
+      "options": [
+        "Online Transfer Policy — ಶಾಖೆಯ ಸಮಯ ತೋರಿಸುತ್ತದೆ",
+        "Official Telecom Permit — ಸಿಗ್ನಲ್ ಸುಧಾರಿಸುತ್ತದೆ",
+        "One-Time Password — ಲಾಗಿನ್, ರೀಸೆಟ್ ಅಥವಾ ಬ್ಯಾಂಕ್ ಪಾವತಿಯನ್ನು ಅನುಮೋದಿಸುತ್ತದೆ",
+        "Open Token Protocol — ಸಾರ್ವಜನಿಕ ಸಂಪರ್ಕ ಹಂಚುತ್ತದೆ"
+      ],
+      "explanation": "OTP ತಾತ್ಕಾಲಿಕ ದೃಢೀಕರಣ ಕೀಲಿಯಾಗಿದೆ; ಅದನ್ನು ಪಡೆದವರು ನಿಮ್ಮ ಹೆಸರಿನಲ್ಲಿ ವಹಿವಾಟು ನಡೆಸಬಹುದು."
+    },
+    "hi": {
+      "category": "OTP धोखाधड़ी",
+      "question": "OTP का पूरा नाम क्या है और यह संवेदनशील क्यों है?",
+      "options": [
+        "Online Transfer Policy — यह शाखा का समय बताता है",
+        "Official Telecom Permit — यह सिग्नल बढ़ाता है",
+        "One-Time Password — यह लॉगिन, रीसेट या बैंक डेबिट को मंज़ूरी देता है",
+        "Open Token Protocol — यह सार्वजनिक कॉन्टैक्ट साझा करता है"
+      ],
+      "explanation": "OTP एक अस्थायी अनुमति कोड है; जिसे यह मिल जाए वह आपके नाम पर लेनदेन या लॉगिन कर सकता है।"
+    }
+  },
+  {
+    "question_key": "prac_03",
+    "question_bank": "practice",
+    "category": "Malicious Applications",
+    "difficulty": "beginner",
+    "correct_answer": 0,
+    "en": {
+      "category": "Malicious Applications",
+      "question": "Which built-in Android security tool scans apps for harmful behavior and should always stay turned ON?",
+      "options": [
+        "Google Play Protect",
+        "Screen Brightness Slider",
+        "Airplane Mode Timer",
+        "Bluetooth Sharing"
+      ],
+      "explanation": "Play Protect continuously checks installed apps against known malware threats."
+    },
+    "kn": {
+      "category": "ಅಪಾಯಕಾರಿ ಆ್ಯಪ್‌ಗಳು",
+      "question": "ಅಪಾಯಕಾರಿ ಆ್ಯಪ್‌ಗಳನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡುವ ಮತ್ತು ಯಾವಾಗಲೂ ಆನ್ ಇಡಬೇಕಾದ Android ಭದ್ರತಾ ಸಾಧನ ಯಾವುದು?",
+      "options": [
+        "Google Play Protect",
+        "ಸ್ಕ್ರೀನ್ ಬ್ರೈಟ್‌ನೆಸ್ ಸ್ಲೈಡರ್",
+        "ಏರ್‌ಪ್ಲೇನ್ ಮೋಡ್ ಟೈಮರ್",
+        "ಬ್ಲೂಟೂತ್ ಶೇರಿಂಗ್"
+      ],
+      "explanation": "Play Protect ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿನ ಆ್ಯಪ್‌ಗಳನ್ನು ಅಪಾಯಕಾರಿ ವರ್ತನೆಗಾಗಿ ನಿರಂತರವಾಗಿ ಪರಿಶೀಲಿಸುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "खतरनाक ऐप्स",
+      "question": "Android में खतरनाक ऐप्स को स्कैन करने वाला कौन-सा बिल्ट-इन सुरक्षा टूल हमेशा चालू रखना चाहिए?",
+      "options": [
+        "Google Play Protect",
+        "स्क्रीन ब्राइटनेस स्लाइडर",
+        "एयरप्लेन मोड टाइमर",
+        "ब्लूटूथ शेयरिंग"
+      ],
+      "explanation": "Google Play Protect इंस्टॉल किए गए ऐप्स को लगातार मालवेयर खतरों के लिए जांचता है।"
+    }
+  },
+  {
+    "question_key": "prac_04",
+    "question_bank": "practice",
+    "category": "UPI and QR Scams",
+    "difficulty": "beginner",
+    "correct_answer": 3,
+    "en": {
+      "category": "UPI and QR Scams",
+      "question": "Before typing your UPI PIN in a payment app, what two details should you ALWAYS double-check on screen?",
+      "options": [
+        "Wallpaper color and ringtone volume",
+        "Phone storage and camera resolution",
+        "Battery icon and Bluetooth name",
+        "The exact recipient name and payment amount"
+      ],
+      "explanation": "Verifying the recipient name and exact amount prevents mistaken or deceptive transfers."
+    },
+    "kn": {
+      "category": "UPI ಮತ್ತು QR ವಂಚನೆಗಳು",
+      "question": "ಪೇಮೆಂಟ್ ಆ್ಯಪ್‌ನಲ್ಲಿ UPI ಪಿನ್ ಹಾಕುವ ಮೊದಲು ಸ್ಕ್ರೀನ್ ಮೇಲೆ ಯಾವ ಎರಡು ವಿವರಗಳನ್ನು ಯಾವಾಗಲೂ ಪರಿಶೀಲಿಸಬೇಕು?",
+      "options": [
+        "ವಾಲ್‌ಪೇಪರ್ ಬಣ್ಣ ಮತ್ತು ರಿಂಗ್‌ಟೋನ್",
+        "ಫೋನ್ ಸ್ಟೋರೇಜ್ ಮತ್ತು ಕ್ಯಾಮೆರಾ ರೆಸಲ್ಯೂಶನ್",
+        "ಬ್ಯಾಟರಿ ಐಕಾನ್ ಮತ್ತು ಬ್ಲೂಟೂತ್ ಹೆಸರು",
+        "ಸ್ವೀಕರಿಸುವವರ ನಿಖರ ಹೆಸರು ಮತ್ತು ಪಾವತಿ ಮೊತ್ತ"
+      ],
+      "explanation": "ಹೆಸರು ಮತ್ತು ಮೊತ್ತ ಪರಿಶೀಲಿಸುವುದರಿಂದ ತಪ್ಪಾದ ಅಥವಾ ಮೋಸದ ಪಾವತಿಗಳನ್ನು ತಡೆಯಬಹುದು."
+    },
+    "hi": {
+      "category": "UPI और QR स्कैम",
+      "question": "भुगतान ऐप में UPI पिन डालने से पहले स्क्रीन पर कौन-सी दो बातें हमेशा दोबारा जांचनी चाहिए?",
+      "options": [
+        "वॉलपेपर रंग और रिंगटोन आवाज़",
+        "फोन स्टोरेज और कैमरा क्वालिटी",
+        "बैटरी आइकन और ब्लूटूथ नाम",
+        "प्राप्तकर्ता का सही नाम और भुगतान की सटीक राशि"
+      ],
+      "explanation": "प्राप्तकर्ता का नाम और राशि जांचने से गलत या धोखाधड़ी वाले लेनदेन से बचाव होता है।"
+    }
+  },
+  {
+    "question_key": "prac_05",
+    "question_bank": "practice",
+    "category": "Digital Arrest",
+    "difficulty": "beginner",
+    "correct_answer": 1,
+    "en": {
+      "category": "Digital Arrest",
+      "question": "If a fake customs caller says a parcel seized under your Aadhaar needs a 'security deposit' to avoid arrest, what should you remember?",
+      "options": [
+        "Pay the deposit quickly and ask for a receipt later",
+        "No court, police, CBI, or RBI asks citizens to transfer money to prove innocence",
+        "Keep the video call recording secret from everyone",
+        "Send your PAN card photo so they reduce the fine"
+      ],
+      "explanation": "Money demands tied to fake legal threats are always extortion scams."
+    },
+    "kn": {
+      "category": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್",
+      "question": "ನಕಲಿ ಕಸ್ಟಮ್ಸ್ ಕಾಲರ್ ಬಂಧನ ತಪ್ಪಿಸಲು 'ಭದ್ರತಾ ಠೇವಣಿ' ಕೇಳಿದರೆ ನೀವು ಏನು ನೆನಪಿಡಬೇಕು?",
+      "options": [
+        "ಬೇಗ ಠೇವಣಿ ಪಾವತಿಸಿ ನಂತರ ರಸೀದಿ ಕೇಳುವುದು",
+        "ಯಾವುದೇ ನ್ಯಾಯಾಲಯ, ಪೊಲೀಸ್, CBI ಅಥವಾ RBI ನಿರಪರಾಧಿ ಎಂದು ಸಾಬೀತುಪಡಿಸಲು ಹಣ ಕೇಳುವುದಿಲ್ಲ",
+        "ವಿಡಿಯೋ ಕಾಲ್ ಅನ್ನು ಎಲ್ಲರಿಂದ ರಹಸ್ಯವಾಗಿಡುವುದು",
+        "ದಂಡ ಕಡಿಮೆ ಮಾಡಲು PAN ಕಾರ್ಡ್ ಫೋಟೋ ಕಳುಹಿಸುವುದು"
+      ],
+      "explanation": "ನಕಲಿ ಕಾನೂನು ಬೆದರಿಕೆಗಳೊಂದಿಗೆ ಹಣ ಕೇಳುವುದು ಯಾವಾಗಲೂ ಸುಲಿಗೆ ವಂಚನೆಯಾಗಿದೆ."
+    },
+    "hi": {
+      "category": "डिजिटल अरेस्ट",
+      "question": "यदि नकली कस्टम कॉलर गिरफ्तारी से बचने के लिए 'सिक्योरिटी डिपॉज़िट' मांगे, तो आपको क्या याद रखना चाहिए?",
+      "options": [
+        "जल्दी पैसे भेज दें और बाद में रसीद मांग लें",
+        "कोई भी अदालत, पुलिस, CBI या RBI निर्दोष साबित करने के लिए पैसे ट्रांसफर करने को नहीं कहती",
+        "वीडियो कॉल को सबसे छुपाकर रखें",
+        "जुर्माना कम कराने के लिए PAN कार्ड भेज दें"
+      ],
+      "explanation": "नकली कानूनी धमकियों के साथ पैसे की मांग हमेशा वसूली स्कैम होती है।"
+    }
+  },
+  {
+    "question_key": "prac_06",
+    "question_bank": "practice",
+    "category": "Fake Internships",
+    "difficulty": "beginner",
+    "correct_answer": 2,
+    "en": {
+      "category": "Fake Internships",
+      "question": "Which email detail suggests a job or internship offer letter might be fake?",
+      "options": [
+        "Sent from the company's verified corporate domain after an interview",
+        "Includes clear project responsibilities and supervisor name",
+        "Sent from a free personal email address demanding an urgent security deposit with no interview",
+        "States explicitly that no registration fees are charged"
+      ],
+      "explanation": "Skipping interviews, using generic email addresses, and asking for upfront fees strongly indicate recruitment fraud."
+    },
+    "kn": {
+      "category": "ನಕಲಿ ಇಂಟರ್ನ್‌ಶಿಪ್‌ಗಳು",
+      "question": "ಯಾವ ಇಮೇಲ್ ವಿವರವು ಉದ್ಯೋಗ ಅಥವಾ ಇಂಟರ್ನ್‌ಶಿಪ್ ಆಫರ್ ನಕಲಿಯಾಗಿರಬಹುದು ಎಂದು ಸೂಚಿಸುತ್ತದೆ?",
+      "options": [
+        "ಸಂದರ್ಶನದ ನಂತರ ಕಂಪನಿಯ ಅಧಿಕೃತ ಡೊಮೇನ್ ಇಮೇಲ್‌ನಿಂದ ಬಂದಿರುವುದು",
+        "ಸ್ಪಷ್ಟ ಯೋಜನೆಯ ಜವಾಬ್ದಾರಿ ಮತ್ತು ಮೇಲ್ವಿಚಾರಕರ ಹೆಸರು ಇರುವುದು",
+        "ಸಂದರ್ಶನವಿಲ್ಲದೆ ಉಚಿತ ವೈಯಕ್ತಿಕ ಇಮೇಲ್‌ನಿಂದ ತುರ್ತು ಭದ್ರತಾ ಠೇವಣಿ ಕೇಳುವುದು",
+        "ಯಾವುದೇ ನೋಂದಣಿ ಶುಲ್ಕವಿಲ್ಲ ಎಂದು ಸ್ಪಷ್ಟವಾಗಿ ತಿಳಿಸಿರುವುದು"
+      ],
+      "explanation": "ಸಂದರ್ಶನವಿಲ್ಲದೆ ವೈಯಕ್ತಿಕ ಇಮೇಲ್‌ನಿಂದ ಮುಂಗಡ ಶುಲ್ಕ ಕೇಳುವುದು ನಕಲಿ ನೇಮಕಾತಿಯ ಬಲವಾದ ಚಿಹ್ನೆ."
+    },
+    "hi": {
+      "category": "नकली इंटर्नशिप",
+      "question": "कौन-सा ईमेल संकेत बताता है कि नौकरी या इंटर्नशिप ऑफर लेटर नकली हो सकता है?",
+      "options": [
+        "इंटरव्यू के बाद कंपनी के आधिकारिक डोमेन से भेजा गया हो",
+        "स्पष्ट प्रोजेक्ट ज़िम्मेदारियां और मैनेजर का नाम लिखा हो",
+        "बिना इंटरव्यू किसी मुफ़्त निजी ईमेल से तुरंत सिक्योरिटी डिपॉज़िट मांगा गया हो",
+        "साफ लिखा हो कि कोई रजिस्ट्रेशन फीस नहीं ली जाती"
+      ],
+      "explanation": "बिना इंटरव्यू, निजी ईमेल और पहले पैसे की मांग नकली भर्ती के स्पष्ट संकेत हैं।"
+    }
+  },
+  {
+    "question_key": "prac_07",
+    "question_bank": "practice",
+    "category": "Password Security",
+    "difficulty": "beginner",
+    "correct_answer": 1,
+    "en": {
+      "category": "Password Security",
+      "question": "What is the safest way to keep track of 20+ strong, unique passwords?",
+      "options": [
+        "Write them inside a public WhatsApp chat",
+        "Use a reputable, encrypted password manager protected by a strong master passphrase",
+        "Use 'Password@123' for every account",
+        "Screenshot every password and upload to social media"
+      ],
+      "explanation": "Password managers store unique random passwords safely under strong encryption."
+    },
+    "kn": {
+      "category": "ಪಾಸ್‌ವರ್ಡ್ ಸುರಕ್ಷತೆ",
+      "question": "20 ಕ್ಕೂ ಹೆಚ್ಚು ಬಲವಾದ, ವಿಭಿನ್ನ ಪಾಸ್‌ವರ್ಡ್‌ಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ನೆನಪಿಡುವ ಉತ್ತಮ ವಿಧಾನ ಯಾವುದು?",
+      "options": [
+        "ಸಾರ್ವಜನಿಕ WhatsApp ಚಾಟ್‌ನಲ್ಲಿ ಬರೆಯುವುದು",
+        "ಬಲವಾದ ಮಾಸ್ಟರ್ ಪಾಸ್‌ಫ್ರೇಸ್ ಇರುವ ನಂಬಿಕಸ್ತ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಪಾಸ್‌ವರ್ಡ್ ಮ್ಯಾನೇಜರ್ ಬಳಸುವುದು",
+        "ಎಲ್ಲಾ ಖಾತೆಗಳಿಗೂ 'Password@123' ಬಳಸುವುದು",
+        "ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತೆಗೆದು ಸೋಶಿಯಲ್ ಮೀಡಿಯಾದಲ್ಲಿ ಹಾಕುವುದು"
+      ],
+      "explanation": "ಪಾಸ್‌ವರ್ಡ್ ಮ್ಯಾನೇಜರ್ ವಿಭಿನ್ನ ಪಾಸ್‌ವರ್ಡ್‌ಗಳನ್ನು ಬಲವಾದ ಎನ್‌ಕ್ರಿಪ್ಶನ್‌ನಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿ ಇಡುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "पासवर्ड सुरक्षा",
+      "question": "20 से अधिक मजबूत और अलग पासवर्ड संभालने का सबसे सुरक्षित तरीका कौन-सा है?",
+      "options": [
+        "सार्वजनिक WhatsApp चैट में लिखकर रखना",
+        "मजबूत मास्टर पासफ़्रेज़ वाले भरोसेमंद एन्क्रिप्टेड पासवर्ड मैनेजर का उपयोग करना",
+        "हर खाते में 'Password@123' रखना",
+        "स्क्रीनशॉट लेकर सोशल मीडिया पर अपलोड करना"
+      ],
+      "explanation": "पासवर्ड मैनेजर मजबूत एन्क्रिप्शन के साथ हर खाते का अलग पासवर्ड सुरक्षित रखता है।"
+    }
+  },
+  {
+    "question_key": "prac_08",
+    "question_bank": "practice",
+    "category": "Data Privacy",
+    "difficulty": "beginner",
+    "correct_answer": 3,
+    "en": {
+      "category": "Data Privacy",
+      "question": "Why should you review app permissions in your phone settings from time to time?",
+      "options": [
+        "It increases battery capacity physically",
+        "It unlocks paid streaming subscriptions",
+        "It speeds up mobile charging",
+        "To revoke unnecessary access to contacts, location, microphone, or SMS"
+      ],
+      "explanation": "Periodic permission audits limit how much personal data apps can collect."
+    },
+    "kn": {
+      "category": "ಡೇಟಾ ಗೌಪ್ಯತೆ",
+      "question": "ಆಗಾಗ ಫೋನ್ ಸೆಟ್ಟಿಂಗ್ಸ್‌ನಲ್ಲಿ ಆ್ಯಪ್ ಅನುಮತಿಗಳನ್ನು ಏಕೆ ಪರಿಶೀಲಿಸಬೇಕು?",
+      "options": [
+        "ಬ್ಯಾಟರಿ ಸಾಮರ್ಥ್ಯವನ್ನು ಭೌತಿಕವಾಗಿ ಹೆಚ್ಚಿಸುತ್ತದೆ",
+        "ಪಾವತಿಸಿದ ಸ್ಟ್ರೀಮಿಂಗ್ ಸೇವೆಗಳನ್ನು ಉಚಿತಗೊಳಿಸುತ್ತದೆ",
+        "ಮೊಬೈಲ್ ಚಾರ್ಜಿಂಗ್ ವೇಗಗೊಳಿಸುತ್ತದೆ",
+        "Contacts, Location, Microphone ಅಥವಾ SMS ಗೆ ಅನಗತ್ಯ ಪ್ರವೇಶವನ್ನು ರದ್ದುಗೊಳಿಸಲು"
+      ],
+      "explanation": "ನಿಯಮಿತ ಅನುಮತಿ ಪರಿಶೀಲನೆಯು ಆ್ಯಪ್‌ಗಳು ಅನಗತ್ಯ ವೈಯಕ್ತಿಕ ಡೇಟಾ ಸಂಗ್ರಹಿಸುವುದನ್ನು ತಡೆಯುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "डेटा गोपनीयता",
+      "question": "समय-समय पर फोन सेटिंग्स में ऐप अनुमतियों की समीक्षा क्यों करनी चाहिए?",
+      "options": [
+        "इससे बैटरी की क्षमता भौतिक रूप से बढ़ती है",
+        "इससे पेड स्ट्रीमिंग फ्री हो जाती है",
+        "इससे मोबाइल तेज़ चार्ज होता है",
+        "Contacts, Location, Microphone या SMS की गैर-ज़रूरी पहुंच हटाने के लिए"
+      ],
+      "explanation": "नियमित अनुमति जांच यह सीमित करती है कि ऐप्स कितना निजी डेटा पढ़ सकते हैं।"
+    }
+  },
+  {
+    "question_key": "prac_09",
+    "question_bank": "practice",
+    "category": "Cybercrime Reporting",
+    "difficulty": "beginner",
+    "correct_answer": 0,
+    "en": {
+      "category": "Cybercrime Reporting",
+      "question": "Does CyberShield automatically file a police complaint or transfer money on your behalf?",
+      "options": [
+        "No — CyberShield is an educational tool; users must contact 1930 or cybercrime.gov.in directly",
+        "Yes, it submits FIRs without asking you",
+        "Yes, it initiates UPI reversals automatically",
+        "Yes, it blocks bank accounts automatically"
+      ],
+      "explanation": "CyberShield never files complaints automatically or touches real payments; it guides users to verified official channels."
+    },
+    "kn": {
+      "category": "ಸೈಬರ್ ಅಪರಾಧ ವರದಿ",
+      "question": "CyberShield ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಪೊಲೀಸ್ ದೂರು ದಾಖಲಿಸುತ್ತದೆಯೇ ಅಥವಾ ನಿಮ್ಮ ಪರವಾಗಿ ಹಣ ವರ್ಗಾಯಿಸುತ್ತದೆಯೇ?",
+      "options": [
+        "ಇಲ್ಲ — CyberShield ಶೈಕ್ಷಣಿಕ ಸಾಧನ; ಬಳಕೆದಾರರೇ 1930 ಅಥವಾ cybercrime.gov.in ಸಂಪರ್ಕಿಸಬೇಕು",
+        "ಹೌದು, ಕೇಳದೆಯೇ FIR ಸಲ್ಲಿಸುತ್ತದೆ",
+        "ಹೌದು, UPI ಮರುಪಾವತಿ ಮಾಡುತ್ತದೆ",
+        "ಹೌದು, ಬ್ಯಾಂಕ್ ಖಾತೆಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಬ್ಲಾಕ್ ಮಾಡುತ್ತದೆ"
+      ],
+      "explanation": "CyberShield ಸ್ವಯಂಚಾಲಿತವಾಗಿ ದೂರು ಸಲ್ಲಿಸುವುದಿಲ್ಲ; ಅಧಿಕೃತ ಸಹಾಯ ಮಾರ್ಗಗಳನ್ನು ಮಾತ್ರ ತೋರಿಸುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "साइबर अपराध रिपोर्टिंग",
+      "question": "क्या CyberShield आपकी ओर से अपने आप पुलिस शिकायत दर्ज करता है या पैसे ट्रांसफर करता है?",
+      "options": [
+        "नहीं — CyberShield एक शैक्षिक टूल है; शिकायत 1930 या cybercrime.gov.in पर खुद करनी होती है",
+        "हाँ, बिना पूछे FIR दर्ज करता है",
+        "हाँ, UPI रिफंड खुद कराता है",
+        "हाँ, बैंक खाते अपने आप ब्लॉक करता है"
+      ],
+      "explanation": "CyberShield कभी अपने आप शिकायत दर्ज नहीं करता; यह केवल सही आधिकारिक माध्यमों का मार्गदर्शन देता है।"
+    }
+  },
+  {
+    "question_key": "prac_10",
+    "question_bank": "practice",
+    "category": "Social Engineering",
+    "difficulty": "beginner",
+    "correct_answer": 2,
+    "en": {
+      "category": "Social Engineering",
+      "question": "A stranger calls saying you won a 'KBC Lucky Draw' worth ₹25 Lakh even though you never participated. What is the safest response?",
+      "options": [
+        "Pay the ₹5,000 GST fee to receive the cheque",
+        "Share your ATM PIN for instant transfer",
+        "Hang up and block — unexpected prize claims requesting upfront fees are scams",
+        "Forward the call recording to relatives as proof"
+      ],
+      "explanation": "Advance-fee lottery scams rely on excitement to push victims into paying fake taxes or processing charges."
+    },
+    "kn": {
+      "category": "ಸೋಶಿಯಲ್ ಎಂಜಿನಿಯರಿಂಗ್",
+      "question": "ನೀವು ಭಾಗವಹಿಸದಿದ್ದರೂ 'KBC ಲಕ್ಕಿ ಡ್ರಾ' ನಲ್ಲಿ ₹25 ಲಕ್ಷ ಗೆದ್ದಿದ್ದೀರಿ ಎಂದು ಕರೆ ಬಂದರೆ ಸುರಕ್ಷಿತ ಕ್ರಮ ಯಾವುದು?",
+      "options": [
+        "ಚೆಕ್ ಪಡೆಯಲು ₹5,000 GST ಶುಲ್ಕ ಪಾವತಿಸುವುದು",
+        "ತಕ್ಷಣ ವರ್ಗಾವಣೆಗಾಗಿ ATM ಪಿನ್ ಹಂಚಿಕೊಳ್ಳುವುದು",
+        "ಕರೆ ಕಟ್ ಮಾಡಿ ಬ್ಲಾಕ್ ಮಾಡಿ — ಮುಂಗಡ ಶುಲ್ಕ ಕೇಳುವ ಅನಿರೀಕ್ಷಿತ ಬಹುಮಾನ ವಂಚನೆಯಾಗಿದೆ",
+        "ಸಾಕ್ಷ್ಯವಾಗಿ ಕಾಲ್ ರೆಕಾರ್ಡಿಂಗ್ ಸಂಬಂಧಿಕರಿಗೆ ಕಳುಹಿಸುವುದು"
+      ],
+      "explanation": "ಮುಂಗಡ-ಶುಲ್ಕ ಲಾಟರಿ ವಂಚಕರು ಉತ್ಸಾಹ ಸೃಷ್ಟಿಸಿ ನಕಲಿ ತೆರಿಗೆ ಅಥವಾ ಶುಲ್ಕ ಪಾವತಿಸಿಕೊಳ್ಳುತ್ತಾರೆ."
+    },
+    "hi": {
+      "category": "सोशल इंजीनियरिंग",
+      "question": "बिना भाग लिए 'KBC लकी ड्रॉ' में ₹25 लाख जीतने की कॉल आए, तो सबसे सुरक्षित प्रतिक्रिया क्या है?",
+      "options": [
+        "चेक पाने के लिए ₹5,000 GST शुल्क भरें",
+        "तुरंत ट्रांसफर के लिए ATM पिन बता दें",
+        "कॉल काटकर ब्लॉक करें — पहले शुल्क मांगने वाले इनामी दावे धोखाधड़ी हैं",
+        "रिश्तेदारों को सबूत के तौर पर रिकॉर्डिंग भेजें"
+      ],
+      "explanation": "एडवांस-फीस लॉटरी स्कैम उत्साह पैदा करके नकली टैक्स या प्रोसेसिंग शुल्क वसूलते हैं।"
+    }
+  },
+  {
+    "question_key": "prac_11",
+    "question_bank": "practice",
+    "category": "Investment Fraud",
+    "difficulty": "intermediate",
+    "correct_answer": 1,
+    "en": {
+      "category": "Investment Fraud",
+      "question": "Before investing money with a broker or trading app in India, what should you verify independently?",
+      "options": [
+        "Whether they run flashy Instagram ads",
+        "Whether the broker is officially registered with SEBI and listed on official stores",
+        "Whether group members send emoji applause",
+        "Whether they promise daily double returns"
+      ],
+      "explanation": "Always confirm regulatory registration directly on SEBI's official website rather than trusting chat groups."
+    },
+    "kn": {
+      "category": "ಹೂಡಿಕೆ ವಂಚನೆ",
+      "question": "ಭಾರತದಲ್ಲಿ ಬ್ರೋಕರ್ ಅಥವಾ ಟ್ರೇಡಿಂಗ್ ಆ್ಯಪ್‌ನಲ್ಲಿ ಹಣ ಹೂಡುವ ಮೊದಲು ನೀವು ಸ್ವತಂತ್ರವಾಗಿ ಏನನ್ನು ಪರಿಶೀಲಿಸಬೇಕು?",
+      "options": [
+        "ಅವರು ಆಕರ್ಷಕ Instagram ಜಾಹೀರಾತು ನೀಡುತ್ತಾರೆಯೇ ಎಂದು",
+        "ಬ್ರೋಕರ್ ಅಧಿಕೃತವಾಗಿ SEBI ನಲ್ಲಿ ನೋಂದಾಯಿತರೇ ಮತ್ತು ಅಧಿಕೃತ ಸ್ಟೋರ್‌ನಲ್ಲಿದೆಯೇ ಎಂದು",
+        "ಗ್ರೂಪ್ ಸದಸ್ಯರು ಎಮೋಜಿ ಕಳುಹಿಸುತ್ತಾರೆಯೇ ಎಂದು",
+        "ದೈನಂದಿನ ದ್ವಿಗುಣ ಲಾಭದ ಭರವಸೆ ನೀಡುತ್ತಾರೆಯೇ ಎಂದು"
+      ],
+      "explanation": "ಚಾಟ್ ಗ್ರೂಪ್‌ಗಳನ್ನು ನಂಬುವ ಬದಲು SEBI ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ನೋಂದಣಿ ಪರಿಶೀಲಿಸಿ."
+    },
+    "hi": {
+      "category": "निवेश धोखाधड़ी",
+      "question": "भारत में किसी ब्रोकर या ट्रेडिंग ऐप में पैसे लगाने से पहले स्वतंत्र रूप से क्या जांचना चाहिए?",
+      "options": [
+        "क्या उनके चमकदार Instagram विज्ञापन हैं",
+        "क्या ब्रोकर SEBI में पंजीकृत है और ऐप आधिकारिक स्टोर पर उपलब्ध है",
+        "क्या ग्रुप सदस्य ताली के इमोजी भेजते हैं",
+        "क्या वे रोज़ पैसा दोगुना करने का वादा करते हैं"
+      ],
+      "explanation": "चैट ग्रुप पर भरोसा करने के बजाय हमेशा SEBI की आधिकारिक वेबसाइट पर पंजीकरण जांचें।"
+    }
+  },
+  {
+    "question_key": "prac_12",
+    "question_bank": "practice",
+    "category": "Suspicious Links",
+    "difficulty": "intermediate",
+    "correct_answer": 2,
+    "en": {
+      "category": "Suspicious Links",
+      "question": "Why should you treat a shortened link (like bit.ly or tinyurl) inside an unexpected SMS cautiously?",
+      "options": [
+        "Shortened links never work on Wi-Fi",
+        "Every shortened link is guaranteed to be a virus",
+        "Shorteners mask the true destination domain, which static inspection cannot reveal",
+        "Shortened links permanently erase contacts"
+      ],
+      "explanation": "Shorteners aren't always malicious, but their unknown final destination requires extra caution in unsolicited texts."
+    },
+    "kn": {
+      "category": "ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು",
+      "question": "ಅನಿರೀಕ್ಷಿತ SMS ನಲ್ಲಿರುವ ಶಾರ್ಟ್ ಲಿಂಕ್ (bit.ly / tinyurl) ಬಗ್ಗೆ ಏಕೆ ಎಚ್ಚರಿಕೆಯಿಂದ ಇರಬೇಕು?",
+      "options": [
+        "ಶಾರ್ಟ್ ಲಿಂಕ್‌ಗಳು Wi-Fi ನಲ್ಲಿ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ",
+        "ಪ್ರತಿ ಶಾರ್ಟ್ ಲಿಂಕ್ ಖಂಡಿತವಾಗಿಯೂ ವೈರಸ್ ಆಗಿರುತ್ತದೆ",
+        "ಶಾರ್ಟನರ್ ನಿಜವಾದ ಗಮ್ಯಸ್ಥಾನ ಡೊಮೇನ್ ಮರೆಮಾಚುತ್ತದೆ, ಸ್ಟ್ಯಾಟಿಕ್ ವಿಶ್ಲೇಷಣೆಯಿಂದ ಅದನ್ನು ತಿಳಿಯಲಾಗುವುದಿಲ್ಲ",
+        "ಅದು ಸಂಪರ್ಕಗಳನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸುತ್ತದೆ"
+      ],
+      "explanation": "ಎಲ್ಲಾ ಶಾರ್ಟ್ ಲಿಂಕ್‌ಗಳು ಅಪಾಯಕಾರಿಯಲ್ಲದಿದ್ದರೂ, ಅವುಗಳ ಅಂತಿಮ ತಾಣ ಅಜ್ಞಾತವಾಗಿರುವುದರಿಂದ ಎಚ್ಚರಿಕೆ ಅಗತ್ಯ."
+    },
+    "hi": {
+      "category": "संदिग्ध लिंक",
+      "question": "अनचाहे SMS में आए शॉर्ट लिंक (bit.ly या tinyurl) से सावधान क्यों रहना चाहिए?",
+      "options": [
+        "शॉर्ट लिंक Wi-Fi पर नहीं चलते",
+        "हर शॉर्ट लिंक निश्चित रूप से वायरस होता है",
+        "शॉर्टनर असली वेबसाइट डोमेन छिपा देते हैं जो स्टैटिक जांच में नहीं दिखता",
+        "वे हमेशा कॉन्टैक्ट डिलीट कर देते हैं"
+      ],
+      "explanation": "हर शॉर्ट लिंक खतरनाक नहीं होता, लेकिन अनचाहे संदेश में उसका असली गंतव्य छिपा होना जोखिम बढ़ाता है।"
+    }
+  },
+  {
+    "question_key": "prac_13",
+    "question_bank": "practice",
+    "category": "Social Engineering",
+    "difficulty": "intermediate",
+    "correct_answer": 0,
+    "en": {
+      "category": "Social Engineering",
+      "question": "What is 'vishing'?",
+      "options": [
+        "Voice phishing — tricking people over phone calls into revealing OTPs, PINs, or money",
+        "Scanning QR codes inside a grocery store",
+        "Viewing offline PDF documents",
+        "Changing phone wallpapers weekly"
+      ],
+      "explanation": "Vishing uses urgent phone calls impersonating banks, couriers, or officials."
+    },
+    "kn": {
+      "category": "ಸೋಶಿಯಲ್ ಎಂಜಿನಿಯರಿಂಗ್",
+      "question": "'ವಿಶಿಂಗ್' (Vishing) ಎಂದರೇನು?",
+      "options": [
+        "ವಾಯ್ಸ್ ಫಿಶಿಂಗ್ — ಫೋನ್ ಕರೆಗಳ ಮೂಲಕ OTP, ಪಿನ್ ಅಥವಾ ಹಣ ಕದಿಯುವ ವಂಚನೆ",
+        "ದಿನಸಿ ಅಂಗಡಿಯಲ್ಲಿ QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡುವುದು",
+        "ಆಫ್‌ಲೈನ್ PDF ದಾಖಲೆಗಳನ್ನು ನೋಡುವುದು",
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಫೋನ್ ವಾಲ್‌ಪೇಪರ್ ಬದಲಾಯಿಸುವುದು"
+      ],
+      "explanation": "ವಿಶಿಂಗ್ ಎಂದರೆ ಬ್ಯಾಂಕ್, ಕೊರಿಯರ್ ಅಥವಾ ಅಧಿಕಾರಿಗಳಂತೆ ನಟಿಸಿ ಧ್ವನಿ ಕರೆಗಳ ಮೂಲಕ ಮಾಡುವ ಫಿಶಿಂಗ್."
+    },
+    "hi": {
+      "category": "सोशल इंजीनियरिंग",
+      "question": "'विशिंग' (Vishing) क्या है?",
+      "options": [
+        "वॉइस फ़िशिंग — फोन कॉल से डराकर OTP, पिन या पैसे हड़पना",
+        "किराने की दुकान पर QR स्कैन करना",
+        "ऑफलाइन PDF पढ़ना",
+        "हर हफ्ते फोन वॉलपेपर बदलना"
+      ],
+      "explanation": "विशिंग में बैंक, कूरियर या सरकारी अधिकारी बनकर कॉल पर संवेदनशील जानकारी ली जाती है।"
+    }
+  },
+  {
+    "question_key": "prac_14",
+    "question_bank": "practice",
+    "category": "Password Security",
+    "difficulty": "intermediate",
+    "correct_answer": 2,
+    "en": {
+      "category": "Password Security",
+      "question": "Why should you enable Two-Step Verification in WhatsApp Settings?",
+      "options": [
+        "It makes messages deliver faster",
+        "It removes read receipts permanently",
+        "A private 6-digit PIN stops strangers from registering your phone number on another device",
+        "It increases group photo resolution"
+      ],
+      "explanation": "Even if an attacker obtains an SMS code, your WhatsApp Two-Step PIN blocks unauthorized login."
+    },
+    "kn": {
+      "category": "ಪಾಸ್‌ವರ್ಡ್ ಸುರಕ್ಷತೆ",
+      "question": "WhatsApp ಸೆಟ್ಟಿಂಗ್ಸ್‌ನಲ್ಲಿ Two-Step Verification ಏಕೆ ಆನ್ ಮಾಡಬೇಕು?",
+      "options": [
+        "ಸಂದೇಶಗಳು ವೇಗವಾಗಿ ತಲುಪುತ್ತವೆ",
+        "ರೀಡ್ ರೆಸಿಪ್ಟ್ ಶಾಶ್ವತವಾಗಿ ತೆಗೆದುಹಾಕುತ್ತದೆ",
+        "ಖಾಸಗಿ 6 ಅಂಕಿಯ PIN ಅಪರಿಚಿತರು ನಿಮ್ಮ ಸಂಖ್ಯೆಯನ್ನು ಬೇರೆ ಫೋನ್‌ನಲ್ಲಿ ನೋಂದಾಯಿಸದಂತೆ ತಡೆಯುತ್ತದೆ",
+        "ಗ್ರೂಪ್ ಫೋಟೋ ರೆಸಲ್ಯೂಶನ್ ಹೆಚ್ಚಿಸುತ್ತದೆ"
+      ],
+      "explanation": "ವಂಚಕರಿಗೆ SMS ಕೋಡ್ ಸಿಕ್ಕರೂ ನಿಮ್ಮ WhatsApp PIN ಅನಧಿಕೃತ ಲಾಗಿನ್ ತಡೆಯುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "पासवर्ड सुरक्षा",
+      "question": "WhatsApp सेटिंग्स में Two-Step Verification चालू रखना क्यों ज़रूरी है?",
+      "options": [
+        "इससे संदेश तेज़ी से पहुंचते हैं",
+        "इससे रीड रिसीट हमेशा बंद रहती है",
+        "एक निजी 6 अंकों का PIN अनजान लोगों को दूसरे फोन पर आपका नंबर रजिस्टर करने से रोकता है",
+        "इससे ग्रुप फोटो की क्वालिटी बढ़ती है"
+      ],
+      "explanation": "SMS कोड मिल जाने के बाद भी Two-Step PIN आपके WhatsApp खाते को सुरक्षित रखता है।"
+    }
+  },
+  {
+    "question_key": "prac_15",
+    "question_bank": "practice",
+    "category": "Data Privacy",
+    "difficulty": "intermediate",
+    "correct_answer": 1,
+    "en": {
+      "category": "Data Privacy",
+      "question": "What security risk exists when performing online banking on an open public Wi-Fi hotspot?",
+      "options": [
+        "Your debit card expires early",
+        "Attackers can eavesdrop on traffic or create fake 'evil twin' hotspots to intercept credentials",
+        "Mobile data stops working permanently",
+        "Banks charge a 10% hotspot fee"
+      ],
+      "explanation": "Always switch to your private mobile data network for banking and sensitive transactions."
+    },
+    "kn": {
+      "category": "ಡೇಟಾ ಗೌಪ್ಯತೆ",
+      "question": "ತೆರೆದ ಸಾರ್ವಜನಿಕ Wi-Fi ನಲ್ಲಿ ಆನ್‌ಲೈನ್ ಬ್ಯಾಂಕಿಂಗ್ ಮಾಡಿದರೆ ಯಾವ ಭದ್ರತಾ ಅಪಾಯವಿರುತ್ತದೆ?",
+      "options": [
+        "ನಿಮ್ಮ ಡೆಬಿಟ್ ಕಾರ್ಡ್ ಬೇಗ ಮುಕ್ತಾಯವಾಗುತ್ತದೆ",
+        "ವಂಚಕರು ಡೇಟಾವನ್ನು ಕದ್ದಾಲಿಸಬಹುದು ಅಥವಾ ನಕಲಿ ಹಾಟ್‌ಸ್ಪಾಟ್ ಮೂಲಕ ಲಾಗಿನ್ ವಿವರ ಕದಿಯಬಹುದು",
+        "ಮೊಬೈಲ್ ಡೇಟಾ ಶಾಶ್ವತವಾಗಿ ನಿಲ್ಲುತ್ತದೆ",
+        "ಬ್ಯಾಂಕ್ 10% ಹಾಟ್‌ಸ್ಪಾಟ್ ಶುಲ್ಕ ವಿಧಿಸುತ್ತದೆ"
+      ],
+      "explanation": "ಬ್ಯಾಂಕಿಂಗ್ ಮತ್ತು ಸೂಕ್ಷ್ಮ ವಹಿವಾಟುಗಳಿಗೆ ಯಾವಾಗಲೂ ನಿಮ್ಮ ಮೊಬೈಲ್ ಡೇಟಾ ಬಳಸಿ."
+    },
+    "hi": {
+      "category": "डेटा गोपनीयता",
+      "question": "खुले पब्लिक Wi-Fi हॉटस्पॉट पर ऑनलाइन बैंकिंग करने में क्या सुरक्षा जोखिम है?",
+      "options": [
+        "आपका डेबिट कार्ड जल्दी एक्सपायर हो जाता है",
+        "हमलावर ट्रैफ़िक पर नज़र रख सकते हैं या नकली 'evil twin' हॉटस्पॉट से लॉगिन चुरा सकते हैं",
+        "मोबाइल डेटा हमेशा बंद हो जाता है",
+        "बैंक 10% शुल्क वसूलते हैं"
+      ],
+      "explanation": "बैंकिंग और भुगतान के लिए हमेशा निजी मोबाइल डेटा नेटवर्क का उपयोग करें।"
+    }
+  },
+  {
+    "question_key": "prac_16",
+    "question_bank": "practice",
+    "category": "Phishing",
+    "difficulty": "intermediate",
+    "correct_answer": 3,
+    "en": {
+      "category": "Phishing",
+      "question": "Which combination of signals points to a clone online shopping store?",
+      "options": [
+        "Official brand URL, GST invoice, and Cash on Delivery",
+        "Verified seller reviews and clear return policy",
+        "Standard seasonal 15% discount on a trusted marketplace",
+        "90% off flagship phones, 10-minute countdown timer, strange domain, and UPI-only prepayment"
+      ],
+      "explanation": "Impossible discounts, artificial urgency, and irreversible prepaid-only checkouts characterize fake shopping sites."
+    },
+    "kn": {
+      "category": "ಫಿಶಿಂಗ್",
+      "question": "ಯಾವ ಚಿಹ್ನೆಗಳ ಸಂಯೋಜನೆಯು ನಕಲಿ ಆನ್‌ಲೈನ್ ಶಾಪಿಂಗ್ ಸ್ಟೋರ್ ಅನ್ನು ಸೂಚಿಸುತ್ತದೆ?",
+      "options": [
+        "ಅಧಿಕೃತ ಬ್ರಾಂಡ್ URL, GST ಬಿಲ್ ಮತ್ತು Cash on Delivery",
+        "ಪರಿಶೀಲಿಸಿದ ಮಾರಾಟಗಾರರ ವಿಮರ್ಶೆ ಮತ್ತು ಸ್ಪಷ್ಟ ರಿಟರ್ನ್ ಪಾಲಿಸಿ",
+        "ನಂಬಿಕಸ್ತ ಮಾರ್ಕೆಟ್‌ಪ್ಲೇಸ್‌ನಲ್ಲಿ ಸಾಮಾನ್ಯ 15% ರಿಯಾಯಿತಿ",
+        "ಹೊಸ ಫೋನ್‌ಗಳ ಮೇಲೆ 90% ರಿಯಾಯಿತಿ, 10 ನಿಮಿಷದ ಟೈಮರ್, ವಿಚಿತ್ರ ಡೊಮೇನ್ ಮತ್ತು UPI-ಮಾತ್ರ ಮುಂಗಡ ಪಾವತಿ"
+      ],
+      "explanation": "ಅಸಾಧ್ಯ ರಿಯಾಯಿತಿ, ತುರ್ತು ಟೈಮರ್ ಮತ್ತು ಹಿಂತಿರುಗಿಸಲಾಗದ ಮುಂಗಡ UPI ಪಾವತಿ ನಕಲಿ ಸ್ಟೋರ್ ಲಕ್ಷಣಗಳು."
+    },
+    "hi": {
+      "category": "फ़िशिंग",
+      "question": "कौन-से संकेतों का मेल नकली ऑनलाइन शॉपिंग वेबसाइट को दर्शाता है?",
+      "options": [
+        "आधिकारिक ब्रांड URL, GST बिल और Cash on Delivery",
+        "सत्यापित विक्रेता समीक्षाएं और स्पष्ट रिटर्न पॉलिसी",
+        "भरोसेमंद मार्केटप्लेस पर सामान्य 15% छूट",
+        "फ्लैगशिप फोन पर 90% छूट, 10 मिनट का टाइमर, अजीब डोमेन और केवल UPI प्रीपेड भुगतान"
+      ],
+      "explanation": "अविश्वसनीय छूट, जल्दबाज़ी और केवल प्रीपेड UPI भुगतान नकली शॉपिंग साइट की पहचान है।"
+    }
+  },
+  {
+    "question_key": "prac_17",
+    "question_bank": "practice",
+    "category": "Fake Internships",
+    "difficulty": "intermediate",
+    "correct_answer": 0,
+    "en": {
+      "category": "Fake Internships",
+      "question": "A genuine internship notice explicitly writes: 'No registration fee or security deposit is required.' How should CyberShield treat that phrase?",
+      "options": [
+        "Recognize the negation and NOT flag it as a payment demand",
+        "Automatically assign a 90/100 High Risk score",
+        "Delete the message immediately",
+        "Classify it as a digital arrest threat"
+      ],
+      "explanation": "Contextual negation separates fee exemptions ('no fee required') from scam fee demands ('pay fee to confirm')."
+    },
+    "kn": {
+      "category": "ನಕಲಿ ಇಂಟರ್ನ್‌ಶಿಪ್‌ಗಳು",
+      "question": "ನಿಜವಾದ ಇಂಟರ್ನ್‌ಶಿಪ್ ಪ್ರಕಟಣೆಯಲ್ಲಿ 'ಯಾವುದೇ ನೋಂದಣಿ ಶುಲ್ಕ ಅಥವಾ ಠೇವಣಿ ಅಗತ್ಯವಿಲ್ಲ' ಎಂದು ಬರೆದಿದ್ದರೆ CyberShield ಅದನ್ನು ಹೇಗೆ ಪರಿಗಣಿಸಬೇಕು?",
+      "options": [
+        "ನಕಾರಾತ್ಮಕ ಸಂದರ್ಭವನ್ನು ಗುರುತಿಸಿ ಪಾವತಿ ಬೇಡಿಕೆಯೆಂದು ಗುರುತಿಸಬಾರದು",
+        "ಸ್ವಯಂಚಾಲಿತವಾಗಿ 90/100 ಹೆಚ್ಚಿನ ಅಪಾಯ ನೀಡಬೇಕು",
+        "ಸಂದೇಶವನ್ನು ತಕ್ಷಣ ಅಳಿಸಬೇಕು",
+        "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಎಂದು ವರ್ಗೀಕರಿಸಬೇಕು"
+      ],
+      "explanation": "ಸಂದರ್ಭೋಚಿತ ನಕಾರಾತ್ಮಕ ವಿಶ್ಲೇಷಣೆಯು 'ಶುಲ್ಕವಿಲ್ಲ' ಮತ್ತು 'ಶುಲ್ಕ ಪಾವತಿಸಿ' ನಡುವಿನ ವ್ಯತ್ಯಾಸ ಗುರುತಿಸುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "नकली इंटर्नशिप",
+      "question": "अगर असली इंटर्नशिप सूचना में साफ लिखा हो 'कोई रजिस्ट्रेशन फीस या सिक्योरिटी डिपॉज़िट नहीं लिया जाता', तो CyberShield इसे कैसे समझे?",
+      "options": [
+        "नकार को समझकर इसे पैसे की मांग के रूप में फ़्लैग न करे",
+        "अपने आप 90/100 उच्च जोखिम स्कोर दे",
+        "संदेश को तुरंत डिलीट कर दे",
+        "इसे डिजिटल अरेस्ट घोषित करे"
+      ],
+      "explanation": "संदर्भ आधारित विश्लेषण 'फीस नहीं है' और 'फीस भरें' के बीच सही अंतर करता है।"
+    }
+  },
+  {
+    "question_key": "prac_18",
+    "question_bank": "practice",
+    "category": "Malicious Applications",
+    "difficulty": "intermediate",
+    "correct_answer": 2,
+    "en": {
+      "category": "Malicious Applications",
+      "question": "A basic calculator app asks for SMS, Contacts, and Microphone permissions on first launch. What does that indicate?",
+      "options": [
+        "It solves math equations faster",
+        "Every Android app requires those permissions",
+        "Excessive permissions unrelated to the app's stated purpose — a clear warning sign",
+        "It disables spam calls automatically"
+      ],
+      "explanation": "Always compare requested permissions against what the app genuinely needs to function."
+    },
+    "kn": {
+      "category": "ಅಪಾಯಕಾರಿ ಆ್ಯಪ್‌ಗಳು",
+      "question": "ಸಾಮಾನ್ಯ ಕ್ಯಾಲ್ಕುಲೇಟರ್ ಆ್ಯಪ್ SMS, Contacts ಮತ್ತು Microphone ಅನುಮತಿ ಕೇಳಿದರೆ ಅದು ಏನನ್ನು ಸೂಚಿಸುತ್ತದೆ?",
+      "options": [
+        "ಅದು ಗಣಿತ ಲೆಕ್ಕಗಳನ್ನು ವೇಗವಾಗಿ ಮಾಡುತ್ತದೆ",
+        "ಪ್ರತಿ Android ಆ್ಯಪ್‌ಗೂ ಇವು ಬೇಕೇ ಬೇಕು",
+        "ಆ್ಯಪ್‌ನ ಉದ್ದೇಶಕ್ಕೆ ಸಂಬಂಧವಿಲ್ಲದ ಅತಿಯಾದ ಅನುಮತಿಗಳು — ಸ್ಪಷ್ಟ ಎಚ್ಚರಿಕೆ ಚಿಹ್ನೆ",
+        "ಅದು ಸ್ಪ್ಯಾಮ್ ಕರೆಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನಿಲ್ಲಿಸುತ್ತದೆ"
+      ],
+      "explanation": "ಆ್ಯಪ್ ಕೇಳುವ ಅನುಮತಿಗಳು ಅದರ ನಿಜವಾದ ಕೆಲಸಕ್ಕೆ ಅಗತ್ಯವೇ ಎಂದು ಯಾವಾಗಲೂ ಪರಿಶೀಲಿಸಿ."
+    },
+    "hi": {
+      "category": "खतरनाक ऐप्स",
+      "question": "एक सामान्य कैलकुलेटर ऐप SMS, Contacts और Microphone अनुमति मांगे, तो यह क्या दर्शाता है?",
+      "options": [
+        "यह गणित तेज़ हल करता है",
+        "हर Android ऐप को ये अनुमतियां चाहिए",
+        "ऐप के काम से गैर-ज़रूरी अतिरिक्त अनुमतियां — एक स्पष्ट चेतावनी संकेत",
+        "यह स्पैम कॉल अपने आप बंद करता है"
+      ],
+      "explanation": "हमेशा देखें कि मांगी गई अनुमतियां ऐप के वास्तविक कार्य के लिए ज़रूरी हैं या नहीं।"
+    }
+  },
+  {
+    "question_key": "prac_19",
+    "question_bank": "practice",
+    "category": "Cybercrime Reporting",
+    "difficulty": "intermediate",
+    "correct_answer": 1,
+    "en": {
+      "category": "Cybercrime Reporting",
+      "question": "Where should you look up your bank's official customer care phone number if a payment fails?",
+      "options": [
+        "The first sponsored ad on a search engine",
+        "Inside the official banking app, verified bank website, or printed on the back of your card",
+        "Inside a random social media comment",
+        "In an unsolicited WhatsApp forward"
+      ],
+      "explanation": "Scammers frequently place fake helpline ads at the top of search results."
+    },
+    "kn": {
+      "category": "ಸೈಬರ್ ಅಪರಾಧ ವರದಿ",
+      "question": "ಪಾವತಿ ವಿಫಲವಾದರೆ ನಿಮ್ಮ ಬ್ಯಾಂಕಿನ ಅಧಿಕೃತ ಕಸ್ಟಮರ್ ಕೇರ್ ಸಂಖ್ಯೆಯನ್ನು ಎಲ್ಲಿ ಹುಡುಕಬೇಕು?",
+      "options": [
+        "ಸರ್ಚ್ ಎಂಜಿನ್‌ನ ಮೊದಲ ಪ್ರಾಯೋಜಿತ ಜಾಹೀರಾತು",
+        "ಅಧಿಕೃತ ಬ್ಯಾಂಕಿಂಗ್ ಆ್ಯಪ್, ವೆಬ್‌ಸೈಟ್ ಅಥವಾ ನಿಮ್ಮ ಕಾರ್ಡ್ ಹಿಂಭಾಗದಲ್ಲಿ",
+        "ಯಾವುದಾದರೂ ಸೋಶಿಯಲ್ ಮೀಡಿಯಾ ಕಮೆಂಟ್‌ನಲ್ಲಿ",
+        "ಅಪರಿಚಿತ WhatsApp ಫಾರ್ವರ್ಡ್‌ನಲ್ಲಿ"
+      ],
+      "explanation": "ವಂಚಕರು ಸರ್ಚ್ ಎಂಜಿನ್‌ನಲ್ಲಿ ನಕಲಿ ಸಹಾಯವಾಣಿ ಜಾಹೀರಾತು ಹಾಕುತ್ತಾರೆ."
+    },
+    "hi": {
+      "category": "साइबर अपराध रिपोर्टिंग",
+      "question": "भुगतान फेल होने पर अपने बैंक का आधिकारिक कस्टमर केयर नंबर कहाँ से लेना चाहिए?",
+      "options": [
+        "सर्च इंजन का पहला प्रायोजित विज्ञापन",
+        "आधिकारिक बैंकिंग ऐप, सत्यापित वेबसाइट या अपने बैंक कार्ड के पीछे छपा नंबर",
+        "किसी सोशल मीडिया कमेंट से",
+        "अनचाहे WhatsApp फॉरवर्ड से"
+      ],
+      "explanation": "ठग सर्च इंजन परिणामों में नकली हेल्पलाइन नंबर के विज्ञापन डाल देते हैं।"
+    }
+  },
+  {
+    "question_key": "prac_20",
+    "question_bank": "practice",
+    "category": "UPI and QR Scams",
+    "difficulty": "intermediate",
+    "correct_answer": 3,
+    "en": {
+      "category": "UPI and QR Scams",
+      "question": "Which bank account setup helps protect elderly family members who use UPI occasionally?",
+      "options": [
+        "Linking their entire retirement savings to UPI with no limit",
+        "Writing their UPI PIN on the back of the phone",
+        "Allowing unknown callers to guide UPI payments on speakerphone",
+        "Using a separate low-balance spending account with a sensible daily UPI limit"
+      ],
+      "explanation": "Capping daily UPI limits and isolating main savings sharply reduces potential loss."
+    },
+    "kn": {
+      "category": "UPI ಮತ್ತು QR ವಂಚನೆಗಳು",
+      "question": "ಅಪರೂಪಕ್ಕೆ UPI ಬಳಸುವ ಹಿರಿಯ ಕುಟುಂಬ ಸದಸ್ಯರನ್ನು ರಕ್ಷಿಸಲು ಯಾವ ಬ್ಯಾಂಕ್ ಖಾತೆ ವ್ಯವಸ್ಥೆ ಉತ್ತಮ?",
+      "options": [
+        "ಯಾವುದೇ ಮಿತಿ ಇಲ್ಲದೆ ಪೂರ್ಣ ನಿವೃತ್ತಿ ಉಳಿತಾಯವನ್ನು UPI ಗೆ ಲಿಂಕ್ ಮಾಡುವುದು",
+        "ಫೋನ್ ಹಿಂಭಾಗದಲ್ಲಿ UPI ಪಿನ್ ಬರೆದಿಡುವುದು",
+        "ಸ್ಪೀಕರ್‌ಫೋನ್‌ನಲ್ಲಿ ಅಪರಿಚಿತರು UPI ಪಾವತಿ ಮಾರ್ಗದರ್ಶನ ಮಾಡಲು ಬಿಡುವುದು",
+        "ಕಡಿಮೆ ಬ್ಯಾಲೆನ್ಸ್ ಇರುವ ಪ್ರತ್ಯೇಕ ಖಾತೆ ಮತ್ತು ಸೂಕ್ತ ದೈನಂದಿನ UPI ಮಿತಿ ಇಡುವುದು"
+      ],
+      "explanation": "ದೈನಂದಿನ UPI ಮಿತಿ ಇಡುವುದು ಮತ್ತು ಮುಖ್ಯ ಉಳಿತಾಯ ಬೇರ್ಪಡಿಸುವುದು ನಷ್ಟದ ಅಪಾಯ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "UPI और QR स्कैम",
+      "question": "कभी-कभी UPI उपयोग करने वाले बुजुर्ग सदस्यों की सुरक्षा के लिए कौन-सा बैंक सेटअप बेहतर है?",
+      "options": [
+        "बिना सीमा के पूरी बचत को UPI से जोड़ देना",
+        "फोन के पीछे UPI पिन लिख देना",
+        "अजनबियों को स्पीकरफोन पर भुगतान कराने देना",
+        "कम बैलेंस वाला अलग दैनिक खाता और कम दैनिक UPI सीमा तय करना"
+      ],
+      "explanation": "दैनिक UPI सीमा और मुख्य बचत अलग रखने से संभावित नुकसान बहुत घट जाता है।"
+    }
+  },
+  {
+    "question_key": "prac_21",
+    "question_bank": "practice",
+    "category": "Suspicious Links",
+    "difficulty": "advanced",
+    "correct_answer": 1,
+    "en": {
+      "category": "Suspicious Links",
+      "question": "What is a Punycode / IDN homograph attack (domains beginning with 'xn--')?",
+      "options": [
+        "Encrypting PDF files with a password",
+        "Using visually similar Unicode characters from another script to spoof a trusted domain",
+        "Compressing large video uploads",
+        "Blocking cookies on shopping sites"
+      ],
+      "explanation": "Lookalike characters (like Cyrillic 'а' instead of Latin 'a') deceive human readers in phishing URLs."
+    },
+    "kn": {
+      "category": "ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು",
+      "question": "Punycode / IDN ಹೋಮೋಗ್ರಾಫ್ ದಾಳಿ ('xn--' ನಿಂದ ಪ್ರಾರಂಭವಾಗುವ ಡೊಮೇನ್) ಎಂದರೇನು?",
+      "options": [
+        "PDF ಫೈಲ್‌ಗಳನ್ನು ಪಾಸ್‌ವರ್ಡ್‌ನಿಂದ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡುವುದು",
+        "ನಂಬಿಕಸ್ತ ಡೊಮೇನ್‌ನಂತೆ ಕಾಣಲು ಬೇರೆ ಲಿಪಿಯ ಹೋಲುವ ಯುನಿಕೋಡ್ ಅಕ್ಷರಗಳನ್ನು ಬಳಸುವುದು",
+        "ದೊಡ್ಡ ವಿಡಿಯೋಗಳನ್ನು ಕಂಪ್ರೆಸ್ ಮಾಡುವುದು",
+        "ಶಾಪಿಂಗ್ ಸೈಟ್ ಕುಕೀಗಳನ್ನು ಬ್ಲಾಕ್ ಮಾಡುವುದು"
+      ],
+      "explanation": "ಒಂದೇ ರೀತಿ ಕಾಣುವ ಬೇರೆ ಲಿಪಿಯ ಅಕ್ಷರಗಳನ್ನು ಬಳಸಿ ಬಳಕೆದಾರರನ್ನು ನಕಲಿ URL ಮೂಲಕ ಮೋಸಗೊಳಿಸಲಾಗುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "संदिग्ध लिंक",
+      "question": "Punycode / IDN होमोग्राफ हमला ('xn--' से शुरू होने वाले डोमेन) क्या है?",
+      "options": [
+        "PDF फ़ाइलों को पासवर्ड से लॉक करना",
+        "भरोसेमंद डोमेन जैसा दिखाने के लिए दूसरी लिपि के एक समान दिखने वाले Unicode अक्षर उपयोग करना",
+        "बड़े वीडियो कंप्रेस करना",
+        "शॉपिंग साइट पर कुकीज़ रोकना"
+      ],
+      "explanation": "मिलते-जुलते अक्षरों (जैसे Cyrillic 'а') की मदद से असली ब्रांड की नकल की जाती है।"
+    }
+  },
+  {
+    "question_key": "prac_22",
+    "question_bank": "practice",
+    "category": "OTP Fraud",
+    "difficulty": "advanced",
+    "correct_answer": 2,
+    "en": {
+      "category": "OTP Fraud",
+      "question": "Why is an app-based TOTP authenticator generally safer than receiving OTPs via SMS?",
+      "options": [
+        "SMS codes expire in 24 hours",
+        "Authenticator apps work without electricity forever",
+        "TOTP codes are generated locally and resist SIM swap and call-forwarding interception",
+        "SMS is blocked on smartphones"
+      ],
+      "explanation": "SMS relies on telecom routing, which can be hijacked via SIM swaps or USSD forwarding scams."
+    },
+    "kn": {
+      "category": "OTP ವಂಚನೆ",
+      "question": "SMS OTP ಗಿಂತ ಆ್ಯಪ್-ಆಧಾರಿತ TOTP ಆಥೆಂಟಿಕೇಟರ್ ಸಾಮಾನ್ಯವಾಗಿ ಏಕೆ ಹೆಚ್ಚು ಸುರಕ್ಷಿತ?",
+      "options": [
+        "SMS ಕೋಡ್‌ಗಳು 24 ಗಂಟೆ ಇರುತ್ತವೆ",
+        "ಆಥೆಂಟಿಕೇಟರ್ ಆ್ಯಪ್‌ಗಳು ವಿದ್ಯುತ್ ಇಲ್ಲದೆ ಶಾಶ್ವತವಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತವೆ",
+        "TOTP ಕೋಡ್‌ಗಳು ಸ್ಥಳೀಯವಾಗಿ ತಯಾರಾಗಿ SIM ಸ್ವ್ಯಾಪ್ ಮತ್ತು ಕಾಲ್ ಫಾರ್ವರ್ಡಿಂಗ್‌ನಿಂದ ರಕ್ಷಿತವಾಗಿರುತ್ತವೆ",
+        "ಸ್ಮಾರ್ಟ್‌ಫೋನ್‌ಗಳಲ್ಲಿ SMS ಬ್ಲಾಕ್ ಆಗಿರುತ್ತದೆ"
+      ],
+      "explanation": "SMS ಟೆಲಿಕಾಂ ನೆಟ್‌ವರ್ಕ್ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿರುವುದರಿಂದ SIM ಸ್ವ್ಯಾಪ್ ಅಪಾಯಕ್ಕೆ ಒಳಗಾಗಬಹುದು."
+    },
+    "hi": {
+      "category": "OTP धोखाधड़ी",
+      "question": "SMS OTP के बजाय ऐप-आधारित TOTP ऑथेंटिकेटर सामान्यतः क्यों अधिक सुरक्षित है?",
+      "options": [
+        "SMS कोड 24 घंटे चलते हैं",
+        "ऑथेंटिकेटर ऐप हमेशा बिना बिजली के चलते हैं",
+        "TOTP कोड आपके डिवाइस पर स्थानीय रूप से बनते हैं और SIM स्वैप/कॉल फॉरवर्डिंग से सुरक्षित रहते हैं",
+        "स्मार्टफोन पर SMS बंद होते हैं"
+      ],
+      "explanation": "SMS टेलीकॉम नेटवर्क पर निर्भर है जिसे SIM स्वैप या USSD फॉरवर्डिंग से पकड़ा जा सकता है।"
+    }
+  },
+  {
+    "question_key": "prac_23",
+    "question_bank": "practice",
+    "category": "Data Privacy",
+    "difficulty": "advanced",
+    "correct_answer": 0,
+    "en": {
+      "category": "Data Privacy",
+      "question": "What does prolonged unexpected 'No Service' on a working phone followed by bank alert emails often indicate?",
+      "options": [
+        "A possible SIM swap attack diverting your number and OTPs to a duplicate SIM",
+        "Too many browser tabs open",
+        "Low display brightness",
+        "Full photo gallery"
+      ],
+      "explanation": "If cellular service vanishes unexpectedly while others have signal, contact your telecom carrier immediately."
+    },
+    "kn": {
+      "category": "ಡೇಟಾ ಗೌಪ್ಯತೆ",
+      "question": "ಸರಿ ಇರುವ ಫೋನ್‌ನಲ್ಲಿ ಅನಿರೀಕ್ಷಿತವಾಗಿ ದೀರ್ಘಕಾಲ 'No Service' ಕಾಣಿಸಿ ನಂತರ ಬ್ಯಾಂಕ್ ಅಲರ್ಟ್ ಇಮೇಲ್ ಬಂದರೆ ಅದು ಏನನ್ನು ಸೂಚಿಸುತ್ತದೆ?",
+      "options": [
+        "ನಿಮ್ಮ ಸಂಖ್ಯೆ ಮತ್ತು OTP ಗಳನ್ನು ಡೂಪ್ಲಿಕೇಟ್ SIM ಗೆ ತಿರುಗಿಸುವ ಸಂಭಾವ್ಯ SIM ಸ್ವ್ಯಾಪ್ ದಾಳಿ",
+        "ತುಂಬಾ ಬ್ರೌಸರ್ ಟ್ಯಾಬ್‌ಗಳು ತೆರೆದಿರುವುದು",
+        "ಕಡಿಮೆ ಸ್ಕ್ರೀನ್ ಬ್ರೈಟ್‌ನೆಸ್",
+        "ಫೋಟೋ ಗ್ಯಾಲರಿ ತುಂಬಿರುವುದು"
+      ],
+      "explanation": "ಇತರರಿಗೆ ಸಿಗ್ನಲ್ ಇರುವಾಗ ನಿಮ್ಮ ಫೋನ್ ಸಿಗ್ನಲ್ ಕಳೆದುಕೊಂಡರೆ ತಕ್ಷಣ ಟೆಲಿಕಾಂ ಕಂಪನಿಗೆ ಕರೆ ಮಾಡಿ."
+    },
+    "hi": {
+      "category": "डेटा गोपनीयता",
+      "question": "सही फोन पर अचानक लंबे समय तक 'No Service' दिखने और फिर बैंक अलर्ट ईमेल आने का क्या संकेत हो सकता है?",
+      "options": [
+        "एक संभावित SIM स्वैप हमला जो आपका नंबर और OTP डुप्लीकेट SIM पर ले गया है",
+        "बहुत अधिक ब्राउज़र टैब खुले होना",
+        "स्क्रीन ब्राइटनेस कम होना",
+        "फोटो गैलरी भर जाना"
+      ],
+      "explanation": "आसपास सिग्नल होने पर आपका नेटवर्क गायब हो जाए तो तुरंत टेलीकॉम ऑपरेटर से संपर्क करें।"
+    }
+  },
+  {
+    "question_key": "prac_24",
+    "question_bank": "practice",
+    "category": "Malicious Applications",
+    "difficulty": "advanced",
+    "correct_answer": 3,
+    "en": {
+      "category": "Malicious Applications",
+      "question": "Why do certain malicious Android APKs abuse the 'Device Administrator' privilege?",
+      "options": [
+        "To improve camera stabilization",
+        "To compress downloaded PDFs",
+        "To translate web pages",
+        "To resist normal uninstallation and potentially lock or wipe the phone"
+      ],
+      "explanation": "Revoking Device Admin in Settings (or Safe Mode) is often required to uninstall persistent malware."
+    },
+    "kn": {
+      "category": "ಅಪಾಯಕಾರಿ ಆ್ಯಪ್‌ಗಳು",
+      "question": "ಕೆಲವು ಅಪಾಯಕಾರಿ Android APK ಗಳು 'Device Administrator' ಅಧಿಕಾರವನ್ನು ಏಕೆ ದುರುಪಯೋಗಪಡಿಸಿಕೊಳ್ಳುತ್ತವೆ?",
+      "options": [
+        "ಕ್ಯಾಮೆರಾ ಸ್ಥಿರತೆ ಸುಧಾರಿಸಲು",
+        "ಡೌನ್‌ಲೋಡ್ ಆದ PDF ಕಂಪ್ರೆಸ್ ಮಾಡಲು",
+        "ವೆಬ್ ಪುಟಗಳನ್ನು ಅನುವಾದಿಸಲು",
+        "ಸಾಮಾನ್ಯ ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ತಡೆಯಲು ಮತ್ತು ಫೋನ್ ಲಾಕ್ ಅಥವಾ ವೈಪ್ ಮಾಡಲು"
+      ],
+      "explanation": "Device Admin ಹಕ್ಕನ್ನು Settings ಅಥವಾ Safe Mode ನಲ್ಲಿ ತೆಗೆದುಹಾಕಿದ ಮೇಲೆಯೇ ಇಂತಹ ಮಾಲ್‌ವೇರ್ ಅಳಿಸಬಹುದು."
+    },
+    "hi": {
+      "category": "खतरनाक ऐप्स",
+      "question": "कुछ खतरनाक Android APK 'Device Administrator' अधिकार का दुरुपयोग क्यों करते हैं?",
+      "options": [
+        "कैमरा स्टेबलाइज़ेशन सुधारने के लिए",
+        "डाउनलोड की गई PDF कंप्रेस करने के लिए",
+        "वेब पेज अनुवाद करने के लिए",
+        "सामान्य अनइंस्टॉल रोकने और फोन को लॉक या वाइप करने के लिए"
+      ],
+      "explanation": "ऐसे मालवेयर को हटाने के लिए अक्सर पहले Settings या Safe Mode में Device Admin हटाना पड़ता है।"
+    }
+  },
+  {
+    "question_key": "prac_25",
+    "question_bank": "practice",
+    "category": "Social Engineering",
+    "difficulty": "advanced",
+    "correct_answer": 1,
+    "en": {
+      "category": "Social Engineering",
+      "question": "What is the strongest defense against an AI voice-cloned emergency call imitating a close relative?",
+      "options": [
+        "Pay half immediately because the voice sounds familiar",
+        "Hang up, call the relative back directly on their saved number, or confirm a family safe word",
+        "Install a caller-ID APK sent in chat",
+        "Share your bank OTP to verify identity"
+      ],
+      "explanation": "Short AI clones can mimic voice tone, so independent callback verification neutralizes the scam."
+    },
+    "kn": {
+      "category": "ಸೋಶಿಯಲ್ ಎಂಜಿನಿಯರಿಂಗ್",
+      "question": "ಹತ್ತಿರದ ಸಂಬಂಧಿಕರ ಧ್ವನಿಯನ್ನು ಅನುಕರಿಸುವ AI ವಾಯ್ಸ್-ಕ್ಲೋನ್ ತುರ್ತು ಕರೆಯಿಂದ ರಕ್ಷಿಸಿಕೊಳ್ಳುವ ಬಲವಾದ ಮಾರ್ಗ ಯಾವುದು?",
+      "options": [
+        "ಧ್ವನಿ ಪರಿಚಿತವೆಂದು ತಕ್ಷಣ ಅರ್ಧ ಹಣ ಪಾವತಿಸುವುದು",
+        "ಕರೆ ಕಟ್ ಮಾಡಿ ಅವರ ಮೂಲ ಸಂಖ್ಯೆಗೆ ನೀವೇ ಕರೆ ಮಾಡಿ ಅಥವಾ ಕುಟುಂಬದ ಸೇಫ್ ವರ್ಡ್ ಖಚಿತಪಡಿಸುವುದು",
+        "ಚಾಟ್‌ನಲ್ಲಿ ಬಂದ ಕಾಲರ್-ID APK ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡುವುದು",
+        "ಗುರುತು ಖಚಿತಪಡಿಸಲು ಬ್ಯಾಂಕ್ OTP ಹಂಚಿಕೊಳ್ಳುವುದು"
+      ],
+      "explanation": "AI ಧ್ವನಿ ಅನುಕರಣೆ ಸಾಧ್ಯ; ನೇರ ಮರು-ಕರೆ ಮತ್ತು ಕುಟುಂಬದ ಸೇಫ್ ವರ್ಡ್ ವಂಚನೆಯನ್ನು ತಕ್ಷಣ ಬಯಲಿಗೆಳೆಯುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "सोशल इंजीनियरिंग",
+      "question": "किसी करीबी रिश्तेदार जैसी AI वॉइस-क्लोन इमरजेंसी कॉल से बचने का सबसे मजबूत तरीका क्या है?",
+      "options": [
+        "आवाज़ जानी-पहचानी लगने पर तुरंत आधी रकम भेज देना",
+        "कॉल काटें, रिश्तेदार के सेव नंबर पर खुद कॉल करें या परिवार के गुप्त कोड वर्ड से जांचें",
+        "चैट में भेजा कॉलर-ID APK इंस्टॉल करना",
+        "पहचान पक्की करने के लिए OTP साझा करना"
+      ],
+      "explanation": "AI आवाज़ की नकल कर सकता है; अलग से कॉल-बैक और परिवार का कोड वर्ड इस धोखे को रोक देते हैं।"
+    }
+  },
+  {
+    "question_key": "prac_26",
+    "question_bank": "practice",
+    "category": "Phishing",
+    "difficulty": "advanced",
+    "correct_answer": 2,
+    "en": {
+      "category": "Phishing",
+      "question": "How does a 'quishing' (QR phishing) attack bypass standard text-based link filters?",
+      "options": [
+        "By making the message completely blank",
+        "By sending only audio files",
+        "By hiding the malicious phishing URL or payment URI inside a QR code image",
+        "By turning off HTTPS encryption"
+      ],
+      "explanation": "Always inspect the decoded QR payload before opening any URL or approving any UPI request."
+    },
+    "kn": {
+      "category": "ಫಿಶಿಂಗ್",
+      "question": "'ಕ್ವಿಶಿಂಗ್' (QR phishing) ದಾಳಿ ಸಾಮಾನ್ಯ ಪಠ್ಯ-ಆಧಾರಿತ ಲಿಂಕ್ ಫಿಲ್ಟರ್‌ಗಳನ್ನು ಹೇಗೆ ತಪ್ಪಿಸಿಕೊಳ್ಳುತ್ತದೆ?",
+      "options": [
+        "ಸಂದೇಶವನ್ನು ಸಂಪೂರ್ಣ ಖಾಲಿ ಇಡುವ ಮೂಲಕ",
+        "ಕೇವಲ ಆಡಿಯೋ ಫೈಲ್ ಕಳುಹಿಸುವ ಮೂಲಕ",
+        "ಅಪಾಯಕಾರಿ ಫಿಶಿಂಗ್ URL ಅಥವಾ ಪೇಮೆಂಟ್ ಲಿಂಕ್ ಅನ್ನು QR ಕೋಡ್ ಚಿತ್ರದಲ್ಲಿ ಅಡಗಿಸುವ ಮೂಲಕ",
+        "HTTPS ಎನ್‌ಕ್ರಿಪ್ಶನ್ ಆಫ್ ಮಾಡುವ ಮೂಲಕ"
+      ],
+      "explanation": "ಯಾವುದೇ URL ತೆರೆಯುವ ಅಥವಾ UPI ಅನುಮೋದಿಸುವ ಮೊದಲು ಡಿಕೋಡ್ ಆದ QR ವಿವರ ಪರಿಶೀಲಿಸಿ."
+    },
+    "hi": {
+      "category": "फ़िशिंग",
+      "question": "'क्विशिंग' (QR फ़िशिंग) हमला सामान्य टेक्स्ट-आधारित लिंक फ़िल्टर से कैसे बचता है?",
+      "options": [
+        "संदेश को पूरी तरह खाली रखकर",
+        "केवल ऑडियो फ़ाइल भेजकर",
+        "खतरनाक फ़िशिंग URL या पेमेंट लिंक को QR कोड इमेज के अंदर छिपाकर",
+        "HTTPS एन्क्रिप्शन बंद करके"
+      ],
+      "explanation": "किसी भी लिंक को खोलने या UPI मंज़ूर करने से पहले हमेशा डिकोड किए गए QR कंटेंट की जांच करें।"
+    }
+  },
+  {
+    "question_key": "prac_27",
+    "question_bank": "practice",
+    "category": "Suspicious Links",
+    "difficulty": "advanced",
+    "correct_answer": 0,
+    "en": {
+      "category": "Suspicious Links",
+      "question": "What does a login link pointing directly to a raw IP address like 'http://198.51.100.42/verify.apk' suggest?",
+      "options": [
+        "A high-risk unofficial host bypassing normal domain registration and brand verification",
+        "An officially certified national bank mirror",
+        "Guaranteed malware-free software",
+        "A mandatory government update"
+      ],
+      "explanation": "Legitimate banking and public services use verified domain names, never raw IP download links."
+    },
+    "kn": {
+      "category": "ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು",
+      "question": "'http://198.51.100.42/verify.apk' ನಂತಹ ಕಚ್ಚಾ IP ವಿಳಾಸದ ಲಾಗಿನ್ ಲಿಂಕ್ ಏನನ್ನು ಸೂಚಿಸುತ್ತದೆ?",
+      "options": [
+        "ಸಾಮಾನ್ಯ ಡೊಮೇನ್ ನೋಂದಣಿ ತಪ್ಪಿಸಿಕೊಂಡ ಹೆಚ್ಚಿನ ಅಪಾಯದ ಅನಧಿಕೃತ ಹೋಸ್ಟ್",
+        "ಅಧಿಕೃತವಾಗಿ ಪ್ರಮಾಣೀಕೃತ ರಾಷ್ಟ್ರೀಯ ಬ್ಯಾಂಕ್ ಮಿರರ್",
+        "ಖಚಿತ ಮಾಲ್‌ವೇರ್-ಮುಕ್ತ ಸಾಫ್ಟ್‌ವೇರ್",
+        "ಕಡ್ಡಾಯ ಸರ್ಕಾರಿ ಅಪ್‌ಡೇಟ್"
+      ],
+      "explanation": "ನಿಜವಾದ ಬ್ಯಾಂಕಿಂಗ್ ಮತ್ತು ಸಾರ್ವಜನಿಕ ಸೇವೆಗಳು ಪರಿಶೀಲಿಸಿದ ಡೊಮೇನ್ ಬಳಸುತ್ತವೆ, ಕಚ್ಚಾ IP ಅಲ್ಲ."
+    },
+    "hi": {
+      "category": "संदिग्ध लिंक",
+      "question": "'http://198.51.100.42/verify.apk' जैसा सीधा IP एड्रेस लिंक क्या दर्शाता है?",
+      "options": [
+        "वैध डोमेन पंजीकरण से बचने वाला उच्च जोखिम वाला अनौपचारिक होस्ट",
+        "आधिकारिक रूप से प्रमाणित राष्ट्रीय बैंक मिरर",
+        "गारंटीड मालवेयर-मुक्त सॉफ्टवेयर",
+        "अनिवार्य सरकारी अपडेट"
+      ],
+      "explanation": "असली बैंकिंग और सार्वजनिक सेवाएं कभी सीधे IP एड्रेस से डाउनलोड या लॉगिन नहीं करातीं।"
+    }
+  },
+  {
+    "question_key": "prac_28",
+    "question_bank": "practice",
+    "category": "OTP Fraud",
+    "difficulty": "advanced",
+    "correct_answer": 3,
+    "en": {
+      "category": "OTP Fraud",
+      "question": "How does a USSD call-forwarding scam (e.g., dialing codes like *401# or *21*) help attackers?",
+      "options": [
+        "It speeds up mobile internet",
+        "It disables spam SMS automatically",
+        "It boosts Bluetooth audio quality",
+        "It silently redirects incoming verification calls and OTP voice alerts to the attacker's number"
+      ],
+      "explanation": "Never dial unfamiliar USSD codes dictated by callers pretending to be couriers or support staff."
+    },
+    "kn": {
+      "category": "OTP ವಂಚನೆ",
+      "question": "USSD ಕಾಲ್-ಫಾರ್ವರ್ಡಿಂಗ್ ವಂಚನೆ (*401# / *21*) ವಂಚಕರಿಗೆ ಹೇಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ?",
+      "options": [
+        "ಮೊಬೈಲ್ ಇಂಟರ್‌ನೆಟ್ ವೇಗಗೊಳಿಸುತ್ತದೆ",
+        "ಸ್ಪ್ಯಾಮ್ SMS ಅನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನಿಲ್ಲಿಸುತ್ತದೆ",
+        "ಬ್ಲೂಟೂತ್ ಆಡಿಯೋ ಗುಣಮಟ್ಟ ಹೆಚ್ಚಿಸುತ್ತದೆ",
+        "ಬರುವ ಪರಿಶೀಲನಾ ಕರೆ ಮತ್ತು ಧ್ವನಿ OTP ಗಳನ್ನು ರಹಸ್ಯವಾಗಿ ವಂಚಕರ ಸಂಖ್ಯೆಗೆ ತಿರುಗಿಸುತ್ತದೆ"
+      ],
+      "explanation": "ಕೊರಿಯರ್ ಅಥವಾ ಸಪೋರ್ಟ್ ಎಂದು ಹೇಳುವ ಅಪರಿಚಿತರು ಸೂಚಿಸಿದ USSD ಕೋಡ್‌ಗಳನ್ನು ಎಂದಿಗೂ ಡಯಲ್ ಮಾಡಬೇಡಿ."
+    },
+    "hi": {
+      "category": "OTP धोखाधड़ी",
+      "question": "USSD कॉल-फॉरवर्डिंग स्कैम (*401# या *21* जैसे कोड) हमलावरों की मदद कैसे करता है?",
+      "options": [
+        "यह मोबाइल इंटरनेट तेज़ करता है",
+        "यह स्पैम SMS रोकता है",
+        "यह ब्लूटूथ ऑडियो बेहतर करता है",
+        "यह आने वाली सत्यापन कॉल्स और वॉइस OTP को चुपचाप ठग के नंबर पर भेज देता है"
+      ],
+      "explanation": "कूरियर या सपोर्ट बनकर बताए गए अनजान USSD कोड कभी डायल न करें।"
+    }
+  },
+  {
+    "question_key": "prac_29",
+    "question_bank": "practice",
+    "category": "Investment Fraud",
+    "difficulty": "advanced",
+    "correct_answer": 1,
+    "en": {
+      "category": "Investment Fraud",
+      "question": "Why do fraudulent investment apps sometimes display a fake high 'wallet balance' inside the app after you deposit money?",
+      "options": [
+        "Because bank interest is 500% per month",
+        "To lure victims into paying even larger 'withdrawal taxes' or 'unlock fees' before blocking them",
+        "To comply with stock exchange law",
+        "Because of automatic currency conversion"
+      ],
+      "explanation": "Numbers shown inside an unofficial app are completely fabricated to encourage additional deposits."
+    },
+    "kn": {
+      "category": "ಹೂಡಿಕೆ ವಂಚನೆ",
+      "question": "ನಕಲಿ ಹೂಡಿಕೆ ಆ್ಯಪ್‌ಗಳು ಠೇವಣಿ ಮಾಡಿದ ನಂತರ ಆ್ಯಪ್ ಒಳಗೆ ಹೆಚ್ಚಿನ ನಕಲಿ 'ವಾಲೆಟ್ ಬ್ಯಾಲೆನ್ಸ್' ಏಕೆ ತೋರಿಸುತ್ತವೆ?",
+      "options": [
+        "ಬ್ಯಾಂಕ್ ಬಡ್ಡಿ ತಿಂಗಳಿಗೆ 500% ಇರುವುದರಿಂದ",
+        "ಖಾತೆ ಬ್ಲಾಕ್ ಮಾಡುವ ಮೊದಲು ದೊಡ್ಡ 'ವಿತ್‌ಡ್ರಾ ತೆರಿಗೆ' ಅಥವಾ 'ಅನ್‌ಲಾಕ್ ಶುಲ್ಕ' ವಸೂಲಿ ಮಾಡಲು",
+        "ಷೇರು ಮಾರುಕಟ್ಟೆ ಕಾನೂನು ಪಾಲಿಸಲು",
+        "ಸ್ವಯಂಚಾಲಿತ ಕರೆನ್ಸಿ ಬದಲಾವಣೆಯಿಂದ"
+      ],
+      "explanation": "ಅನಧಿಕೃತ ಆ್ಯಪ್ ಒಳಗೆ ಕಾಣಿಸುವ ಅಂಕಿಗಳು ಸಂಪೂರ್ಣ ನಕಲಿಯಾಗಿರುತ್ತವೆ — ಇನ್ನಷ್ಟು ಹಣ ಹಾಕಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "निवेश धोखाधड़ी",
+      "question": "नकली निवेश ऐप पैसा जमा करने के बाद ऐप के भीतर बहुत बढ़ा हुआ 'वॉलेट बैलेंस' क्यों दिखाते हैं?",
+      "options": [
+        "क्योंकि बैंक ब्याज 500% मासिक होता है",
+        "अकाउंट ब्लॉक करने से पहले 'निकासी टैक्स' या 'अनलॉक फीस' के नाम पर और पैसे वसूलने के लिए",
+        "स्टॉक एक्सचेंज नियम मानने के लिए",
+        "स्वचालित करेंसी रूपांतरण से"
+      ],
+      "explanation": "अनौपचारिक ऐप में दिखने वाले मुनाफे के आंकड़े पूरी तरह फर्जी होते हैं ताकि आप और पैसे जमा करें।"
+    }
+  },
+  {
+    "question_key": "prac_30",
+    "question_bank": "practice",
+    "category": "Cybercrime Reporting",
+    "difficulty": "advanced",
+    "correct_answer": 2,
+    "en": {
+      "category": "Cybercrime Reporting",
+      "question": "Why should CyberShield's static risk score NEVER be described as '100% Safe' or a verified legal probability of fraud?",
+      "options": [
+        "Because scores are picked randomly",
+        "Because Python cannot compute percentages",
+        "Because even clean-looking inputs can hide novel threats or compromised legitimate accounts",
+        "Because HTTPS removes all risk"
+      ],
+      "explanation": "Risk scores are transparent rule-based warning indicators, never an absolute guarantee of safety."
+    },
+    "kn": {
+      "category": "ಸೈಬರ್ ಅಪರಾಧ ವರದಿ",
+      "question": "CyberShield ನ ಸ್ಟ್ಯಾಟಿಕ್ ಅಪಾಯ ಅಂಕವನ್ನು ಎಂದಿಗೂ '100% ಸುರಕ್ಷಿತ' ಎಂದು ಏಕೆ ಹೇಳಬಾರದು?",
+      "options": [
+        "ಅಂಕಗಳನ್ನು ಯಾದೃಚ್ಛಿಕವಾಗಿ ಆರಿಸುವುದರಿಂದ",
+        "Python ಶೇಕಡಾವಾರು ಲೆಕ್ಕ ಹಾಕಲಾರದು",
+        "ಸ್ವಚ್ಛವಾಗಿ ಕಾಣುವ ಇನ್‌ಪುಟ್‌ಗಳಲ್ಲೂ ಹೊಸ ವಂಚನೆಗಳು ಅಥವಾ ಹ್ಯಾಕ್ ಆದ ನಿಜವಾದ ಖಾತೆಗಳು ಅಡಗಿರಬಹುದು",
+        "HTTPS ಎಲ್ಲಾ ಅಪಾಯವನ್ನು ತೆಗೆದುಹಾಕುವುದರಿಂದ"
+      ],
+      "explanation": "ಅಪಾಯ ಅಂಕಗಳು ನಿಯಮ-ಆಧಾರಿತ ಎಚ್ಚರಿಕೆ ಸೂಚಕಗಳಷ್ಟೇ, ಸಂಪೂರ್ಣ ಸುರಕ್ಷತೆಯ ಭರವಸೆ ಅಲ್ಲ."
+    },
+    "hi": {
+      "category": "साइबर अपराध रिपोर्टिंग",
+      "question": "CyberShield के स्टैटिक जोखिम स्कोर को कभी भी '100% सुरक्षित' या कानूनी गारंटी क्यों नहीं कहा जाना चाहिए?",
+      "options": [
+        "क्योंकि स्कोर रैंडम तरीके से चुने जाते हैं",
+        "क्योंकि Python प्रतिशत नहीं निकाल सकता",
+        "साफ दिखने वाले इनपुट में भी नए खतरे या हैक किए गए असली खाते छिपे हो सकते हैं",
+        "क्योंकि HTTPS सभी जोखिम हटा देता है"
+      ],
+      "explanation": "जोखिम स्कोर केवल नियम-आधारित चेतावनी संकेत हैं, पूर्ण सुरक्षा की गारंटी नहीं।"
+    }
+  }
+]

@@ -1,0 +1,617 @@
+[
+  {
+    "question_key": "pre_01",
+    "question_bank": "pre",
+    "objective": "obj_01_phishing",
+    "category": "Phishing",
+    "difficulty": "beginner",
+    "correct_answer": 1,
+    "en": {
+      "category": "Phishing",
+      "question": "You receive an email claiming your bank account will be locked in 3 hours unless you sign in through an attached link. What is the safest response?",
+      "options": [
+        "Open the link quickly and sign in before the deadline",
+        "Ignore the link and check your account through the official bank app or branch",
+        "Reply to the email asking whether it is genuine",
+        "Forward the email to classmates to check if it opens"
+      ],
+      "explanation": "Urgency and account-lock threats are classic phishing hooks. Always verify through official apps or branches directly."
+    },
+    "kn": {
+      "category": "ಫಿಶಿಂಗ್",
+      "question": "ಲಗತ್ತಿಸಿದ ಲಿಂಕ್ ಮೂಲಕ ಸೈನ್ ಇನ್ ಮಾಡದಿದ್ದರೆ 3 ಗಂಟೆಗಳಲ್ಲಿ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆ ಲಾಕ್ ಆಗುತ್ತದೆ ಎಂದು ಇಮೇಲ್ ಬಂದರೆ ಸುರಕ್ಷಿತ ಕ್ರಮ ಯಾವುದು?",
+      "options": [
+        "ಗಡುವಿಗೂ ಮುನ್ನ ಬೇಗ ಲಿಂಕ್ ತೆರೆದು ಸೈನ್ ಇನ್ ಮಾಡುವುದು",
+        "ಲಿಂಕ್ ನಿರ್ಲಕ್ಷಿಸಿ ಅಧಿಕೃತ ಬ್ಯಾಂಕ್ ಆ್ಯಪ್ ಅಥವಾ ಶಾಖೆಯಲ್ಲಿ ಖಾತೆ ಪರಿಶೀಲಿಸುವುದು",
+        "ಅದು ನಿಜವೇ ಎಂದು ಇಮೇಲ್‌ಗೆ ರಿಪ್ಲೈ ಮಾಡಿ ಕೇಳುವುದು",
+        "ತೆರೆಯುತ್ತದೆಯೇ ನೋಡಲು ಸಹಪಾಠಿಗಳಿಗೆ ಫಾರ್ವರ್ಡ್ ಮಾಡುವುದು"
+      ],
+      "explanation": "ತುರ್ತು ಗಡುವು ಮತ್ತು ಖಾತೆ ಲಾಕ್ ಬೆದರಿಕೆಗಳು ಫಿಶಿಂಗ್ ತಂತ್ರಗಳು. ಯಾವಾಗಲೂ ಅಧಿಕೃತ ಆ್ಯಪ್ ಅಥವಾ ಶಾಖೆಯಲ್ಲಿ ಪರಿಶೀಲಿಸಿ."
+    },
+    "hi": {
+      "category": "फ़िशिंग",
+      "question": "आपको एक ईमेल मिलता है कि लिंक से लॉगिन न करने पर 3 घंटे में आपका बैंक खाता लॉक हो जाएगा। सबसे सुरक्षित कदम क्या है?",
+      "options": [
+        "समय सीमा से पहले तुरंत लिंक खोलकर साइन इन करना",
+        "लिंक अनदेखा करके आधिकारिक बैंक ऐप या शाखा से खाते की जांच करना",
+        "ईमेल का जवाब देकर पूछना कि यह असली है या नहीं",
+        "जांचने के लिए ईमेल सहपाठियों को फॉरवर्ड करना"
+      ],
+      "explanation": "जल्दबाज़ी और खाता लॉक होने की धमकी फ़िशिंग का सामान्य तरीका है। हमेशा आधिकारिक ऐप या शाखा से ही जांच करें।"
+    }
+  },
+  {
+    "question_key": "pre_02",
+    "question_bank": "pre",
+    "objective": "obj_02_digital_arrest",
+    "category": "Digital Arrest",
+    "difficulty": "beginner",
+    "correct_answer": 2,
+    "en": {
+      "category": "Digital Arrest",
+      "question": "A uniformed caller on a video call says you are under 'digital arrest' for an illegal parcel and must stay on camera without informing family. Is this legal in India?",
+      "options": [
+        "Yes, if the caller shows a police logo",
+        "Yes, for international courier investigations",
+        "No — 'digital arrest' over video call does not exist in Indian law",
+        "Only if they send a PDF warrant"
+      ],
+      "explanation": "Indian law enforcement NEVER places citizens under digital arrest on video calls. Hang up and verify via official channels."
+    },
+    "kn": {
+      "category": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್",
+      "question": "ಸಮವಸ್ತ್ರಧಾರಿ ವ್ಯಕ್ತಿ ವಿಡಿಯೋ ಕಾಲ್‌ನಲ್ಲಿ ಅಕ್ರಮ ಪಾರ್ಸೆಲ್ ಕಾರಣ ನೀವು 'ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್'ನಲ್ಲಿದ್ದೀರಿ, ಕುಟುಂಬಕ್ಕೆ ಹೇಳಬೇಡಿ ಎನ್ನುತ್ತಾರೆ. ಇದು ಭಾರತದಲ್ಲಿ ಕಾನೂನುಬದ್ಧವೇ?",
+      "options": [
+        "ಹೌದು, ಕಾಲರ್ ಪೊಲೀಸ್ ಲೋಗೋ ತೋರಿಸಿದರೆ",
+        "ಹೌದು, ಅಂತಾರಾಷ್ಟ್ರೀಯ ಕೊರಿಯರ್ ತನಿಖೆಗಾಗಿ",
+        "ಇಲ್ಲ — ಭಾರತೀಯ ಕಾನೂನಿನಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ 'ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್' ಎಂಬುದೇ ಇಲ್ಲ",
+        "ಅವರು PDF ವಾರಂಟ್ ಕಳುಹಿಸಿದರೆ ಮಾತ್ರ"
+      ],
+      "explanation": "ಭಾರತೀಯ ಪೊಲೀಸ್ ಎಂದಿಗೂ ವಿಡಿಯೋ ಕಾಲ್ ಮೂಲಕ 'ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್' ಮಾಡುವುದಿಲ್ಲ. ಕರೆ ಕಟ್ ಮಾಡಿ ಅಧಿಕೃತವಾಗಿ ಪರಿಶೀಲಿಸಿ."
+    },
+    "hi": {
+      "category": "डिजिटल अरेस्ट",
+      "question": "वीडियो कॉल पर वर्दी पहने व्यक्ति कहता है कि अवैध पार्सल के कारण आप 'डिजिटल अरेस्ट' में हैं और परिवार को न बताएं। क्या यह भारत में कानूनी है?",
+      "options": [
+        "हाँ, अगर कॉलर पुलिस लोगो दिखाता है",
+        "हाँ, अंतरराष्ट्रीय कूरियर जांच के लिए",
+        "नहीं — भारतीय कानून में वीडियो कॉल पर 'डिजिटल अरेस्ट' होता ही नहीं",
+        "केवल तब जब वे PDF वारंट भेजें"
+      ],
+      "explanation": "भारतीय कानून प्रवर्तन एजेंसियां कभी वीडियो कॉल पर डिजिटल अरेस्ट नहीं करतीं। तुरंत कॉल काटकर आधिकारिक रूप से जांच करें।"
+    }
+  },
+  {
+    "question_key": "pre_03",
+    "question_bank": "pre",
+    "objective": "obj_03_malicious_apps",
+    "category": "Malicious Applications",
+    "difficulty": "intermediate",
+    "correct_answer": 1,
+    "en": {
+      "category": "Malicious Applications",
+      "question": "Why is installing an APK file sent by an unknown WhatsApp contact (such as a wedding card viewer) dangerous?",
+      "options": [
+        "It reduces screen brightness permanently",
+        "It can contain spyware that reads SMS OTPs and hijacks banking apps",
+        "It stops your camera from taking selfies",
+        "It disables WhatsApp emojis"
+      ],
+      "explanation": "Messaging-app APK files bypass Play Store security checks and frequently steal OTPs, contacts, and financial data."
+    },
+    "kn": {
+      "category": "ಅಪಾಯಕಾರಿ ಆ್ಯಪ್‌ಗಳು",
+      "question": "ಅಪರಿಚಿತ WhatsApp ಸಂಪರ್ಕದಿಂದ ಬಂದ APK ಫೈಲ್ (ಉದಾ: ಮದುವೆ ಕಾರ್ಡ್ ಆ್ಯಪ್) ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡುವುದು ಏಕೆ ಅಪಾಯಕಾರಿ?",
+      "options": [
+        "ಅದು ಸ್ಕ್ರೀನ್ ಬ್ರೈಟ್‌ನೆಸ್ ಅನ್ನು ಶಾಶ್ವತವಾಗಿ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ",
+        "ಅದರಲ್ಲಿ SMS OTP ಓದುವ ಮತ್ತು ಬ್ಯಾಂಕಿಂಗ್ ಆ್ಯಪ್ ಕದಿಯುವ ಸ್ಪೈವೇರ್ ಇರಬಹುದು",
+        "ಅದು ಸೆಲ್ಫಿ ಕ್ಯಾಮೆರಾ ನಿಲ್ಲಿಸುತ್ತದೆ",
+        "ಅದು WhatsApp ಎಮೋಜಿಗಳನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ"
+      ],
+      "explanation": "WhatsApp APK ಫೈಲ್‌ಗಳು Play Store ಪರಿಶೀಲನೆಯನ್ನು ತಪ್ಪಿಸಿಕೊಂಡು OTP ಮತ್ತು ಬ್ಯಾಂಕಿಂಗ್ ಡೇಟಾ ಕದಿಯಬಹುದು."
+    },
+    "hi": {
+      "category": "खतरनाक ऐप्स",
+      "question": "किसी अनजान WhatsApp नंबर से भेजी गई APK फ़ाइल (जैसे शादी का कार्ड ऐप) इंस्टॉल करना खतरनाक क्यों है?",
+      "options": [
+        "इससे स्क्रीन की चमक स्थायी रूप से कम हो जाती है",
+        "इसमें SMS OTP पढ़ने और बैंकिंग ऐप हाइजैक करने वाला स्पाइवेयर हो सकता है",
+        "इससे सेल्फी कैमरा बंद हो जाता है",
+        "इससे WhatsApp इमोजी काम नहीं करते"
+      ],
+      "explanation": "मैसेजिंग ऐप से आए APK प्ले स्टोर जांच के बिना होते हैं और अक्सर OTP, कॉन्टैक्ट और बैंकिंग डेटा चुराते हैं।"
+    }
+  },
+  {
+    "question_key": "pre_04",
+    "question_bank": "pre",
+    "objective": "obj_04_otp_fraud",
+    "category": "OTP Fraud",
+    "difficulty": "beginner",
+    "correct_answer": 0,
+    "en": {
+      "category": "OTP Fraud",
+      "question": "A caller claims they accidentally sent their bank refund OTP to your phone and politely asks you to read it back. What should you do?",
+      "options": [
+        "Refuse and disconnect — that OTP could authorize a debit or takeover on your own account",
+        "Read out the OTP because they sounded polite",
+        "Read only the last four digits",
+        "Forward the SMS text to their WhatsApp"
+      ],
+      "explanation": "Never read or forward an OTP to anyone. Attackers trigger logins or payments on your account and use social excuses to collect the code."
+    },
+    "kn": {
+      "category": "OTP ವಂಚನೆ",
+      "question": "ತಮ್ಮ ಬ್ಯಾಂಕ್ ರೀಫಂಡ್ OTP ತಪ್ಪಾಗಿ ನಿಮ್ಮ ಫೋನ್‌ಗೆ ಬಂದಿದೆ ಎಂದು ವಿನಮ್ರವಾಗಿ ಕೇಳುವ ಕಾಲರ್‌ಗೆ ಏನು ಮಾಡಬೇಕು?",
+      "options": [
+        "ನಿರಾಕರಿಸಿ ಕರೆ ಕಟ್ ಮಾಡಿ — ಆ OTP ನಿಮ್ಮ ಖಾತೆಯಿಂದ ಹಣ ಕಟ್ ಮಾಡಲು ಅಥವಾ ಖಾತೆ ವಶಪಡಿಸಿಕೊಳ್ಳಲು ಬಳಸಬಹುದು",
+        "ವಿನಮ್ರವಾಗಿ ಮಾತನಾಡಿದ್ದರಿಂದ OTP ಓದಿ ಹೇಳುತ್ತೇನೆ",
+        "ಕೊನೆಯ ನಾಲ್ಕು ಅಂಕಿಗಳನ್ನು ಮಾತ್ರ ಹೇಳುತ್ತೇನೆ",
+        "SMS ಅನ್ನು ಅವರ WhatsApp ಗೆ ಫಾರ್ವರ್ಡ್ ಮಾಡುತ್ತೇನೆ"
+      ],
+      "explanation": "OTP ಅನ್ನು ಎಂದಿಗೂ ಯಾರಿಗೂ ಓದಬೇಡಿ ಅಥವಾ ಫಾರ್ವರ್ಡ್ ಮಾಡಬೇಡಿ. ವಂಚಕರು ಸಹಾಯದ ನೆಪದಲ್ಲಿ ನಿಮ್ಮ ಕೋಡ್ ಪಡೆಯುತ್ತಾರೆ."
+    },
+    "hi": {
+      "category": "OTP धोखाधड़ी",
+      "question": "एक कॉलर विनम्रता से कहता है कि उसके बैंक रिफंड का OTP गलती से आपके फोन पर आ गया है और उसे बता दें। आपको क्या करना चाहिए?",
+      "options": [
+        "मना करें और कॉल काट दें — वह OTP आपके अपने खाते से पैसे कटने या हाइजैक होने का हो सकता है",
+        "क्योंकि वह विनम्र है इसलिए OTP बता दें",
+        "केवल अंतिम चार अंक बता दें",
+        "वह SMS उनके WhatsApp पर फॉरवर्ड कर दें"
+      ],
+      "explanation": "कभी किसी को OTP न बताएं और न फॉरवर्ड करें। ठग मीठी बातों से आपके ही खाते का कोड हासिल करते हैं।"
+    }
+  },
+  {
+    "question_key": "pre_05",
+    "question_bank": "pre",
+    "objective": "obj_05_upi_qr",
+    "category": "UPI and QR Scams",
+    "difficulty": "beginner",
+    "correct_answer": 2,
+    "en": {
+      "category": "UPI and QR Scams",
+      "question": "You are selling a bicycle online. The buyer sends a QR code and tells you to scan it and type your UPI PIN to receive ₹6,000. What actually happens if you enter your PIN?",
+      "options": [
+        "₹6,000 is credited to your account immediately",
+        "The buyer's address is verified",
+        "Money is DEDUCTED from your bank account",
+        "Nothing happens unless you tap twice"
+      ],
+      "explanation": "You NEVER enter your UPI PIN to receive money. Typing your PIN always approves an outgoing payment."
+    },
+    "kn": {
+      "category": "UPI ಮತ್ತು QR ವಂಚನೆಗಳು",
+      "question": "ನೀವು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಸೈಕಲ್ ಮಾರುತ್ತಿದ್ದೀರಿ. ₹6,000 ಪಡೆಯಲು QR ಸ್ಕ್ಯಾನ್ ಮಾಡಿ UPI ಪಿನ್ ಹಾಕಿ ಎಂದು ಖರೀದಿದಾರ ಹೇಳುತ್ತಾರೆ. ಪಿನ್ ಹಾಕಿದರೆ ನಿಜವಾಗಿ ಏನಾಗುತ್ತದೆ?",
+      "options": [
+        "ನಿಮ್ಮ ಖಾತೆಗೆ ತಕ್ಷಣ ₹6,000 ಜಮಾ ಆಗುತ್ತದೆ",
+        "ಖರೀದಿದಾರರ ವಿಳಾಸ ಪರಿಶೀಲನೆಯಾಗುತ್ತದೆ",
+        "ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆಯಿಂದ ಹಣ ಕಟ್ ಆಗುತ್ತದೆ",
+        "ಎರಡು ಬಾರಿ ಒತ್ತದಿದ್ದರೆ ಏನೂ ಆಗುವುದಿಲ್ಲ"
+      ],
+      "explanation": "ಹಣ ಸ್ವೀಕರಿಸಲು ಎಂದಿಗೂ UPI ಪಿನ್ ನಮೂದಿಸುವುದಿಲ್ಲ. ಪಿನ್ ಹಾಕಿದರೆ ಯಾವಾಗಲೂ ನಿಮ್ಮ ಖಾತೆಯಿಂದ ಹಣ ಹೊರಗೆ ಹೋಗುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "UPI और QR स्कैम",
+      "question": "आप ऑनलाइन साइकिल बेच रहे हैं। खरीदार QR कोड भेजकर ₹6,000 प्राप्त करने के लिए UPI पिन डालने को कहता है। पिन डालने पर वास्तव में क्या होगा?",
+      "options": [
+        "₹6,000 तुरंत आपके खाते में आ जाएंगे",
+        "खरीदार का पता सत्यापित होगा",
+        "आपके बैंक खाते से पैसे कट जाएंगे",
+        "दो बार न दबाने तक कुछ नहीं होगा"
+      ],
+      "explanation": "पैसे प्राप्त करने के लिए कभी UPI पिन नहीं डाला जाता। पिन डालने से हमेशा आपके खाते से पैसे निकलते हैं।"
+    }
+  },
+  {
+    "question_key": "pre_06",
+    "question_bank": "pre",
+    "objective": "obj_06_fake_internship",
+    "category": "Fake Internships",
+    "difficulty": "intermediate",
+    "correct_answer": 1,
+    "en": {
+      "category": "Fake Internships",
+      "question": "A message congratulates you on winning a paid remote internship with a ₹35,000 stipend, asking for a ₹999 'refundable registration fee' today. What is this?",
+      "options": [
+        "Standard campus placement procedure",
+        "A likely fake internship / advance-fee recruitment scam",
+        "A government skill-development mandate",
+        "An automatic tax deduction"
+      ],
+      "explanation": "Genuine employers and internships never charge candidates upfront registration or confirmation fees."
+    },
+    "kn": {
+      "category": "ನಕಲಿ ಇಂಟರ್ನ್‌ಶಿಪ್‌ಗಳು",
+      "question": "₹35,000 ಸ್ಟೈಪೆಂಡ್‌ನ ಪೇಯ್ಡ್ ಇಂಟರ್ನ್‌ಶಿಪ್‌ಗೆ ಆಯ್ಕೆಯಾಗಿದ್ದೀರಿ, ಇಂದು ₹999 'ಮರುಪಾವತಿ ನೋಂದಣಿ ಶುಲ್ಕ' ಪಾವತಿಸಿ ಎಂಬ ಸಂದೇಶ ಬಂದರೆ ಅದು ಏನು?",
+      "options": [
+        "ಸಾಮಾನ್ಯ ಕ್ಯಾಂಪಸ್ ಪ್ಲೇಸ್‌ಮೆಂಟ್ ವಿಧಾನ",
+        "ಬಹುಶಃ ನಕಲಿ ಇಂಟರ್ನ್‌ಶಿಪ್ / ಮುಂಗಡ-ಶುಲ್ಕ ವಂಚನೆ",
+        "ಸರ್ಕಾರಿ ಕೌಶಲ್ಯ ಅಭಿವೃದ್ಧಿ ನಿಯಮ",
+        "ಸ್ವಯಂಚಾಲಿತ ತೆರಿಗೆ ಕಡಿತ"
+      ],
+      "explanation": "ನಿಜವಾದ ಕಂಪನಿಗಳು ಮತ್ತು ಇಂಟರ್ನ್‌ಶಿಪ್‌ಗಳು ಎಂದಿಗೂ ಅಭ್ಯರ್ಥಿಗಳಿಂದ ಮುಂಗಡ ನೋಂದಣಿ ಶುಲ್ಕ ಕೇಳುವುದಿಲ್ಲ."
+    },
+    "hi": {
+      "category": "नकली इंटर्नशिप",
+      "question": "एक संदेश कहता है कि आप ₹35,000 स्टाइपेंड वाली पेड इंटर्नशिप के लिए चुन लिए गए हैं और आज ₹999 'रिफंडेबल रजिस्ट्रेशन फीस' जमा करें। यह क्या है?",
+      "options": [
+        "सामान्य कैंपस प्लेसमेंट प्रक्रिया",
+        "एक संभावित नकली इंटर्नशिप / एडवांस-फीस भर्ती स्कैम",
+        "सरकारी कौशल विकास नियम",
+        "स्वचालित टैक्स कटौती"
+      ],
+      "explanation": "असली नियोक्ता और इंटर्नशिप कभी भी उम्मीदवारों से पहले रजिस्ट्रेशन या कन्फर्मेशन फीस नहीं मांगते।"
+    }
+  },
+  {
+    "question_key": "pre_07",
+    "question_bank": "pre",
+    "objective": "obj_07_investment_fraud",
+    "category": "Investment Fraud",
+    "difficulty": "intermediate",
+    "correct_answer": 3,
+    "en": {
+      "category": "Investment Fraud",
+      "question": "Which promise in an online trading group is the clearest sign of investment fraud?",
+      "options": [
+        "Explaining how mutual fund risks work",
+        "Recommending you consult a SEBI-registered advisor",
+        "Warning that market returns fluctuate",
+        "Guaranteeing triple returns in 3 days with zero risk of loss"
+      ],
+      "explanation": "Every genuine market investment carries risk. Guaranteed rapid multiplication of money is a hallmark of investment scams."
+    },
+    "kn": {
+      "category": "ಹೂಡಿಕೆ ವಂಚನೆ",
+      "question": "ಆನ್‌ಲೈನ್ ಟ್ರೇಡಿಂಗ್ ಗ್ರೂಪ್‌ನಲ್ಲಿ ಯಾವ ಭರವಸೆಯು ಹೂಡಿಕೆ ವಂಚನೆಯ ಅತ್ಯಂತ ಸ್ಪಷ್ಟ ಚಿಹ್ನೆ?",
+      "options": [
+        "ಮ್ಯೂಚುವಲ್ ಫಂಡ್ ಅಪಾಯಗಳನ್ನು ವಿವರಿಸುವುದು",
+        "SEBI ನೋಂದಾಯಿತ ಸಲಹೆಗಾರರನ್ನು ಸಂಪರ್ಕಿಸಲು ಸೂಚಿಸುವುದು",
+        "ಮಾರುಕಟ್ಟೆ ಲಾಭ ಏರಿಳಿತವಾಗುತ್ತದೆ ಎಂದು ಎಚ್ಚರಿಸುವುದು",
+        "ಯಾವುದೇ ನಷ್ಟವಿಲ್ಲದೆ 3 ದಿನಗಳಲ್ಲಿ ಮೂರು ಪಟ್ಟು ಖಚಿತ ಲಾಭ ನೀಡುವ ಭರವಸೆ"
+      ],
+      "explanation": "ಪ್ರತಿ ನಿಜವಾದ ಹೂಡಿಕೆಯಲ್ಲೂ ಅಪಾಯವಿರುತ್ತದೆ. ಕಡಿಮೆ ಅವಧಿಯಲ್ಲಿ ಖಚಿತ ಮೂರು ಪಟ್ಟು ಲಾಭ ನೀಡುವುದು ವಂಚನೆಯ ಸ್ಪಷ್ಟ ಚಿಹ್ನೆ."
+    },
+    "hi": {
+      "category": "निवेश धोखाधड़ी",
+      "question": "ऑनलाइन ट्रेडिंग ग्रुप में कौन-सा वादा निवेश धोखाधड़ी का सबसे स्पष्ट संकेत है?",
+      "options": [
+        "म्यूचुअल फंड के जोखिम समझाना",
+        "SEBI-रजिस्टर्ड सलाहकार से पूछने की सलाह देना",
+        "बाज़ार के उतार-चढ़ाव की चेतावनी देना",
+        "बिना किसी नुकसान के 3 दिनों में तीन गुना पक्के रिटर्न की गारंटी"
+      ],
+      "explanation": "हर असली निवेश में जोखिम होता है। कम समय में बिना जोखिम के निश्चित दोगुना-तिगुना लाभ निवेश स्कैम की पहचान है।"
+    }
+  },
+  {
+    "question_key": "pre_08",
+    "question_bank": "pre",
+    "objective": "obj_08_password_security",
+    "category": "Password Security",
+    "difficulty": "beginner",
+    "correct_answer": 2,
+    "en": {
+      "category": "Password Security",
+      "question": "Which password practice keeps your online accounts safest?",
+      "options": [
+        "Using your birthdate on every site so you never forget it",
+        "Saving passwords publicly in a social media bio",
+        "Using unique long passphrases and enabling Two-Factor Authentication (2FA)",
+        "Sharing one password among all family members for banking"
+      ],
+      "explanation": "Unique long passphrases prevent credential-stuffing attacks, and 2FA blocks unauthorized logins even after a leak."
+    },
+    "kn": {
+      "category": "ಪಾಸ್‌ವರ್ಡ್ ಸುರಕ್ಷತೆ",
+      "question": "ಯಾವ ಪಾಸ್‌ವರ್ಡ್ ಅಭ್ಯಾಸವು ನಿಮ್ಮ ಆನ್‌ಲೈನ್ ಖಾತೆಗಳನ್ನು ಅತ್ಯಂತ ಸುರಕ್ಷಿತವಾಗಿಡುತ್ತದೆ?",
+      "options": [
+        "ಮರೆಯದಿರಲು ಪ್ರತಿ ಸೈಟ್‌ನಲ್ಲೂ ಜನ್ಮದಿನಾಂಕ ಬಳಸುವುದು",
+        "ಸೋಶಿಯಲ್ ಮೀಡಿಯಾ ಬಯೋದಲ್ಲಿ ಪಾಸ್‌ವರ್ಡ್ ಉಳಿಸುವುದು",
+        "ವಿಭಿನ್ನ ಉದ್ದ ಪಾಸ್‌ಫ್ರೇಸ್ ಬಳಸುವುದು ಮತ್ತು Two-Factor Authentication (2FA) ಆನ್ ಮಾಡುವುದು",
+        "ಬ್ಯಾಂಕಿಂಗ್‌ಗಾಗಿ ಕುಟುಂಬದವರೆಲ್ಲ ಒಂದೇ ಪಾಸ್‌ವರ್ಡ್ ಹಂಚಿಕೊಳ್ಳುವುದು"
+      ],
+      "explanation": "ಪ್ರತಿ ಖಾತೆಗೆ ಬೇರೆ ಉದ್ದ ಪಾಸ್‌ಫ್ರೇಸ್ ಮತ್ತು 2FA ಬಳಸಿದರೆ ಪಾಸ್‌ವರ್ಡ್ ಸೋರಿಕೆಯಾದರೂ ರಕ್ಷಣೆ ಸಿಗುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "पासवर्ड सुरक्षा",
+      "question": "कौन-सी पासवर्ड आदत आपके ऑनलाइन खातों को सबसे सुरक्षित रखती है?",
+      "options": [
+        "याद रखने के लिए हर साइट पर अपनी जन्मतिथि रखना",
+        "सोशल मीडिया बायो में पासवर्ड सेव करना",
+        "हर खाते के लिए अलग लंबा पासफ़्रेज़ बनाना और Two-Factor Authentication (2FA) चालू करना",
+        "बैंकिंग के लिए एक ही पासवर्ड पूरे परिवार में साझा करना"
+      ],
+      "explanation": "अलग लंबे पासफ़्रेज़ और 2FA का मेल पासवर्ड लीक होने के बाद भी आपके खातों की सुरक्षा करता है।"
+    }
+  },
+  {
+    "question_key": "pre_09",
+    "question_bank": "pre",
+    "objective": "obj_09_social_engineering",
+    "category": "Social Engineering",
+    "difficulty": "intermediate",
+    "correct_answer": 0,
+    "en": {
+      "category": "Social Engineering",
+      "question": "Why do social engineering scammers create extreme urgency and demand secrecy ('do not tell anyone')?",
+      "options": [
+        "To prevent you from thinking calmly or verifying with family and official channels",
+        "To save mobile network bandwidth",
+        "Because banks legally require secret transfers",
+        "To improve audio clarity on calls"
+      ],
+      "explanation": "Emotional pressure and isolation override critical thinking so victims act before checking the facts."
+    },
+    "kn": {
+      "category": "ಸೋಶಿಯಲ್ ಎಂಜಿನಿಯರಿಂಗ್",
+      "question": "ಸೋಶಿಯಲ್ ಎಂಜಿನಿಯರಿಂಗ್ ವಂಚಕರು ತೀವ್ರ ತುರ್ತು ಮತ್ತು ಗೌಪ್ಯತೆ ('ಯಾರಿಗೂ ಹೇಳಬೇಡಿ') ಏಕೆ ಒತ್ತಾಯಿಸುತ್ತಾರೆ?",
+      "options": [
+        "ನೀವು ಶಾಂತವಾಗಿ ಯೋಚಿಸದಂತೆ ಮತ್ತು ಕುಟುಂಬ ಅಥವಾ ಅಧಿಕೃತ ಮೂಲಗಳಿಂದ ಪರಿಶೀಲಿಸದಂತೆ ತಡೆಯಲು",
+        "ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್ ಡೇಟಾ ಉಳಿಸಲು",
+        "ಬ್ಯಾಂಕ್‌ಗಳು ರಹಸ್ಯ ವರ್ಗಾವಣೆಯನ್ನು ಕಡ್ಡಾಯಗೊಳಿಸುವುದರಿಂದ",
+        "ಕರೆ ಸ್ಪಷ್ಟವಾಗಿ ಕೇಳಿಸಲು"
+      ],
+      "explanation": "ಭಾವನಾತ್ಮಕ ಒತ್ತಡ ಮತ್ತು ಒಂಟಿತನದಿಂದ ಜನರು ಪರಿಶೀಲಿಸದೆ ತಕ್ಷಣ ತಪ್ಪು ನಿರ್ಧಾರ ತೆಗೆದುಕೊಳ್ಳುವಂತೆ ಮಾಡಲಾಗುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "सोशल इंजीनियरिंग",
+      "question": "सोशल इंजीनियरिंग ठग अत्यधिक जल्दबाज़ी और गोपनीयता ('किसी को मत बताना') का दबाव क्यों बनाते हैं?",
+      "options": [
+        "ताकि आप शांत होकर सोच न सकें और परिवार या आधिकारिक स्रोतों से जांच न करें",
+        "मोबाइल नेटवर्क डेटा बचाने के लिए",
+        "क्योंकि बैंक गुप्त ट्रांसफर अनिवार्य करते हैं",
+        "कॉल की आवाज़ साफ रखने के लिए"
+      ],
+      "explanation": "डर, जल्दबाज़ी और अकेला करने से पीड़ित सच जांचे बिना ही ठगों के जाल में फंस जाता है।"
+    }
+  },
+  {
+    "question_key": "pre_10",
+    "question_bank": "pre",
+    "objective": "obj_10_data_privacy",
+    "category": "Data Privacy",
+    "difficulty": "intermediate",
+    "correct_answer": 2,
+    "en": {
+      "category": "Data Privacy",
+      "question": "When a hotel or shop asks for an ID copy for routine verification, which version of Aadhaar minimizes misuse risk?",
+      "options": [
+        "Posting the full Aadhaar card on a public story",
+        "Sending unmasked Aadhaar with your bank PIN",
+        "Using Masked Aadhaar (hiding the first 8 digits)",
+        "Sending a screenshot of all OTP SMS messages"
+      ],
+      "explanation": "Masked Aadhaar hides the first 8 digits while remaining valid for standard identity verification."
+    },
+    "kn": {
+      "category": "ಡೇಟಾ ಗೌಪ್ಯತೆ",
+      "question": "ಹೋಟೆಲ್ ಅಥವಾ ಅಂಗಡಿ ಸಾಮಾನ್ಯ ಗುರುತು ಪರಿಶೀಲನೆಗೆ ID ಕೇಳಿದಾಗ ದುರುಪಯೋಗ ತಪ್ಪಿಸಲು ಯಾವ ಆಧಾರ್ ಬಳಸಬೇಕು?",
+      "options": [
+        "ಸಾರ್ವಜನಿಕ ಸ್ಟೋರಿಯಲ್ಲಿ ಪೂರ್ಣ ಆಧಾರ್ ಪೋಸ್ಟ್ ಮಾಡುವುದು",
+        "ಬ್ಯಾಂಕ್ ಪಿನ್ ಜೊತೆಗೆ ಅನ್-ಮಾಸ್ಕ್ಡ್ ಆಧಾರ್ ಕಳುಹಿಸುವುದು",
+        "ಮೊದಲ 8 ಅಂಕಿ ಮರೆಮಾಚಿದ Masked Aadhaar ಬಳಸುವುದು",
+        "ಎಲ್ಲಾ OTP SMS ಗಳ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಕಳುಹಿಸುವುದು"
+      ],
+      "explanation": "Masked Aadhaar ಮೊದಲ 8 ಅಂಕಿಗಳನ್ನು ಮರೆಮಾಚಿ ಸಾಮಾನ್ಯ ಗುರುತು ಪರಿಶೀಲನೆಗೆ ಸುರಕ್ಷಿತವಾಗಿ ಬಳಕೆಯಾಗುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "डेटा गोपनीयता",
+      "question": "जब कोई होटल या दुकान सामान्य पहचान के लिए ID कॉपी मांगे, तो दुरुपयोग रोकने के लिए आधार का कौन-सा रूप सबसे सुरक्षित है?",
+      "options": [
+        "पब्लिक स्टोरी पर पूरा आधार कार्ड डालना",
+        "बैंक पिन के साथ पूरा आधार भेजना",
+        "Masked Aadhaar (जिसमें पहले 8 अंक छिपे हों) का उपयोग करना",
+        "सभी OTP SMS का स्क्रीनशॉट भेजना"
+      ],
+      "explanation": "Masked Aadhaar पहले 8 अंक छिपाकर रखता है और सामान्य पहचान सत्यापन के लिए मान्य होता है।"
+    }
+  },
+  {
+    "question_key": "pre_11",
+    "question_bank": "pre",
+    "objective": "obj_11_reporting",
+    "category": "Cybercrime Reporting",
+    "difficulty": "intermediate",
+    "correct_answer": 1,
+    "en": {
+      "category": "Cybercrime Reporting",
+      "question": "If money is stolen via an unauthorized online transaction in India, what are the official reporting helpline and portal?",
+      "options": [
+        "Call 101 and visit any social media page",
+        "Call 1930 and file a complaint on https://cybercrime.gov.in/",
+        "Pay a private recovery agent on WhatsApp",
+        "Delete the bank alerts and wait 30 days"
+      ],
+      "explanation": "Promptly calling 1930 and filing on cybercrime.gov.in maximizes the chance of placing a hold on fraudulent transfers."
+    },
+    "kn": {
+      "category": "ಸೈಬರ್ ಅಪರಾಧ ವರದಿ",
+      "question": "ಭಾರತದಲ್ಲಿ ಅನಧಿಕೃತ ಆನ್‌ಲೈನ್ ವಹಿವಾಟಿನಿಂದ ಹಣ ಕಳುವಾದರೆ ಅಧಿಕೃತ ಸಹಾಯವಾಣಿ ಮತ್ತು ಪೋರ್ಟಲ್ ಯಾವುದು?",
+      "options": [
+        "101 ಗೆ ಕರೆ ಮಾಡಿ ಯಾವುದಾದರೂ ಸೋಶಿಯಲ್ ಮೀಡಿಯಾ ಪುಟಕ್ಕೆ ಭೇಟಿ ನೀಡುವುದು",
+        "1930 ಗೆ ಕರೆ ಮಾಡಿ https://cybercrime.gov.in/ ನಲ್ಲಿ ದೂರು ದಾಖಲಿಸುವುದು",
+        "WhatsApp ನಲ್ಲಿ ಖಾಸಗಿ ರಿಕವರಿ ಏಜೆಂಟ್‌ಗೆ ಹಣ ನೀಡುವುದು",
+        "ಬ್ಯಾಂಕ್ ಅಲರ್ಟ್ ಅಳಿಸಿ 30 ದಿನ ಕಾಯುವುದು"
+      ],
+      "explanation": "ತಕ್ಷಣ 1930 ಗೆ ಕರೆ ಮಾಡಿ cybercrime.gov.in ನಲ್ಲಿ ವರದಿ ಮಾಡುವುದರಿಂದ ವಂಚನೆಯ ಹಣ ತಡೆಹಿಡಿಯುವ ಅವಕಾಶ ಹೆಚ್ಚುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "साइबर अपराध रिपोर्टिंग",
+      "question": "भारत में अनधिकृत ऑनलाइन लेनदेन से पैसे चोरी होने पर आधिकारिक हेल्पलाइन और पोर्टल कौन-से हैं?",
+      "options": [
+        "101 पर कॉल करें और किसी सोशल मीडिया पेज पर जाएं",
+        "1930 पर कॉल करें और https://cybercrime.gov.in/ पर शिकायत दर्ज करें",
+        "WhatsApp पर किसी निजी रिकवरी एजेंट को पैसे दें",
+        "बैंक अलर्ट डिलीट कर 30 दिन इंतज़ार करें"
+      ],
+      "explanation": "तुरंत 1930 पर कॉल और cybercrime.gov.in पर रिपोर्ट करने से धोखाधड़ी की रकम रोकने की संभावना बढ़ जाती है।"
+    }
+  },
+  {
+    "question_key": "pre_12",
+    "question_bank": "pre",
+    "objective": "obj_12_suspicious_links",
+    "category": "Suspicious Links",
+    "difficulty": "advanced",
+    "correct_answer": 2,
+    "en": {
+      "category": "Suspicious Links",
+      "question": "Look at the link 'https://mybank.verify.account.example.xyz/login'. Which domain actually controls this page?",
+      "options": [
+        "mybank",
+        "verify.account",
+        "example.xyz",
+        "login"
+      ],
+      "explanation": "The registered domain sits immediately before the first single '/' — here 'example.xyz', NOT 'mybank'."
+    },
+    "kn": {
+      "category": "ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು",
+      "question": "'https://mybank.verify.account.example.xyz/login' ಎಂಬ ಲಿಂಕ್ ಅನ್ನು ನಿಜವಾಗಿ ನಿಯಂತ್ರಿಸುವ ಡೊಮೇನ್ ಯಾವುದು?",
+      "options": [
+        "mybank",
+        "verify.account",
+        "example.xyz",
+        "login"
+      ],
+      "explanation": "ನೋಂದಾಯಿತ ನಿಜವಾದ ಡೊಮೇನ್ ಮೊದಲ '/' ಚಿಹ್ನೆಯ ತಕ್ಷಣ ಎಡಭಾಗದಲ್ಲಿರುತ್ತದೆ — ಇಲ್ಲಿ 'example.xyz', 'mybank' ಅಲ್ಲ."
+    },
+    "hi": {
+      "category": "संदिग्ध लिंक",
+      "question": "'https://mybank.verify.account.example.xyz/login' लिंक को वास्तव में कौन-सा डोमेन नियंत्रित करता है?",
+      "options": [
+        "mybank",
+        "verify.account",
+        "example.xyz",
+        "login"
+      ],
+      "explanation": "असली रजिस्टर्ड डोमेन पहले सिंगल '/' के ठीक बाईं ओर होता है — यहाँ 'example.xyz' है, 'mybank' नहीं।"
+    }
+  },
+  {
+    "question_key": "pre_13",
+    "question_bank": "pre",
+    "objective": "obj_13_https_myth",
+    "category": "Suspicious Links",
+    "difficulty": "advanced",
+    "correct_answer": 1,
+    "en": {
+      "category": "Suspicious Links",
+      "question": "What does the HTTPS padlock icon in your browser actually confirm?",
+      "options": [
+        "The website is government-verified and 100% scam-free",
+        "Only that the connection is encrypted — phishing sites can also have HTTPS",
+        "That the site cannot ask for passwords",
+        "That antivirus scanned the website owner"
+      ],
+      "explanation": "Encryption protects data in transit, NOT the honesty of the site owner. Always check the domain name carefully."
+    },
+    "kn": {
+      "category": "ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು",
+      "question": "ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿರುವ HTTPS ಬೀಗದ ಚಿಹ್ನೆ ನಿಜವಾಗಿ ಏನನ್ನು ಖಚಿತಪಡಿಸುತ್ತದೆ?",
+      "options": [
+        "ಆ ವೆಬ್‌ಸೈಟ್ ಸರ್ಕಾರದಿಂದ ಪರಿಶೀಲಿಸಲ್ಪಟ್ಟಿದ್ದು 100% ಸುರಕ್ಷಿತ",
+        "ಕನೆಕ್ಷನ್ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿದೆ ಎಂದಷ್ಟೇ — ಫಿಶಿಂಗ್ ಸೈಟ್‌ಗಳಿಗೂ HTTPS ಇರುತ್ತದೆ",
+        "ಆ ಸೈಟ್ ಪಾಸ್‌ವರ್ಡ್ ಕೇಳಲು ಸಾಧ್ಯವಿಲ್ಲ",
+        "ಆ್ಯಂಟಿವೈರಸ್ ವೆಬ್‌ಸೈಟ್ ಮಾಲೀಕರನ್ನು ಪರಿಶೀಲಿಸಿದೆ"
+      ],
+      "explanation": "ಎನ್‌ಕ್ರಿಪ್ಶನ್ ಡೇಟಾವನ್ನು ರಕ್ಷಿಸುತ್ತದೆ, ಆದರೆ ಮಾಲೀಕ ನಿಜವಾಗಿಯೂ ನಂಬಿಕಸ್ತನೆಂದು ಖಚಿತಪಡಿಸುವುದಿಲ್ಲ."
+    },
+    "hi": {
+      "category": "संदिग्ध लिंक",
+      "question": "ब्राउज़र में HTTPS ताले का आइकन वास्तव में क्या पुष्टि करता है?",
+      "options": [
+        "वेबसाइट सरकार से सत्यापित और 100% स्कैम-मुक्त है",
+        "केवल यह कि कनेक्शन एन्क्रिप्टेड है — फ़िशिंग साइटों पर भी HTTPS हो सकता है",
+        "वह साइट पासवर्ड नहीं मांग सकती",
+        "एंटीवायरस ने साइट मालिक की जांच की है"
+      ],
+      "explanation": "एन्क्रिप्शन केवल रास्ते में डेटा सुरक्षित रखता है, साइट मालिक की ईमानदारी नहीं।"
+    }
+  },
+  {
+    "question_key": "pre_14",
+    "question_bank": "pre",
+    "objective": "obj_14_remote_access",
+    "category": "Malicious Applications",
+    "difficulty": "advanced",
+    "correct_answer": 3,
+    "en": {
+      "category": "Malicious Applications",
+      "question": "A caller found via a search-engine ad offers to refund ₹1,500 if you install AnyDesk and share the code. Why should you stop immediately?",
+      "options": [
+        "AnyDesk slows down phone storage permanently",
+        "AnyDesk only works for gaming",
+        "AnyDesk blocks SMS delivery forever",
+        "Remote-access tools let strangers watch live OTPs and control your banking apps"
+      ],
+      "explanation": "No genuine bank or courier needs remote-control software on your phone to send a refund."
+    },
+    "kn": {
+      "category": "ಅಪಾಯಕಾರಿ ಆ್ಯಪ್‌ಗಳು",
+      "question": "ಸರ್ಚ್ ಎಂಜಿನ್ ಜಾಹೀರಾತಿನಿಂದ ಸಿಕ್ಕ ಕಾಲರ್ ₹1,500 ರೀಫಂಡ್‌ಗಾಗಿ AnyDesk ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ ಕೋಡ್ ಹೇಳಲು ಕೇಳುತ್ತಾರೆ. ಏಕೆ ತಕ್ಷಣ ನಿಲ್ಲಿಸಬೇಕು?",
+      "options": [
+        "AnyDesk ಫೋನ್ ಸ್ಟೋರೇಜ್ ಅನ್ನು ಶಾಶ್ವತವಾಗಿ ನಿಧಾನಗೊಳಿಸುತ್ತದೆ",
+        "AnyDesk ಕೇವಲ ಗೇಮಿಂಗ್‌ಗೆ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುತ್ತದೆ",
+        "AnyDesk SMS ಅನ್ನು ಶಾಶ್ವತವಾಗಿ ಬ್ಲಾಕ್ ಮಾಡುತ್ತದೆ",
+        "ರಿಮೋಟ್ ಆಕ್ಸೆಸ್ ಟೂಲ್‌ಗಳು ಅಪರಿಚಿತರಿಗೆ ಲೈವ್ OTP ನೋಡಲು ಮತ್ತು ಬ್ಯಾಂಕಿಂಗ್ ಆ್ಯಪ್ ನಿಯಂತ್ರಿಸಲು ಅವಕಾಶ ನೀಡುತ್ತವೆ"
+      ],
+      "explanation": "ರೀಫಂಡ್ ಕಳುಹಿಸಲು ಯಾವುದೇ ನಿಜವಾದ ಬ್ಯಾಂಕ್ ಅಥವಾ ಕೊರಿಯರ್ ನಿಮ್ಮ ಫೋನ್‌ಗೆ ರಿಮೋಟ್ ಕಂಟ್ರೋಲ್ ಕೇಳುವುದಿಲ್ಲ."
+    },
+    "hi": {
+      "category": "खतरनाक ऐप्स",
+      "question": "सर्च विज्ञापन में मिला एक कॉलर ₹1,500 रिफंड के लिए AnyDesk इंस्टॉल कर कोड मांगता है। तुरंत क्यों रुक जाना चाहिए?",
+      "options": [
+        "AnyDesk फोन की स्टोरेज को हमेशा धीमा कर देता है",
+        "AnyDesk केवल गेमिंग के लिए है",
+        "AnyDesk हमेशा के लिए SMS रोक देता है",
+        "रिमोट-एक्सेस ऐप अनजान लोगों को लाइव OTP देखने और बैंकिंग ऐप नियंत्रित करने देते हैं"
+      ],
+      "explanation": "कोई भी असली बैंक या कूरियर रिफंड के लिए आपके फोन का रिमोट कंट्रोल नहीं मांगता।"
+    }
+  },
+  {
+    "question_key": "pre_15",
+    "question_bank": "pre",
+    "objective": "obj_15_digital_arrest_action",
+    "category": "Digital Arrest",
+    "difficulty": "advanced",
+    "correct_answer": 0,
+    "en": {
+      "category": "Digital Arrest",
+      "question": "What is the best combination of evidence to save before reporting a financial cyber scam?",
+      "options": [
+        "Screenshots of chats/SMS, caller numbers, UPI UTR/transaction IDs, recipient IDs, and suspicious URLs as plain text",
+        "Only your phone's current battery percentage",
+        "Delete the chat thread first so scammers cannot reply",
+        "Reinstall the operating system immediately before reporting"
+      ],
+      "explanation": "Preserving exact transaction references, numbers, and chat screenshots helps banks and cyber police trace funds quickly."
+    },
+    "kn": {
+      "category": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್",
+      "question": "ಹಣಕಾಸಿನ ಸೈಬರ್ ವಂಚನೆ ವರದಿ ಮಾಡುವ ಮೊದಲು ಉಳಿಸಬೇಕಾದ ಅತ್ಯುತ್ತಮ ಸಾಕ್ಷ್ಯಗಳ ಸಂಯೋಜನೆ ಯಾವುದು?",
+      "options": [
+        "ಚಾಟ್/SMS ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಳು, ಕಾಲರ್ ಸಂಖ್ಯೆಗಳು, UPI UTR/ವಹಿವಾಟು ID, ಸ್ವೀಕರಿಸುವವರ ID ಮತ್ತು ಅನುಮಾನಾಸ್ಪದ URL ಪಠ್ಯ",
+        "ಕೇವಲ ಫೋನ್‌ನ ಬ್ಯಾಟರಿ ಶೇಕಡಾವಾರು",
+        "ವಂಚಕರು ರಿಪ್ಲೈ ಮಾಡದಂತೆ ಮೊದಲು ಚಾಟ್ ಅಳಿಸುವುದು",
+        "ವರದಿ ಮಾಡುವ ಮೊದಲು ತಕ್ಷಣ OS ಮರು-ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡುವುದು"
+      ],
+      "explanation": "ನಿಖರ ವಹಿವಾಟು ಸಂಖ್ಯೆಗಳು, ದೂರವಾಣಿ ಸಂಖ್ಯೆಗಳು ಮತ್ತು ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಉಳಿಸುವುದರಿಂದ ತನಿಖೆ ಮತ್ತು ಹಣ ಪತ್ತೆ ವೇಗವಾಗುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "डिजिटल अरेस्ट",
+      "question": "वित्तीय साइबर ठगी की रिपोर्ट करने से पहले किस तरह के साक्ष्य सुरक्षित रखना सबसे उपयोगी है?",
+      "options": [
+        "चैट/SMS के स्क्रीनशॉट, कॉलर नंबर, UPI UTR/लेनदेन ID, प्राप्तकर्ता ID और संदिग्ध URL (टेक्स्ट के रूप में)",
+        "केवल फोन की बैटरी प्रतिशत",
+        "पहले पूरी चैट डिलीट करना ताकि ठग जवाब न दे सकें",
+        "रिपोर्ट करने से पहले फोन का OS री-इंस्टॉल करना"
+      ],
+      "explanation": "सटीक लेनदेन संदर्भ, नंबर और स्क्रीनशॉट सुरक्षित रखने से बैंक और पुलिस को रकम ट्रेस करने में मदद मिलती है।"
+    }
+  }
+]

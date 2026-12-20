@@ -1,0 +1,42 @@
+# Git & VCS
+.git/
+.gitignore
+
+# Secrets & local databases (NEVER bake into container images)
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+
+# Python caches & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+htmlcov/
+
+# Tests, temporary uploads & recordings
+tests/
+tmp/
+uploads/
+*.tmp
+*.wav
+*.mp3
+*.m4a
+*.ogg
+
+# Cached ML / OCR models (mount persistent volume instead)
+.cache/
+tessdata/
+/models/
+
+# Logs & docs
+*.log
+*.md

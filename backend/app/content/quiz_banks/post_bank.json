@@ -1,0 +1,617 @@
+[
+  {
+    "question_key": "post_01",
+    "question_bank": "post",
+    "objective": "obj_01_phishing",
+    "category": "Phishing",
+    "difficulty": "beginner",
+    "correct_answer": 2,
+    "en": {
+      "category": "Phishing",
+      "question": "An SMS from a personal mobile number threatens that your electricity connection will be cut tonight unless you open an attached link. How should you verify?",
+      "options": [
+        "Open the SMS link and pay a small ₹10 verification fee",
+        "Call the personal mobile number and share your card details",
+        "Check your actual bill status directly on the official electricity board website or app",
+        "Reply with your customer ID and Aadhaar photo"
+      ],
+      "explanation": "Legitimate utility boards do not threaten same-night disconnections via random mobile numbers or external links."
+    },
+    "kn": {
+      "category": "ಫಿಶಿಂಗ್",
+      "question": "ವೈಯಕ್ತಿಕ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯಿಂದ ಬಂದ SMS ಇಂದು ರಾತ್ರಿ ವಿದ್ಯುತ್ ಕಡಿತಗೊಳ್ಳುತ್ತದೆ, ಲಿಂಕ್ ತೆರೆಯಿರಿ ಎಂದು ಬೆದರಿಸಿದರೆ ಹೇಗೆ ಪರಿಶೀಲಿಸಬೇಕು?",
+      "options": [
+        "SMS ಲಿಂಕ್ ತೆರೆದು ₹10 ಪರಿಶೀಲನಾ ಶುಲ್ಕ ಪಾವತಿಸುವುದು",
+        "ಆ ವೈಯಕ್ತಿಕ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ ಕಾರ್ಡ್ ವಿವರ ನೀಡುವುದು",
+        "ಅಧಿಕೃತ ವಿದ್ಯುತ್ ಮಂಡಳಿ ವೆಬ್‌ಸೈಟ್ ಅಥವಾ ಆ್ಯಪ್‌ನಲ್ಲಿ ನಿಜವಾದ ಬಿಲ್ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸುವುದು",
+        "ಗ್ರಾಹಕ ID ಮತ್ತು ಆಧಾರ್ ಫೋಟೋ ರಿಪ್ಲೈ ಮಾಡುವುದು"
+      ],
+      "explanation": "ಅಧಿಕೃತ ವಿದ್ಯುತ್ ಮಂಡಳಿಗಳು ವೈಯಕ್ತಿಕ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಗಳಿಂದ ಬೆದರಿಕೆ SMS ಅಥವಾ ಲಿಂಕ್ ಕಳುಹಿಸುವುದಿಲ್ಲ."
+    },
+    "hi": {
+      "category": "फ़िशिंग",
+      "question": "किसी निजी मोबाइल नंबर से आए SMS में धमकी है कि लिंक न खोलने पर आज रात बिजली काट दी जाएगी। इसकी जांच कैसे करें?",
+      "options": [
+        "SMS लिंक खोलकर ₹10 सत्यापन शुल्क देना",
+        "उसी निजी मोबाइल नंबर पर कॉल कर कार्ड विवरण देना",
+        "सीधे आधिकारिक बिजली बोर्ड ऐप या वेबसाइट पर अपना असली बिल जांचना",
+        "जवाब में ग्राहक ID और आधार की फोटो भेजना"
+      ],
+      "explanation": "बिजली बोर्ड अनजान निजी मोबाइल नंबर से उसी रात कनेक्शन काटने की धमकी या लिंक नहीं भेजते।"
+    }
+  },
+  {
+    "question_key": "post_02",
+    "question_bank": "post",
+    "objective": "obj_02_digital_arrest",
+    "category": "Digital Arrest",
+    "difficulty": "beginner",
+    "correct_answer": 1,
+    "en": {
+      "category": "Digital Arrest",
+      "question": "An automated call says your SIM will be deactivated in 2 hours and transfers you to a 'CBI officer' on Skype demanding a 'safe deposit'. What should you do?",
+      "options": [
+        "Stay on Skype overnight until the officer clears your name",
+        "Hang up right away — neither TRAI nor CBI conducts Skype interrogations or asks for deposits",
+        "Transfer half the amount as goodwill",
+        "Send a screenshot of your savings account balance"
+      ],
+      "explanation": "Fake TRAI/CBI escalation calls rely on fear and video-call isolation. Disconnect immediately and report suspicious numbers."
+    },
+    "kn": {
+      "category": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್",
+      "question": "2 ಗಂಟೆಗಳಲ್ಲಿ SIM ನಿಷ್ಕ್ರಿಯಗೊಳ್ಳುತ್ತದೆ ಎಂದು ಸ್ವಯಂಚಾಲಿತ ಕರೆ Skype ನಲ್ಲಿರುವ 'CBI ಅಧಿಕಾರಿ'ಗೆ ವರ್ಗಾಯಿಸಿ 'ಸುರಕ್ಷಿತ ಠೇವಣಿ' ಕೇಳಿದರೆ ಏನು ಮಾಡಬೇಕು?",
+      "options": [
+        "ಹೆಸರು ತೆರವುಗೊಳಿಸುವವರೆಗೆ ರಾತ್ರಿ ಪೂರ್ತಿ Skype ನಲ್ಲಿ ಇರುವುದು",
+        "ತಕ್ಷಣ ಕರೆ ಕಟ್ ಮಾಡಿ — TRAI ಅಥವಾ CBI ಎಂದಿಗೂ Skype ವಿಚಾರಣೆ ಅಥವಾ ಠೇವಣಿ ಕೇಳುವುದಿಲ್ಲ",
+        "ಸದ್ಭಾವನೆಯಿಂದ ಅರ್ಧ ಹಣ ವರ್ಗಾಯಿಸುವುದು",
+        "ಉಳಿತಾಯ ಖಾತೆ ಬ್ಯಾಲೆನ್ಸ್ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಕಳುಹಿಸುವುದು"
+      ],
+      "explanation": "ನಕಲಿ TRAI/CBI ಕರೆಗಳು ಭಯ ಮತ್ತು ಒಂಟಿತನ ಸೃಷ್ಟಿಸುತ್ತವೆ. ತಕ್ಷಣ ಕರೆ ಕಟ್ ಮಾಡಿ ಅಧಿಕೃತವಾಗಿ ವರದಿ ಮಾಡಿ."
+    },
+    "hi": {
+      "category": "डिजिटल अरेस्ट",
+      "question": "एक रिकॉर्डेड कॉल 2 घंटे में SIM बंद करने की धमकी देकर Skype पर 'CBI अधिकारी' से जोड़ती है और 'सेफ डिपॉज़िट' मांगती है। क्या करें?",
+      "options": [
+        "नाम साफ होने तक रात भर Skype पर बने रहें",
+        "तुरंत कॉल काट दें — न TRAI और न CBI Skype पर पूछताछ करते हैं या पैसे मांगते हैं",
+        "भरोसा दिलाने के लिए आधी राशि ट्रांसफर कर दें",
+        "बचत खाते के बैलेंस का स्क्रीनशॉट भेज दें"
+      ],
+      "explanation": "नकली TRAI/CBI कॉल डर और अकेलेपन का सहारा लेती हैं। तुरंत कॉल काटें और संदिग्ध नंबर रिपोर्ट करें।"
+    }
+  },
+  {
+    "question_key": "post_03",
+    "question_bank": "post",
+    "objective": "obj_03_malicious_apps",
+    "category": "Malicious Applications",
+    "difficulty": "intermediate",
+    "correct_answer": 3,
+    "en": {
+      "category": "Malicious Applications",
+      "question": "A message claiming you have an unpaid traffic fine sends 'eChallan_Photo.apk' and advises turning off Google Play Protect. What is the safest action?",
+      "options": [
+        "Turn off Play Protect temporarily just to view the photo",
+        "Install it on an older phone connected to your bank SIM",
+        "Grant Accessibility permission so the fine loads properly",
+        "Do NOT install it — check official traffic fines only on official government portals like Parivahan"
+      ],
+      "explanation": "Telling users to disable Play Protect and sideload an APK is a classic malicious-app red flag."
+    },
+    "kn": {
+      "category": "ಅಪಾಯಕಾರಿ ಆ್ಯಪ್‌ಗಳು",
+      "question": "ಟ್ರಾಫಿಕ್ ದಂಡ ಬಾಕಿಯಿದೆ ಎಂದು 'eChallan_Photo.apk' ಕಳುಹಿಸಿ Google Play Protect ಆಫ್ ಮಾಡಲು ಹೇಳಿದರೆ ಸುರಕ್ಷಿತ ಕ್ರಮ ಯಾವುದು?",
+      "options": [
+        "ಫೋಟೋ ನೋಡಲು ಮಾತ್ರ Play Protect ತಾತ್ಕಾಲಿಕವಾಗಿ ಆಫ್ ಮಾಡುವುದು",
+        "ಬ್ಯಾಂಕ್ SIM ಇರುವ ಹಳೆಯ ಫೋನ್‌ನಲ್ಲಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡುವುದು",
+        "ದಂಡ ಲೋಡ್ ಆಗಲು Accessibility ಅನುಮತಿ ನೀಡುವುದು",
+        "ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಬೇಡಿ — Parivahan ನಂತಹ ಅಧಿಕೃತ ಸರ್ಕಾರಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಮಾತ್ರ ಪರಿಶೀಲಿಸಿ"
+      ],
+      "explanation": "Play Protect ಆಫ್ ಮಾಡಿ APK ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲು ಹೇಳುವುದು ಅಪಾಯಕಾರಿ ಮಾಲ್‌ವೇರ್‌ನ ಸ್ಪಷ್ಟ ಚಿಹ್ನೆ."
+    },
+    "hi": {
+      "category": "खतरनाक ऐप्स",
+      "question": "बकाया ट्रैफ़िक चालान के नाम पर 'eChallan_Photo.apk' भेजा जाता है और Google Play Protect बंद करने को कहा जाता है। सुरक्षित कदम क्या है?",
+      "options": [
+        "केवल फोटो देखने के लिए Play Protect थोड़ी देर के लिए बंद करना",
+        "बैंक SIM वाले पुराने फोन में इंस्टॉल करना",
+        "चालान लोड होने के लिए Accessibility अनुमति देना",
+        "इसे इंस्टॉल न करें — चालान केवल Parivahan जैसे आधिकारिक सरकारी पोर्टल पर ही जांचें"
+      ],
+      "explanation": "Play Protect बंद करवाकर APK इंस्टॉल कराना खतरनाक मालवेयर का स्पष्ट संकेत है।"
+    }
+  },
+  {
+    "question_key": "post_04",
+    "question_bank": "post",
+    "objective": "obj_04_otp_fraud",
+    "category": "OTP Fraud",
+    "difficulty": "beginner",
+    "correct_answer": 2,
+    "en": {
+      "category": "OTP Fraud",
+      "question": "A person claiming to be a courier agent calls right as an unexpected 6-digit SMS arrives, asking for the code to 'cancel a return penalty'. What should you do?",
+      "options": [
+        "Read out the code quickly to avoid the penalty",
+        "Share the first 3 digits so they can verify half",
+        "Never share it — check what the SMS says and hang up immediately",
+        "Email them a screenshot of the SMS notification"
+      ],
+      "explanation": "Scammers invent delivery penalties to rush victims into revealing account-login or payment OTPs."
+    },
+    "kn": {
+      "category": "OTP ವಂಚನೆ",
+      "question": "ಅನಿರೀಕ್ಷಿತ 6 ಅಂಕಿಯ SMS ಬಂದ ತಕ್ಷಣ ಕೊರಿಯರ್ ಏಜೆಂಟ್ ಎಂದು ಕರೆ ಮಾಡಿ 'ರಿಟರ್ನ್ ದಂಡ ರದ್ದು ಮಾಡಲು' ಕೋಡ್ ಕೇಳಿದರೆ ಏನು ಮಾಡಬೇಕು?",
+      "options": [
+        "ದಂಡ ತಪ್ಪಿಸಲು ಬೇಗ ಕೋಡ್ ಓದಿ ಹೇಳುವುದು",
+        "ಅರ್ಧ ಪರಿಶೀಲನೆಗಾಗಿ ಮೊದಲ 3 ಅಂಕಿಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳುವುದು",
+        "ಎಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ — SMS ಏನು ಹೇಳುತ್ತದೆ ಎಂದು ಓದಿ ತಕ್ಷಣ ಕರೆ ಕಟ್ ಮಾಡಿ",
+        "SMS ನೋಟಿಫಿಕೇಶನ್ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಅನ್ನು ಇಮೇಲ್ ಮಾಡುವುದು"
+      ],
+      "explanation": "ವಂಚಕರು ದಂಡದ ನೆಪವೊಡ್ಡಿ ಲಾಗಿನ್ ಅಥವಾ ಪಾವತಿ OTP ಕದಿಯಲು ತರಾತುರಿ ಮಾಡುತ್ತಾರೆ."
+    },
+    "hi": {
+      "category": "OTP धोखाधड़ी",
+      "question": "अचानक 6 अंकों का SMS आते ही कूरियर एजेंट बनकर कॉलर 'रिटर्न पेनल्टी रद्द करने' के लिए कोड मांगता है। क्या करें?",
+      "options": [
+        "जुर्माना बचाने के लिए जल्दी कोड बता दें",
+        "आधी जांच के लिए केवल पहले 3 अंक बता दें",
+        "बिल्कुल साझा न करें — SMS में क्या लिखा है पढ़ें और तुरंत कॉल काट दें",
+        "SMS का स्क्रीनशॉट उन्हें ईमेल कर दें"
+      ],
+      "explanation": "ठग डिलीवरी जुर्माने का डर दिखाकर लॉगिन या भुगतान OTP हड़प लेते हैं।"
+    }
+  },
+  {
+    "question_key": "post_05",
+    "question_bank": "post",
+    "objective": "obj_05_upi_qr",
+    "category": "UPI and QR Scams",
+    "difficulty": "beginner",
+    "correct_answer": 0,
+    "en": {
+      "category": "UPI and QR Scams",
+      "question": "You receive an unexpected UPI 'Collect Request' with a note saying 'Tap Pay & enter PIN to claim your ₹2,500 cashback'. What should you do?",
+      "options": [
+        "Decline it — approving a Collect Request with your PIN ALWAYS sends money out",
+        "Approve it quickly before the cashback expires",
+        "Try approving it with ₹1 first",
+        "Ask the sender for another QR code"
+      ],
+      "explanation": "Collect Requests are payment demands disguised with misleading notes like 'cashback' or 'refund'."
+    },
+    "kn": {
+      "category": "UPI ಮತ್ತು QR ವಂಚನೆಗಳು",
+      "question": "'₹2,500 ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್ ಪಡೆಯಲು Pay ಒತ್ತಿ ಪಿನ್ ಹಾಕಿ' ಎಂಬ ಟಿಪ್ಪಣಿಯೊಂದಿಗೆ ಅನಪೇಕ್ಷಿತ UPI 'Collect Request' ಬಂದರೆ ಏನು ಮಾಡಬೇಕು?",
+      "options": [
+        "ತಿರಸ್ಕರಿಸಿ — ಪಿನ್ ಹಾಕಿ Collect Request ಅನುಮೋದಿಸಿದರೆ ಯಾವಾಗಲೂ ಹಣ ಕಟ್ ಆಗುತ್ತದೆ",
+        "ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್ ಮುಗಿಯುವ ಮೊದಲು ಬೇಗ ಅನುಮೋದಿಸುವುದು",
+        "ಮೊದಲು ₹1 ನೊಂದಿಗೆ ಅನುಮೋದಿಸಿ ಪ್ರಯತ್ನಿಸುವುದು",
+        "ಕಳುಹಿಸಿದವರಿಂದ ಇನ್ನೊಂದು QR ಕೋಡ್ ಕೇಳುವುದು"
+      ],
+      "explanation": "'ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್' ಅಥವಾ 'ರೀಫಂಡ್' ಎಂಬ ಸುಳ್ಳು ಟಿಪ್ಪಣಿ ಹಾಕಿ Collect Request ಮೂಲಕ ಹಣ ಕದಿಯಲಾಗುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "UPI और QR स्कैम",
+      "question": "आपको एक अनचाही UPI 'Collect Request' मिलती है जिस पर लिखा है '₹2,500 कैशबैक पाने के लिए Pay दबाकर पिन डालें'। क्या करें?",
+      "options": [
+        "अस्वीकार करें — पिन डालकर Collect Request मंज़ूर करने से पैसे हमेशा कटते हैं",
+        "कैशबैक खत्म होने से पहले तुरंत मंज़ूर करें",
+        "पहले ₹1 के साथ आज़माएं",
+        "भेजने वाले से दूसरा QR कोड मांगें"
+      ],
+      "explanation": "Collect Request हमेशा भुगतान की मांग होती है, जिसे 'कैशबैक' या 'रिफंड' लिखकर छिपाया जाता है।"
+    }
+  },
+  {
+    "question_key": "post_06",
+    "question_bank": "post",
+    "objective": "obj_06_fake_internship",
+    "category": "Fake Internships",
+    "difficulty": "intermediate",
+    "correct_answer": 2,
+    "en": {
+      "category": "Fake Internships",
+      "question": "A recruiter on Telegram offers ₹5,000/day for rating hotels, pays ₹300 once, then asks you to deposit ₹8,000 for 'VIP prepaid tasks'. What is happening?",
+      "options": [
+        "A legitimate corporate onboarding bonus",
+        "A government-approved internship test",
+        "A classic prepaid task job scam designed to trap larger deposits",
+        "A normal salary deduction"
+      ],
+      "explanation": "Small initial payouts build false trust before scammers lock larger upfront deposits permanently."
+    },
+    "kn": {
+      "category": "ನಕಲಿ ಇಂಟರ್ನ್‌ಶಿಪ್‌ಗಳು",
+      "question": "Telegram ನಲ್ಲಿ ಹೋಟೆಲ್ ರೇಟ್ ಮಾಡಲು ದಿನಕ್ಕೆ ₹5,000 ಆಫರ್ ನೀಡಿ, ಒಮ್ಮೆ ₹300 ಪಾವತಿಸಿ, ನಂತರ 'VIP ಪ್ರಿಪೇಯ್ಡ್ ಟಾಸ್ಕ್‌'ಗೆ ₹8,000 ಠೇವಣಿ ಕೇಳಿದರೆ ಏನು ನಡೆಯುತ್ತಿದೆ?",
+      "options": [
+        "ನಿಜವಾದ ಕಾರ್ಪೊರೇಟ್ ಬೋನಸ್",
+        "ಸರ್ಕಾರಿ ಅನುಮೋದಿತ ಇಂಟರ್ನ್‌ಶಿಪ್ ಪರೀಕ್ಷೆ",
+        "ದೊಡ್ಡ ಠೇವಣಿಗಳನ್ನು ಸಿಲುಕಿಸಲು ಮಾಡುವ ಪ್ರಿಪೇಯ್ಡ್ ಟಾಸ್ಕ್ ಉದ್ಯೋಗ ವಂಚನೆ",
+        "ಸಾಮಾನ್ಯ ವೇತನ ಕಡಿತ"
+      ],
+      "explanation": "ಮೊದಲು ಸಣ್ಣ ಹಣ ಕೊಟ್ಟು ನಂಬಿಕೆ ಹುಟ್ಟಿಸಿ, ನಂತರ ದೊಡ್ಡ ಮುಂಗಡ ಠೇವಣಿಯನ್ನು ಕದಿಯುವುದೇ ಈ ವಂಚನೆಯ ತಂತ್ರ."
+    },
+    "hi": {
+      "category": "नकली इंटर्नशिप",
+      "question": "Telegram पर होटल रेट करने के लिए रोज़ ₹5,000 का ऑफर देकर पहले ₹300 भेजे जाते हैं, फिर 'VIP प्रीपेड टास्क' के लिए ₹8,000 जमा करने को कहा जाता है। यह क्या है?",
+      "options": [
+        "एक असली कॉर्पोरेट ऑनबोर्डिंग बोनस",
+        "सरकार द्वारा मंज़ूर इंटर्नशिप टेस्ट",
+        "बड़ी रकम फंसाने के लिए बनाया गया प्रीपेड टास्क जॉब स्कैम",
+        "सामान्य वेतन कटौती"
+      ],
+      "explanation": "शुरुआती छोटी रकम भरोसे का जाल है जिसके बाद बड़ी रकम जमा करवाकर ठगी की जाती है।"
+    }
+  },
+  {
+    "question_key": "post_07",
+    "question_bank": "post",
+    "objective": "obj_07_investment_fraud",
+    "category": "Investment Fraud",
+    "difficulty": "intermediate",
+    "correct_answer": 0,
+    "en": {
+      "category": "Investment Fraud",
+      "question": "Strangers add you to a WhatsApp group posting screenshots of 300% crypto profits and urge you to deposit ₹25,000 into their exclusive app before midnight. What is the safest move?",
+      "options": [
+        "Exit, block, and report — profit screenshots and guaranteed-return pressure are major fraud indicators",
+        "Invest ₹5,000 to test whether the screenshots are real",
+        "Share the group link with friends so they earn too",
+        "Take a quick online loan to join before midnight"
+      ],
+      "explanation": "Fabricated profit screenshots and countdown deadlines pressure victims into fake crypto/trading platforms."
+    },
+    "kn": {
+      "category": "ಹೂಡಿಕೆ ವಂಚನೆ",
+      "question": "ಅಪರಿಚಿತರು 300% ಕ್ರಿಪ್ಟೋ ಲಾಭದ ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಳನ್ನು ತೋರಿಸುವ WhatsApp ಗ್ರೂಪ್‌ಗೆ ಸೇರಿಸಿ, ಮಧ್ಯರಾತ್ರಿಯೊಳಗೆ ₹25,000 ಹಾಕಲು ಒತ್ತಾಯಿಸಿದರೆ ಸುರಕ್ಷಿತ ಕ್ರಮ ಯಾವುದು?",
+      "options": [
+        "ಹೊರಬಂದು ಬ್ಲಾಕ್ ಮತ್ತು ವರದಿ ಮಾಡಿ — ಲಾಭದ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಮತ್ತು ತುರ್ತು ಒತ್ತಡ ಪ್ರಮುಖ ವಂಚನೆ ಲಕ್ಷಣಗಳು",
+        "ನಿಜವೇ ನೋಡಲು ₹5,000 ಹೂಡಿಕೆ ಮಾಡಿ ಪರೀಕ್ಷಿಸುವುದು",
+        "ಸ್ನೇಹಿತರೂ ಗಳಿಸಲು ಲಿಂಕ್ ಹಂಚಿಕೊಳ್ಳುವುದು",
+        "ಮಧ್ಯರಾತ್ರಿಯೊಳಗೆ ಸೇರಲು ಆನ್‌ಲೈನ್ ಸಾಲ ಪಡೆಯುವುದು"
+      ],
+      "explanation": "ನಕಲಿ ಲಾಭದ ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಳು ಮತ್ತು ಗಡುವಿನ ಒತ್ತಡ ಬಳಸಿ ಜನರನ್ನು ನಕಲಿ ಕ್ರಿಪ್ಟೋ/ಟ್ರೇಡಿಂಗ್ ಆ್ಯಪ್‌ಗಳಿಗೆ ಸೆಳೆಯುತ್ತಾರೆ."
+    },
+    "hi": {
+      "category": "निवेश धोखाधड़ी",
+      "question": "अनजान लोग आपको 300% क्रिप्टो मुनाफे के स्क्रीनशॉट वाले WhatsApp ग्रुप में जोड़कर आधी रात से पहले ₹25,000 जमा करने का दबाव बनाते हैं। सुरक्षित कदम क्या है?",
+      "options": [
+        "ग्रुप छोड़ें, ब्लॉक और रिपोर्ट करें — मुनाफे के स्क्रीनशॉट और जल्दबाज़ी बड़े स्कैम संकेत हैं",
+        "जांचने के लिए ₹5,000 लगाकर देखना",
+        "दोस्तों को भी ग्रुप में जोड़ना ताकि वे कमाएं",
+        "आधी रात से पहले जुड़ने के लिए ऑनलाइन लोन लेना"
+      ],
+      "explanation": "नकली मुनाफे के स्क्रीनशॉट और डेडलाइन का दबाव पीड़ितों को फर्जी ट्रेडिंग ऐप में फंसाने के लिए होता है।"
+    }
+  },
+  {
+    "question_key": "post_08",
+    "question_bank": "post",
+    "objective": "obj_08_password_security",
+    "category": "Password Security",
+    "difficulty": "beginner",
+    "correct_answer": 3,
+    "en": {
+      "category": "Password Security",
+      "question": "A shopping website you used last year suffers a data breach exposing passwords. Why are your email and bank accounts safer if you used unique passwords?",
+      "options": [
+        "Shopping websites encrypt your home Wi-Fi",
+        "Bank accounts automatically delete breached emails",
+        "Passwords expire faster after a breach",
+        "Attackers cannot reuse the leaked shopping password to log into your email or bank"
+      ],
+      "explanation": "Unique passwords isolate every breach so one compromised site cannot unlock your other important accounts."
+    },
+    "kn": {
+      "category": "ಪಾಸ್‌ವರ್ಡ್ ಸುರಕ್ಷತೆ",
+      "question": "ನೀವು ಕಳೆದ ವರ್ಷ ಬಳಸಿದ ಶಾಪಿಂಗ್ ಸೈಟ್‌ನಲ್ಲಿ ಪಾಸ್‌ವರ್ಡ್ ಸೋರಿಕೆಯಾದರೆ, ವಿಭಿನ್ನ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸುವುದರಿಂದ ನಿಮ್ಮ ಇಮೇಲ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಖಾತೆ ಏಕೆ ಸುರಕ್ಷಿತ?",
+      "options": [
+        "ಶಾಪಿಂಗ್ ವೆಬ್‌ಸೈಟ್‌ಗಳು ಮನೆಯ Wi-Fi ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡುತ್ತವೆ",
+        "ಬ್ಯಾಂಕ್ ಖಾತೆಗಳು ಸೋರಿಕೆಯಾದ ಇಮೇಲ್‌ಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಅಳಿಸುತ್ತವೆ",
+        "ಸೋರಿಕೆ ನಂತರ ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಬೇಗ ಮುಗಿಯುತ್ತವೆ",
+        "ಸೋರಿಕೆಯಾದ ಶಾಪಿಂಗ್ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸಿ ವಂಚಕರು ನಿಮ್ಮ ಇಮೇಲ್ ಅಥವಾ ಬ್ಯಾಂಕ್‌ಗೆ ಲಾಗಿನ್ ಆಗಲು ಸಾಧ್ಯವಿಲ್ಲ"
+      ],
+      "explanation": "ವಿಭಿನ್ನ ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಒಂದು ಸೈಟ್‌ನ ಸೋರಿಕೆಯನ್ನು ಅಲ್ಲಿಯೇ ಸೀಮಿತಗೊಳಿಸಿ ಉಳಿದ ಖಾತೆಗಳನ್ನು ರಕ್ಷಿಸುತ್ತವೆ."
+    },
+    "hi": {
+      "category": "पासवर्ड सुरक्षा",
+      "question": "यदि पिछले साल उपयोग की गई किसी शॉपिंग साइट से पासवर्ड लीक हो जाएं, तो अलग-अलग पासवर्ड होने से आपका ईमेल और बैंक कैसे सुरक्षित रहते हैं?",
+      "options": [
+        "शॉपिंग वेबसाइटें घर का Wi-Fi एन्क्रिप्ट करती हैं",
+        "बैंक खाते लीक हुए ईमेल अपने आप डिलीट कर देते हैं",
+        "डेटा लीक के बाद पासवर्ड जल्दी समाप्त हो जाते हैं",
+        "हमलावर लीक हुए शॉपिंग पासवर्ड से आपके ईमेल या बैंक में लॉगिन नहीं कर सकते"
+      ],
+      "explanation": "हर खाते का अलग पासवर्ड रखने से एक वेबसाइट का डेटा लीक आपके अन्य खातों को सुरक्षित रखता है।"
+    }
+  },
+  {
+    "question_key": "post_09",
+    "question_bank": "post",
+    "objective": "obj_09_social_engineering",
+    "category": "Social Engineering",
+    "difficulty": "intermediate",
+    "correct_answer": 1,
+    "en": {
+      "category": "Social Engineering",
+      "question": "An Instagram DM from your cousin's account asks urgently for ₹15,000 for a hospital bill and says 'don't call, my mic is broken'. What should you do first?",
+      "options": [
+        "Transfer immediately so they get help fast",
+        "Verify with a direct voice call to your cousin's saved number or another family member",
+        "Send half now without calling",
+        "Share your UPI PIN so they pay the hospital directly"
+      ],
+      "explanation": "Scammers clone or hijack social profiles and block voice verification to stop victims from noticing impersonation."
+    },
+    "kn": {
+      "category": "ಸೋಶಿಯಲ್ ಎಂಜಿನಿಯರಿಂಗ್",
+      "question": "ನಿಮ್ಮ ಸಂಬಂಧಿಯ Instagram ಖಾತೆಯಿಂದ ಆಸ್ಪತ್ರೆ ಬಿಲ್‌ಗೆ ₹15,000 ತುರ್ತು ಬೇಕು, 'ಮೈಕ್ ಹಾಳಾಗಿದೆ, ಕರೆ ಮಾಡಬೇಡಿ' ಎಂದು DM ಬಂದರೆ ಮೊದಲು ಏನು ಮಾಡಬೇಕು?",
+      "options": [
+        "ಬೇಗ ಸಹಾಯವಾಗಲು ತಕ್ಷಣ ವರ್ಗಾಯಿಸುವುದು",
+        "ಸಂಬಂಧಿಯ ಮೂಲ ಫೋನ್ ಸಂಖ್ಯೆ ಅಥವಾ ಇನ್ನೊಬ್ಬ ಕುಟುಂಬ ಸದಸ್ಯರಿಗೆ ಕರೆ ಮಾಡಿ ಖಚಿತಪಡಿಸುವುದು",
+        "ಕರೆ ಮಾಡದೆ ಅರ್ಧ ಹಣ ಈಗಲೇ ಕಳುಹಿಸುವುದು",
+        "ಆಸ್ಪತ್ರೆ ಬಿಲ್ ಪಾವತಿಸಲು UPI ಪಿನ್ ಹಂಚಿಕೊಳ್ಳುವುದು"
+      ],
+      "explanation": "ವಂಚಕರು ಪ್ರೊಫೈಲ್ ನಕಲು ಮಾಡಿ ಕರೆ ಮಾಡುವುದನ್ನು ತಡೆಯಲು ನೆಪ ಹೇಳುತ್ತಾರೆ. ಯಾವಾಗಲೂ ನೇರ ಕರೆ ಮಾಡಿ ಪರಿಶೀಲಿಸಿ."
+    },
+    "hi": {
+      "category": "सोशल इंजीनियरिंग",
+      "question": "आपके चचेरे भाई के Instagram अकाउंट से अस्पताल के लिए तुरंत ₹15,000 का DM आता है और लिखा है 'कॉल मत करना, माइक खराब है'। पहले क्या करें?",
+      "options": [
+        "जल्दी मदद के लिए तुरंत पैसे ट्रांसफर करें",
+        "भाई के सेव नंबर या परिवार के दूसरे सदस्य को सीधे कॉल कर पुष्टि करें",
+        "बिना कॉल किए आधी रकम भेज दें",
+        "सीधे भुगतान के लिए अपना UPI पिन साझा करें"
+      ],
+      "explanation": "ठग अकाउंट हैक या कॉपी करके कॉल से बचने का बहाना बनाते हैं ताकि नकल पकड़ी न जाए।"
+    }
+  },
+  {
+    "question_key": "post_10",
+    "question_bank": "post",
+    "objective": "obj_10_data_privacy",
+    "category": "Data Privacy",
+    "difficulty": "intermediate",
+    "correct_answer": 3,
+    "en": {
+      "category": "Data Privacy",
+      "question": "Why should you avoid posting a clear photo of your airline boarding pass or exam hall ticket on social media?",
+      "options": [
+        "It automatically cancels your ticket",
+        "It slows down airport Wi-Fi",
+        "Photos cannot be uploaded in HD",
+        "Barcodes/QR codes and printed IDs expose personal details, contact info, and booking access"
+      ],
+      "explanation": "Printed barcodes and QR codes store readable personal and itinerary details that scammers can exploit."
+    },
+    "kn": {
+      "category": "ಡೇಟಾ ಗೌಪ್ಯತೆ",
+      "question": "ನಿಮ್ಮ ವಿಮಾನ ಬೋರ್ಡಿಂಗ್ ಪಾಸ್ ಅಥವಾ ಪರೀಕ್ಷಾ ಹಾಲ್ ಟಿಕೆಟ್‌ನ ಸ್ಪಷ್ಟ ಫೋಟೋವನ್ನು ಸೋಶಿಯಲ್ ಮೀಡಿಯಾದಲ್ಲಿ ಏಕೆ ಹಾಕಬಾರದು?",
+      "options": [
+        "ಅದು ನಿಮ್ಮ ಟಿಕೆಟ್ ಅನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ರದ್ದು ಮಾಡುತ್ತದೆ",
+        "ಅದು ವಿಮಾನ ನಿಲ್ದಾಣದ Wi-Fi ನಿಧಾನಗೊಳಿಸುತ್ತದೆ",
+        "HD ಫೋಟೋಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ",
+        "ಬಾರ್‌ಕೋಡ್/QR ಕೋಡ್‌ಗಳು ವೈಯಕ್ತಿಕ ವಿವರ, ಸಂಪರ್ಕ ಮಾಹಿತಿ ಮತ್ತು ಬುಕಿಂಗ್ ಪ್ರವೇಶ ಬಹಿರಂಗಪಡಿಸುತ್ತವೆ"
+      ],
+      "explanation": "ಬಾರ್‌ಕೋಡ್ ಮತ್ತು QR ಕೋಡ್‌ಗಳಲ್ಲಿ ಓದಬಹುದಾದ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯಿರುತ್ತದೆ, ಅದನ್ನು ವಂಚಕರು ದುರುಪಯೋಗಪಡಿಸಬಹುದು."
+    },
+    "hi": {
+      "category": "डेटा गोपनीयता",
+      "question": "सोशल मीडिया पर अपने एयरलाइन बोर्डिंग पास या एडमिट कार्ड की साफ फोटो क्यों नहीं डालनी चाहिए?",
+      "options": [
+        "इससे टिकट अपने आप रद्द हो जाता है",
+        "इससे एयरपोर्ट Wi-Fi धीमा हो जाता है",
+        "HD फोटो अपलोड नहीं होतीं",
+        "बारकोड/QR कोड और छपी जानकारी व्यक्तिगत विवरण, संपर्क और बुकिंग एक्सेस उजागर करते हैं"
+      ],
+      "explanation": "बारकोड और QR कोड में छिपा डेटा आसानी से पढ़कर ठगी या पहचान चोरी में उपयोग किया जा सकता है।"
+    }
+  },
+  {
+    "question_key": "post_11",
+    "question_bank": "post",
+    "objective": "obj_11_reporting",
+    "category": "Cybercrime Reporting",
+    "difficulty": "intermediate",
+    "correct_answer": 0,
+    "en": {
+      "category": "Cybercrime Reporting",
+      "question": "Why do cybersecurity experts call the first 1–2 hours after online financial fraud the 'golden hour' for calling 1930?",
+      "options": [
+        "Fast reporting helps banks and cyber police trace and freeze stolen funds before scammers withdraw them",
+        "Bank servers automatically shut down after two hours",
+        "Helpline 1930 only answers within two hours of sunrise",
+        "UPI apps refund money automatically if you wait two hours"
+      ],
+      "explanation": "Rapid reporting significantly increases the chance of placing a lien/hold on fraudulent transfers before cash-out."
+    },
+    "kn": {
+      "category": "ಸೈಬರ್ ಅಪರಾಧ ವರದಿ",
+      "question": "ಆನ್‌ಲೈನ್ ಹಣಕಾಸು ವಂಚನೆ ನಂತರದ ಮೊದಲ 1–2 ಗಂಟೆಗಳನ್ನು 1930 ಗೆ ಕರೆ ಮಾಡಲು 'ಗೋಲ್ಡನ್ ಅವರ್' ಎಂದು ಏಕೆ ಕರೆಯುತ್ತಾರೆ?",
+      "options": [
+        "ವೇಗವಾಗಿ ವರದಿ ಮಾಡಿದರೆ ವಂಚಕರು ಹಣ ತೆಗೆಯುವ ಮೊದಲು ಬ್ಯಾಂಕ್ ಮತ್ತು ಪೊಲೀಸರು ಹಣ ಫ್ರೀಜ್ ಮಾಡಲು ಸಹಾಯವಾಗುತ್ತದೆ",
+        "ಎರಡು ಗಂಟೆ ನಂತರ ಬ್ಯಾಂಕ್ ಸರ್ವರ್‌ಗಳು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಬಂದ್ ಆಗುತ್ತವೆ",
+        "1930 ಸೂರ್ಯೋದಯದ ಎರಡು ಗಂಟೆ ಮಾತ್ರ ಉತ್ತರಿಸುತ್ತದೆ",
+        "ಎರಡು ಗಂಟೆ ಕಾದರೆ UPI ಆ್ಯಪ್‌ಗಳು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಹಣ ಮರಳಿಸುತ್ತವೆ"
+      ],
+      "explanation": "ತ್ವರಿತ ವರದಿಯು ವಂಚನೆಯ ಹಣವನ್ನು ನಗದೀಕರಿಸುವ ಮೊದಲು ಪತ್ತೆಹಚ್ಚಿ ತಡೆಹಿಡಿಯುವ ಅವಕಾಶವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "साइबर अपराध रिपोर्टिंग",
+      "question": "ऑनलाइन वित्तीय ठगी के बाद पहले 1–2 घंटे को 1930 पर कॉल करने के लिए 'गोल्डन आवर' क्यों कहा जाता है?",
+      "options": [
+        "जल्दी रिपोर्ट करने से ठगों के पैसे निकालने से पहले बैंक और पुलिस रकम को फ्रीज़ करने की कोशिश कर पाते हैं",
+        "दो घंटे बाद बैंक सर्वर बंद हो जाते हैं",
+        "1930 केवल सुबह के दो घंटे काम करता है",
+        "दो घंटे रुकने पर UPI ऐप अपने आप पैसे लौटा देते हैं"
+      ],
+      "explanation": "तुरंत रिपोर्ट करने से ठगी की रकम को निकासी से पहले होल्ड/फ्रीज़ कराने का अवसर बढ़ जाता है।"
+    }
+  },
+  {
+    "question_key": "post_12",
+    "question_bank": "post",
+    "objective": "obj_12_suspicious_links",
+    "category": "Suspicious Links",
+    "difficulty": "advanced",
+    "correct_answer": 1,
+    "en": {
+      "category": "Suspicious Links",
+      "question": "If you tap 'https://official-bank.example.com@login-steal.example.net/', which server does your browser actually open?",
+      "options": [
+        "official-bank.example.com",
+        "login-steal.example.net",
+        "Both servers simultaneously",
+        "Neither — '@' blocks navigation"
+      ],
+      "explanation": "Browsers treat text before '@' as user credentials and connect directly to the host after '@'."
+    },
+    "kn": {
+      "category": "ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು",
+      "question": "'https://official-bank.example.com@login-steal.example.net/' ತೆರೆದರೆ ನಿಮ್ಮ ಬ್ರೌಸರ್ ನಿಜವಾಗಿ ಯಾವ ಸರ್ವರ್ ತೆರೆಯುತ್ತದೆ?",
+      "options": [
+        "official-bank.example.com",
+        "login-steal.example.net",
+        "ಎರಡೂ ಸರ್ವರ್‌ಗಳನ್ನು ಒಮ್ಮೆಗೇ",
+        "ಯಾವುದೂ ಅಲ್ಲ — '@' ನ್ಯಾವಿಗೇಶನ್ ತಡೆಯುತ್ತದೆ"
+      ],
+      "explanation": "ಬ್ರೌಸರ್ '@' ಮುಂಚಿನ ಭಾಗವನ್ನು ಬಳಕೆದಾರ ಮಾಹಿತಿಯೆಂದು ಪರಿಗಣಿಸಿ ನಿಜವಾಗಿ '@' ನಂತರದ ಸರ್ವರ್‌ಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ."
+    },
+    "hi": {
+      "category": "संदिग्ध लिंक",
+      "question": "'https://official-bank.example.com@login-steal.example.net/' खोलने पर आपका ब्राउज़र वास्तव में किस सर्वर पर जाता है?",
+      "options": [
+        "official-bank.example.com",
+        "login-steal.example.net",
+        "दोनों सर्वर पर एक साथ",
+        "कहीं नहीं — '@' नेविगेशन रोक देता है"
+      ],
+      "explanation": "ब्राउज़र '@' से पहले के हिस्से को यूज़र जानकारी मानता है और सीधे '@' के बाद वाले होस्ट से जुड़ता है।"
+    }
+  },
+  {
+    "question_key": "post_13",
+    "question_bank": "post",
+    "objective": "obj_13_https_myth",
+    "category": "Suspicious Links",
+    "difficulty": "advanced",
+    "correct_answer": 2,
+    "en": {
+      "category": "Suspicious Links",
+      "question": "Which top-level domain suffix genuinely identifies official Indian government portals (as opposed to fake lookalikes like '.gov-india.xyz')?",
+      "options": [
+        ".gov-official.com",
+        ".india-secure.top",
+        ".gov.in or .nic.in",
+        ".govt-help.net"
+      ],
+      "explanation": "Genuine Indian government portals strictly use '.gov.in' or '.nic.in'. Impostors add extra hyphens and cheap TLDs."
+    },
+    "kn": {
+      "category": "ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು",
+      "question": "'.gov-india.xyz' ನಂತಹ ನಕಲಿಗಳಿಗೆ ಹೋಲಿಸಿದರೆ ಅಧಿಕೃತ ಭಾರತೀಯ ಸರ್ಕಾರಿ ಪೋರ್ಟಲ್‌ಗಳನ್ನು ಯಾವ ಡೊಮೇನ್ ಅಂತ್ಯ ಗುರುತಿಸುತ್ತದೆ?",
+      "options": [
+        ".gov-official.com",
+        ".india-secure.top",
+        ".gov.in ಅಥವಾ .nic.in",
+        ".govt-help.net"
+      ],
+      "explanation": "ನಿಜವಾದ ಭಾರತ ಸರ್ಕಾರದ ವೆಬ್‌ಸೈಟ್‌ಗಳು ಕಟ್ಟುನಿಟ್ಟಾಗಿ '.gov.in' ಅಥವಾ '.nic.in' ಬಳಸುತ್ತವೆ."
+    },
+    "hi": {
+      "category": "संदिग्ध लिंक",
+      "question": "'.gov-india.xyz' जैसे नकली नामों की तुलना में आधिकारिक भारतीय सरकारी पोर्टलों की असली पहचान किस डोमेन अंत से होती है?",
+      "options": [
+        ".gov-official.com",
+        ".india-secure.top",
+        ".gov.in या .nic.in",
+        ".govt-help.net"
+      ],
+      "explanation": "आधिकारिक भारतीय सरकारी वेबसाइटें हमेशा '.gov.in' या '.nic.in' पर समाप्त होती हैं।"
+    }
+  },
+  {
+    "question_key": "post_14",
+    "question_bank": "post",
+    "objective": "obj_14_remote_access",
+    "category": "Malicious Applications",
+    "difficulty": "advanced",
+    "correct_answer": 1,
+    "en": {
+      "category": "Malicious Applications",
+      "question": "A newly installed unknown app demands 'Accessibility Service' and 'Notification Access' even though it claims to be a simple QR scanner. Why is this high risk?",
+      "options": [
+        "It reduces speaker bass quality",
+        "It can silently read on-screen banking details, intercept OTP alerts, and tap buttons automatically",
+        "It disables dark mode permanently",
+        "It prevents Bluetooth headphones from charging"
+      ],
+      "explanation": "Unnecessary Accessibility and Notification Access permissions allow spyware to capture OTPs and control financial apps."
+    },
+    "kn": {
+      "category": "ಅಪಾಯಕಾರಿ ಆ್ಯಪ್‌ಗಳು",
+      "question": "ಸಾಮಾನ್ಯ QR ಸ್ಕ್ಯಾನರ್ ಎಂದು ಹೇಳುವ ಹೊಸ ಅಪರಿಚಿತ ಆ್ಯಪ್ 'Accessibility Service' ಮತ್ತು 'Notification Access' ಕೇಳಿದರೆ ಏಕೆ ಹೆಚ್ಚಿನ ಅಪಾಯ?",
+      "options": [
+        "ಅದು ಸ್ಪೀಕರ್ ಗುಣಮಟ್ಟ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ",
+        "ಅದು ಸ್ಕ್ರೀನ್ ಮೇಲಿನ ಬ್ಯಾಂಕಿಂಗ್ ವಿವರ ಮತ್ತು OTP ಅಲರ್ಟ್‌ಗಳನ್ನು ರಹಸ್ಯವಾಗಿ ಓದಿ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಬಟನ್ ಒತ್ತಬಹುದು",
+        "ಅದು ಡಾರ್ಕ್ ಮೋಡ್ ಅನ್ನು ಶಾಶ್ವತವಾಗಿ ನಿಲ್ಲಿಸುತ್ತದೆ",
+        "ಅದು ಬ್ಲೂಟೂತ್ ಹೆಡ್‌ಫೋನ್ ಚಾರ್ಜ್ ಆಗದಂತೆ ಮಾಡುತ್ತದೆ"
+      ],
+      "explanation": "ಅನಗತ್ಯ Accessibility ಮತ್ತು Notification Access ಅನುಮತಿಗಳಿಂದ ಸ್ಪೈವೇರ್ OTP ಕದ್ದು ಆ್ಯಪ್ ನಿಯಂತ್ರಿಸಬಹುದು."
+    },
+    "hi": {
+      "category": "खतरनाक ऐप्स",
+      "question": "एक सामान्य QR स्कैनर ऐप 'Accessibility Service' और 'Notification Access' मांगे तो यह उच्च जोखिम क्यों है?",
+      "options": [
+        "इससे स्पीकर की आवाज़ घटती है",
+        "यह चुपचाप स्क्रीन की बैंकिंग जानकारी व OTP अलर्ट पढ़ सकता है और खुद बटन दबा सकता है",
+        "इससे डार्क मोड बंद हो जाता है",
+        "इससे ब्लूटूथ हेडफोन चार्ज नहीं होते"
+      ],
+      "explanation": "गैर-ज़रूरी Accessibility और Notification Access अनुमतियां स्पाइवेयर को OTP चुराने व ऐप नियंत्रित करने की ताकत देती हैं।"
+    }
+  },
+  {
+    "question_key": "post_15",
+    "question_bank": "post",
+    "objective": "obj_15_digital_arrest_action",
+    "category": "Digital Arrest",
+    "difficulty": "advanced",
+    "correct_answer": 3,
+    "en": {
+      "category": "Digital Arrest",
+      "question": "If someone accidentally installed a malicious banking APK and suspects OTPs are leaking, what is the FIRST containment step?",
+      "options": [
+        "Open the banking app immediately to check the balance",
+        "Ask the caller politely to cancel the transfer",
+        "Forward the APK file to friends to test it",
+        "Turn on Airplane Mode / disconnect internet immediately, remove the app, reset passwords from another device, and alert the bank & 1930"
+      ],
+      "explanation": "Cutting internet connectivity stops live OTP theft and remote commands before you safely uninstall the app."
+    },
+    "kn": {
+      "category": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್",
+      "question": "ಯಾರಾದರೂ ತಪ್ಪಾಗಿ ಅಪಾಯಕಾರಿ ಬ್ಯಾಂಕಿಂಗ್ APK ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ OTP ಸೋರಿಕೆ ಶಂಕಿಸಿದರೆ ಮೊದಲ ನಿಯಂತ್ರಣ ಕ್ರಮ ಯಾವುದು?",
+      "options": [
+        "ಬ್ಯಾಲೆನ್ಸ್ ನೋಡಲು ತಕ್ಷಣ ಬ್ಯಾಂಕಿಂಗ್ ಆ್ಯಪ್ ತೆರೆಯುವುದು",
+        "ವರ್ಗಾವಣೆ ರದ್ದು ಮಾಡಲು ಕಾಲರ್‌ಗೆ ವಿನಮ್ರವಾಗಿ ಕೇಳುವುದು",
+        "ಪರೀಕ್ಷಿಸಲು APK ಫೈಲ್ ಅನ್ನು ಸ್ನೇಹಿತರಿಗೆ ಫಾರ್ವರ್ಡ್ ಮಾಡುವುದು",
+        "ತಕ್ಷಣ Airplane Mode ಆನ್ ಮಾಡಿ ಇಂಟರ್‌ನೆಟ್ ಕಡಿತಗೊಳಿಸಿ, ಆ್ಯಪ್ ಅಳಿಸಿ, ಬೇರೆ ಸಾಧನದಿಂದ ಪಾಸ್‌ವರ್ಡ್ ಬದಲಿಸಿ ಬ್ಯಾಂಕ್ ಮತ್ತು 1930 ಗೆ ತಿಳಿಸಿ"
+      ],
+      "explanation": "ಇಂಟರ್‌ನೆಟ್ ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಿದರೆ ಲೈವ್ OTP ಕಳ್ಳತನ ಮತ್ತು ರಿಮೋಟ್ ಆದೇಶಗಳನ್ನು ತಕ್ಷಣ ತಡೆಯಬಹುದು."
+    },
+    "hi": {
+      "category": "डिजिटल अरेस्ट",
+      "question": "अगर गलती से कोई खतरनाक बैंकिंग APK इंस्टॉल हो जाए और OTP लीक होने का शक हो, तो सबसे पहला कदम क्या है?",
+      "options": [
+        "बैलेंस देखने के लिए तुरंत बैंकिंग ऐप खोलें",
+        "कॉलर से विनम्रतापूर्वक ट्रांसफर रद्द करने को कहें",
+        "जांचने के लिए APK दोस्तों को फॉरवर्ड करें",
+        "तुरंत Airplane Mode चालू कर इंटरनेट काटें, ऐप हटाएं, दूसरे फोन से पासवर्ड बदलें और बैंक व 1930 को सूचित करें"
+      ],
+      "explanation": "इंटरनेट काटने से रियल-टाइम OTP चोरी और रिमोट नियंत्रण तुरंत रुक जाता है।"
+    }
+  }
+]

@@ -1,0 +1,16 @@
+# Optional dependencies for Voice Scam Checker (local offline Whisper transcription)
+# and offline NLLB-200 multilingual translation (en <-> kn <-> hi).
+# Requires compatible Python wheels and FFmpeg on PATH for non-WAV formats.
+# IMPORTANT: Pin PyAV < 17 because PyAV 19+ removed the `metadata_errors` argument
+# that faster-whisper 1.2.x passes to av.open().
+faster-whisper>=1.2.0,<2.0
+av>=14.0,<17.0
+
+# Offline NLLB-200 CTranslate2 translation dependencies (verified compatible versions)
+ctranslate2>=4.5.0,<5.0
+tokenizers>=0.20.0,<1.0
+huggingface-hub>=0.26.0,<3.0
+
+# Optional official NVIDIA CUDA 12 runtime libraries (Windows/Linux GPU acceleration without modifying drivers)
+nvidia-cublas-cu12
+nvidia-cudnn-cu12

@@ -1,0 +1,402 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+.dark {
+  --cs-bg: #07111F;
+  --cs-bg-secondary: #0D192B;
+  --cs-card: #112035;
+  --cs-card-hover: #162943;
+  --cs-border: rgba(148, 163, 184, 0.16);
+  --cs-border-strong: rgba(56, 189, 248, 0.32);
+  --cs-text: #F8FAFC;
+  --cs-muted: #94A3B8;
+  --cs-cyan-rgb: 6 182 212;
+  --cs-nav-bg: rgba(7, 17, 31, 0.94);
+  --cs-shadow: 0 8px 28px -14px rgba(2, 8, 23, 0.55);
+  color-scheme: dark;
+}
+
+.light {
+  --cs-bg: #F4F7FB;
+  --cs-bg-secondary: #EBF0F7;
+  --cs-card: #FFFFFF;
+  --cs-card-hover: #F8FAFC;
+  --cs-border: rgba(15, 23, 42, 0.13);
+  --cs-border-strong: rgba(29, 78, 216, 0.34);
+  --cs-text: #0F172A;
+  --cs-muted: #475569;
+  --cs-cyan-rgb: 14 116 144;
+  --cs-nav-bg: rgba(244, 247, 251, 0.96);
+  --cs-shadow: 0 2px 6px -1px rgba(15, 23, 42, 0.05), 0 10px 24px -10px rgba(15, 23, 42, 0.09);
+  color-scheme: light;
+}
+
+/* Light-mode text/icon contrast polish (preserves button fills & leaves dark mode untouched) */
+.light .text-cs-warning { color: #B45309; }
+.light .text-cs-success { color: #15803D; }
+.light .text-cs-danger { color: #B91C1C; }
+.light .text-cs-accent { color: #1D4ED8; }
+.light .text-emerald-400 { color: #047857; }
+.light .text-amber-400 { color: #B45309; }
+.light .text-red-400 { color: #B91C1C; }
+.light .text-blue-400 { color: #1D4ED8; }
+.light .text-purple-400 { color: #6D28D9; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+  font-family: 'Inter', 'Noto Sans Kannada', 'Noto Sans Devanagari', system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--cs-bg);
+  color: var(--cs-text);
+  overflow-x: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Subtle atmospheric hero gradient + faint architectural grid */
+.cs-hero-surface {
+  background-image:
+    radial-gradient(60% 55% at 78% 36%, rgba(6, 182, 212, 0.11), transparent 72%),
+    radial-gradient(48% 50% at 14% 18%, rgba(59, 130, 246, 0.1), transparent 70%),
+    linear-gradient(to right, rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.045) 1px, transparent 1px);
+  background-size: auto, auto, 48px 48px, 48px 48px;
+}
+
+.light .cs-hero-surface {
+  background-image:
+    radial-gradient(60% 55% at 78% 36%, rgba(6, 182, 212, 0.1), transparent 72%),
+    radial-gradient(48% 50% at 14% 18%, rgba(59, 130, 246, 0.08), transparent 70%),
+    linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+  background-size: auto, auto, 48px 48px, 48px 48px;
+}
+
+.cs-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(59, 130, 246, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 130, 246, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.light .cs-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.cs-nav-backdrop {
+  background-color: var(--cs-nav-bg);
+}
+
+/* Lightweight CSS animations for Hero Shield */
+@keyframes cs-orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes cs-orbit-rev {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes cs-scanline {
+  0%, 100% {
+    transform: translateY(-48px);
+    opacity: 0;
+  }
+  18% { opacity: 0.7; }
+  50% {
+    transform: translateY(48px);
+    opacity: 0.7;
+  }
+  82% { opacity: 0; }
+}
+
+@keyframes cs-float-soft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+.cs-anim-orbit {
+  animation: cs-orbit 34s linear infinite;
+}
+
+.cs-anim-orbit-rev {
+  animation: cs-orbit-rev 46s linear infinite;
+}
+
+.cs-anim-scanline {
+  animation: cs-scanline 4.2s ease-in-out infinite;
+}
+
+.cs-anim-float-1 {
+  animation: cs-float-soft 4.6s ease-in-out infinite;
+}
+
+.cs-anim-float-2 {
+  animation: cs-float-soft 5.4s ease-in-out 0.6s infinite;
+}
+
+.cs-anim-float-3 {
+  animation: cs-float-soft 5s ease-in-out 1.1s infinite;
+}
+
+.cs-anim-float-4 {
+  animation: cs-float-soft 5.8s ease-in-out 0.3s infinite;
+}
+
+/* Family Safety Mode — accessible larger typography, high contrast, bigger controls */
+html.family-mode {
+  font-size: 18px;
+  scroll-padding-top: 7.5rem;
+}
+
+html.family-mode.dark {
+  --cs-bg: #040914;
+  --cs-bg-secondary: #0B1526;
+  --cs-card: #102038;
+  --cs-border: rgba(248, 250, 252, 0.34);
+  --cs-muted: #CBD5E1;
+  --cs-nav-bg: rgba(4, 9, 20, 0.97);
+}
+
+html.family-mode.light {
+  --cs-bg: #FFFFFF;
+  --cs-bg-secondary: #F1F5F9;
+  --cs-card: #FFFFFF;
+  --cs-border: rgba(15, 23, 42, 0.42);
+  --cs-muted: #1E293B;
+  --cs-nav-bg: rgba(255, 255, 255, 0.98);
+}
+
+html.family-mode button,
+html.family-mode a[role="button"] {
+  min-height: 48px;
+}
+
+/* Accessible focus outlines (WCAG 2.2 AA visible focus) */
+:focus-visible {
+  outline: 2px solid #06B6D4;
+  outline-offset: 2px;
+}
+
+/* Prevent iOS Safari / Chrome-on-iOS / WKWebView auto-zoom on input focus without disabling pinch-zoom.
+   Covers portrait AND landscape touch devices (including large phones like iPhone Pro Max) while
+   preserving compact desktop typography. */
+@media (max-width: 767px), (hover: none) and (pointer: coarse) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not([type="color"]),
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+}
+
+/* Smooth safe-area utility padding for mobile dialogs & sticky bars */
+.cs-safe-top {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+.cs-safe-bottom {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+.cs-safe-x {
+  padding-left: max(0.75rem, env(safe-area-inset-left));
+  padding-right: max(0.75rem, env(safe-area-inset-right));
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .cs-anim-orbit,
+  .cs-anim-orbit-rev,
+  .cs-anim-scanline,
+  .cs-anim-float-1,
+  .cs-anim-float-2,
+  .cs-anim-float-3,
+  .cs-anim-float-4 {
+    animation: none !important;
+  }
+}
+
+/* Clean custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cs-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(59, 130, 246, 0.55);
+}
+
+/* Reusable button, badge & surface components */
+@layer components {
+  .cs-card {
+    background-color: var(--cs-card);
+    box-shadow: var(--cs-shadow);
+    @apply rounded-2xl border border-cs-border;
+  }
+  .cs-card-interactive {
+    background-color: var(--cs-card);
+    box-shadow: var(--cs-shadow);
+    @apply rounded-2xl border border-cs-border transition-all duration-200 hover:-translate-y-0.5 hover:border-cs-cyan/45 hover:bg-cs-card-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cs-cyan/70 focus-visible:ring-offset-2 focus-visible:ring-offset-cs-bg;
+  }
+  .cs-heading-gradient {
+    @apply bg-gradient-to-r from-blue-500 via-sky-400 to-cyan-400 bg-clip-text text-transparent;
+  }
+  .light .cs-heading-gradient {
+    @apply bg-gradient-to-r from-blue-700 via-blue-600 to-cyan-600 bg-clip-text text-transparent;
+  }
+  .cs-badge {
+    @apply inline-flex items-center gap-2 rounded-full border border-cs-accent/30 bg-cs-accent/10 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-blue-400;
+  }
+  .light .cs-badge {
+    @apply border-blue-600/25 bg-blue-50 text-blue-700;
+  }
+  .cs-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-cs-accent px-5 py-2.5 text-sm font-semibold text-white shadow-soft transition-all duration-200 hover:bg-blue-500 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-55;
+  }
+  .cs-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-cs-border bg-cs-bg-secondary px-5 py-2.5 text-sm font-semibold text-cs-text transition-all duration-200 hover:border-cs-cyan/40 hover:bg-cs-card-hover disabled:cursor-not-allowed disabled:opacity-55;
+  }
+  .cs-btn-danger {
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-cs-danger px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-red-500 active:scale-[0.99];
+  }
+  .cs-btn-warning {
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-cs-warning px-5 py-2.5 text-sm font-semibold text-slate-950 transition-all duration-200 hover:brightness-105 active:scale-[0.99];
+  }
+  .cs-input {
+    @apply w-full rounded-xl border border-cs-border bg-cs-bg-secondary px-4 py-3 text-cs-text placeholder:text-cs-muted focus:border-cs-accent focus:outline-none focus:ring-2 focus:ring-cs-accent/30;
+  }
+}
+
+/* =========================================================================
+   Scoped Team Showcase animations (used exclusively inside About -> Team)
+   Automatically paused when off-screen (.cs-team-paused) or under reduced-motion.
+   ========================================================================= */
+@keyframes cs-team-pulse-dash {
+  from { stroke-dashoffset: 220; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes cs-team-sheen {
+  0%, 100% {
+    transform: translateY(-60%);
+    opacity: 0;
+  }
+  20% { opacity: 0.55; }
+  50% {
+    transform: translateY(115%);
+    opacity: 0.55;
+  }
+  80% { opacity: 0; }
+}
+
+@keyframes cs-team-node-pulse {
+  0%, 100% { opacity: 0.45; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.22); }
+}
+
+@keyframes cs-team-drift {
+  0%, 100% { transform: translate(0px, 0px); }
+  50% { transform: translate(3px, -5px); }
+}
+
+@keyframes cs-team-spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.cs-team-pulse-line {
+  stroke-dasharray: 28 192;
+  animation: cs-team-pulse-dash 3.4s linear infinite;
+}
+
+.cs-team-pulse-line-delay-1 {
+  stroke-dasharray: 28 192;
+  animation: cs-team-pulse-dash 3.4s linear 0.4s infinite;
+}
+
+.cs-team-pulse-line-delay-2 {
+  stroke-dasharray: 28 192;
+  animation: cs-team-pulse-dash 3.4s linear 0.9s infinite;
+}
+
+.cs-team-sheen {
+  animation: cs-team-sheen 4.8s ease-in-out infinite;
+}
+
+.cs-team-node {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: cs-team-node-pulse 3.2s ease-in-out infinite;
+}
+
+.cs-team-drift {
+  animation: cs-team-drift 5.2s ease-in-out infinite;
+}
+
+.cs-team-drift-alt {
+  animation: cs-team-drift 6.1s ease-in-out 0.7s infinite reverse;
+}
+
+.cs-team-spin-slow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: cs-team-spin-slow 42s linear infinite;
+}
+
+.cs-team-paused .cs-team-pulse-line,
+.cs-team-paused .cs-team-pulse-line-delay-1,
+.cs-team-paused .cs-team-pulse-line-delay-2,
+.cs-team-paused .cs-team-sheen,
+.cs-team-paused .cs-team-node,
+.cs-team-paused .cs-team-drift,
+.cs-team-paused .cs-team-drift-alt,
+.cs-team-paused .cs-team-spin-slow {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cs-team-pulse-line,
+  .cs-team-pulse-line-delay-1,
+  .cs-team-pulse-line-delay-2,
+  .cs-team-sheen,
+  .cs-team-node,
+  .cs-team-drift,
+  .cs-team-drift-alt,
+  .cs-team-spin-slow {
+    animation: none !important;
+  }
+}
+
+.cs-team-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.light .cs-team-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(14, 116, 144, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(14, 116, 144, 0.07) 1px, transparent 1px);
+  background-size: 28px 28px;
+}

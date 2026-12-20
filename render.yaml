@@ -1,0 +1,58 @@
+# Render Blueprint — CyberShield Lightweight Backend (Core + OCR + QR + FFmpeg + Indic PDF Shaping)
+# NOTE: Do NOT commit secrets. Configure PUBLIC_SITE_URL and ALLOWED_ORIGINS once your hosting domains are live.
+# For full Whisper medium + NLLB-200 GPU transcription/translation, deploy backend/Dockerfile.ml on a GPU host.
+
+services:
+  - type: web
+    name: cybershield-backend
+    runtime: docker
+    dockerfilePath: backend/Dockerfile
+    dockerContext: backend
+    healthCheckPath: /api/health
+    envVars:
+      - key: CYBERSHIELD_ENV
+        value: production
+      - key: FLASK_DEBUG
+        value: "false"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: CERT_ADMIN_TOKEN
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: cybershield-db
+          property: connectionString
+      # Configure both values in the Render dashboard once your frontend domain is ready.
+      # PUBLIC_SITE_URL must be an HTTPS origin (no trailing slash, never localhost).
+      - key: PUBLIC_SITE_URL
+        sync: false
+      # Comma-separated exact HTTPS origins permitted by CORS (never '*' in production).
+      - key: ALLOWED_ORIGINS
+        sync: false
+      # Single worker keeps memory:// rate limiting accurate without requiring paid Redis.
+      # If scaling WEB_CONCURRENCY > 1, set RATELIMIT_STORAGE_URI to a shared Redis URL.
+      - key: WEB_CONCURRENCY
+        value: "1"
+      - key: RATELIMIT_DEFAULT
+        value: "120 per minute"
+      - key: RATELIMIT_STORAGE_URI
+        value: "memory://"
+      - key: MAX_UPLOAD_MB
+        value: "10"
+      - key: MAX_IMAGE_DIMENSION
+        value: "4096"
+      - key: MAX_AUDIO_SECONDS
+        value: "60"
+      - key: MAX_TEXT_LENGTH
+        value: "10000"
+      # Keep public deployment in offline 32-FAQ mode by default (adult-only testing only for Gemini).
+      - key: GEMINI_ENABLED
+        value: "false"
+      - key: GEMINI_API_KEY
+        sync: false
+
+databases:
+  # NOTE: Render free PostgreSQL expires after 30 days. Use a persistent PostgreSQL plan for long-term records.
+  - name: cybershield-db
+    databaseName: cybershield
+    plan: free
