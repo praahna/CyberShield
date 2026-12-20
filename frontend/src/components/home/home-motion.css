@@ -1,0 +1,181 @@
+/* =========================================================================
+   Home Page Scoped Scroll & 3D Shield Motion Styles
+   Imported exclusively by HomePage.tsx — zero global or cross-page leakage.
+   ========================================================================= */
+
+.cs-home-3d-stage {
+  perspective: 1150px;
+  perspective-origin: 50% 48%;
+}
+
+.cs-home-3d-preserve {
+  transform-style: preserve-3d;
+}
+
+.cs-home-shield-grid {
+  background-image:
+    linear-gradient(to right, rgba(6, 182, 212, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 130, 246, 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: radial-gradient(circle at 50% 50%, black 38%, transparent 78%);
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, black 38%, transparent 78%);
+}
+
+.light .cs-home-shield-grid {
+  background-image:
+    linear-gradient(to right, rgba(14, 116, 144, 0.11) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(29, 78, 216, 0.09) 1px, transparent 1px);
+}
+
+.cs-home-pedestal {
+  background: linear-gradient(155deg, rgba(17, 32, 53, 0.92), rgba(7, 17, 31, 0.94));
+  box-shadow:
+    0 24px 55px -18px rgba(2, 8, 23, 0.72),
+    0 0 0 1px rgba(56, 189, 248, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 0 42px -12px rgba(6, 182, 212, 0.42);
+}
+
+.light .cs-home-pedestal {
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.96), rgba(235, 244, 255, 0.95));
+  box-shadow:
+    0 22px 48px -20px rgba(15, 23, 42, 0.22),
+    0 0 0 1px rgba(14, 116, 144, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 0 38px -14px rgba(6, 182, 212, 0.28);
+}
+
+.cs-home-bevel-plate {
+  background: radial-gradient(circle at 30% 25%, rgba(6, 182, 212, 0.22), rgba(59, 130, 246, 0.08) 62%, transparent 80%);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+}
+
+.light .cs-home-bevel-plate {
+  background: radial-gradient(circle at 30% 25%, rgba(6, 182, 212, 0.18), rgba(59, 130, 246, 0.06) 62%, transparent 80%);
+  border: 1px solid rgba(14, 116, 144, 0.2);
+}
+
+@keyframes cs-home-scan-sweep {
+  0%, 100% {
+    transform: translateY(-105%);
+    opacity: 0;
+  }
+  20% { opacity: 0.8; }
+  52% {
+    transform: translateY(105%);
+    opacity: 0.8;
+  }
+  84% { opacity: 0; }
+}
+
+@keyframes cs-home-ring-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes cs-home-ring-spin-rev {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes cs-home-particle-drift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translate3d(0, -10px, 0) scale(1.18);
+    opacity: 0.95;
+  }
+}
+
+@keyframes cs-home-pulse-ring {
+  0% {
+    transform: scale(0.84);
+    opacity: 0.52;
+  }
+  70% {
+    transform: scale(1.14);
+    opacity: 0.06;
+  }
+  100% {
+    transform: scale(1.18);
+    opacity: 0;
+  }
+}
+
+@keyframes cs-home-icon-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes cs-home-beam-flow {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  25% { opacity: 0.9; }
+  75% { opacity: 0.9; }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+.cs-home-scan-sweep {
+  animation: cs-home-scan-sweep 4.1s ease-in-out infinite;
+}
+
+.cs-home-ring-spin {
+  animation: cs-home-ring-spin 40s linear infinite;
+}
+
+.cs-home-ring-spin-rev {
+  animation: cs-home-ring-spin-rev 52s linear infinite;
+}
+
+.cs-home-pulse-ring {
+  animation: cs-home-pulse-ring 3.8s ease-out infinite;
+}
+
+.cs-home-pulse-ring-delayed {
+  animation: cs-home-pulse-ring 3.8s ease-out 1.9s infinite;
+}
+
+.cs-home-particle {
+  animation: cs-home-particle-drift var(--p-dur, 4.6s) ease-in-out var(--p-delay, 0s) infinite;
+}
+
+.cs-home-icon-bob {
+  animation: cs-home-icon-bob var(--i-dur, 4.8s) ease-in-out var(--i-delay, 0s) infinite;
+}
+
+.cs-home-beam-flow {
+  animation: cs-home-beam-flow 3.6s ease-in-out infinite;
+}
+
+/* Automatically pause continuous ambient CSS layers when off-screen */
+.cs-home-paused .cs-home-scan-sweep,
+.cs-home-paused .cs-home-ring-spin,
+.cs-home-paused .cs-home-ring-spin-rev,
+.cs-home-paused .cs-home-pulse-ring,
+.cs-home-paused .cs-home-pulse-ring-delayed,
+.cs-home-paused .cs-home-particle,
+.cs-home-paused .cs-home-icon-bob,
+.cs-home-paused .cs-home-beam-flow {
+  animation-play-state: paused !important;
+}
+
+/* Hard stop under reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .cs-home-scan-sweep,
+  .cs-home-ring-spin,
+  .cs-home-ring-spin-rev,
+  .cs-home-pulse-ring,
+  .cs-home-pulse-ring-delayed,
+  .cs-home-particle,
+  .cs-home-icon-bob,
+  .cs-home-beam-flow {
+    animation: none !important;
+  }
+}

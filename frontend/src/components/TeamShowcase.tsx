@@ -339,11 +339,24 @@ export const TeamShowcase: React.FC<TeamShowcaseProps> = ({
     offset: ['start 92%', 'center 42%'],
   });
 
-  const headingY = useTransform(scrollYProgress, [0, 0.35], prefersReduced ? [0, 0] : [20, 0]);
-  const headingOpacity = useTransform(scrollYProgress, [0, 0.3], prefersReduced ? [1, 1] : [0.25, 1]);
-  const mainY = useTransform(scrollYProgress, [0.1, 0.55], prefersReduced ? [0, 0] : [28, 0]);
-  const mainOpacity = useTransform(scrollYProgress, [0.1, 0.45], prefersReduced ? [1, 1] : [0.35, 1]);
-  const branchProgress = useTransform(scrollYProgress, [0.32, 0.78], prefersReduced ? [1, 1] : [0, 1]);
+  const headingY = useTransform(scrollYProgress, [0, 0.35], prefersReduced ? [0, 0] : [26, 0]);
+  const headingOpacity = useTransform(scrollYProgress, [0, 0.3], prefersReduced ? [1, 1] : [0.22, 1]);
+  const mainY = useTransform(scrollYProgress, [0.08, 0.55], prefersReduced ? [0, 0] : [30, 0]);
+  const mainScale = useTransform(scrollYProgress, [0.08, 0.55], prefersReduced ? [1, 1] : [0.96, 1]);
+  const mainOpacity = useTransform(scrollYProgress, [0.08, 0.45], prefersReduced ? [1, 1] : [0.3, 1]);
+  const branchProgress = useTransform(scrollYProgress, [0.3, 0.78], prefersReduced ? [1, 1] : [0, 1]);
+
+  // Smooth staggered scroll-linked reveal for supporting cards (forward & reverse)
+  // Finishes smoothly well before bottom-of-viewport on short laptop and mobile screens.
+  const card0Y = useTransform(scrollYProgress, [0.34, 0.66], prefersReduced ? [0, 0] : [26, 0]);
+  const card1Y = useTransform(scrollYProgress, [0.42, 0.74], prefersReduced ? [0, 0] : [32, 0]);
+  const card2Y = useTransform(scrollYProgress, [0.5, 0.82], prefersReduced ? [0, 0] : [38, 0]);
+  const cardYs = [card0Y, card1Y, card2Y];
+
+  const card0Op = useTransform(scrollYProgress, [0.32, 0.56], prefersReduced ? [1, 1] : [0.22, 1]);
+  const card1Op = useTransform(scrollYProgress, [0.4, 0.64], prefersReduced ? [1, 1] : [0.22, 1]);
+  const card2Op = useTransform(scrollYProgress, [0.48, 0.72], prefersReduced ? [1, 1] : [0.22, 1]);
+  const cardOps = [card0Op, card1Op, card2Op];
 
   return (
     <section
@@ -351,28 +364,27 @@ export const TeamShowcase: React.FC<TeamShowcaseProps> = ({
       aria-labelledby="team-showcase-heading"
       className={`py-4 sm:py-6 ${inViewport ? '' : 'cs-team-paused'}`}
     >
-      {/* 1. Two-Line Bold Heading */}
-      <motion.div
-        style={{ y: headingY, opacity: headingOpacity }}
-        className="mb-8 text-center sm:mb-10"
-      >
-        <h2
-          id="team-showcase-heading"
-          className="font-heading text-4xl font-extrabold uppercase leading-[0.98] tracking-tight sm:text-5xl lg:text-6xl"
-        >
-          <span className="block text-cs-text">
-            {isTeam ? t('team.headingLine1') : t('team.personalHeadingLine1')}
-          </span>
-          <span className="cs-heading-gradient block">
-            {isTeam ? t('team.headingLine2') : t('team.personalHeadingLine2')}
-          </span>
-        </h2>
-      </motion.div>
+      {/* 1. Two-Line Bold Heading with Masked Editorial Reveal */}
+      <div className="mb-8 overflow-hidden text-center sm:mb-10">
+        <motion.div style={{ y: headingY, opacity: headingOpacity }}>
+          <h2
+            id="team-showcase-heading"
+            className="font-heading text-4xl font-extrabold uppercase leading-[0.98] tracking-tight sm:text-5xl lg:text-6xl"
+          >
+            <span className="block text-cs-text">
+              {isTeam ? t('team.headingLine1') : t('team.personalHeadingLine1')}
+            </span>
+            <span className="cs-heading-gradient block">
+              {isTeam ? t('team.headingLine2') : t('team.personalHeadingLine2')}
+            </span>
+          </h2>
+        </motion.div>
+      </div>
 
       {/* 2. Main Profile Card (Praahna V — centred, 600–750px wide on desktop) */}
       <motion.div
-        style={{ y: mainY, opacity: mainOpacity }}
-        className="relative z-10 mx-auto w-full max-w-[720px]"
+        style={{ y: mainY, scale: mainScale, opacity: mainOpacity }}
+        className="relative z-10 mx-auto w-full max-w-[720px] will-change-transform"
       >
         <TiltSurface
           spotlightColor="rgba(6, 182, 212, 0.14)"
@@ -502,22 +514,15 @@ export const TeamShowcase: React.FC<TeamShowcaseProps> = ({
             <div className="h-8 w-0.5 bg-gradient-to-b from-cyan-400 via-purple-400 to-emerald-400 opacity-60" />
           </div>
 
-          {/* Three Equal Supporting Member Cards */}
+          {/* Three Equal Supporting Member Cards (scroll-linked staggered choreography) */}
           <div className="relative z-10 grid grid-cols-1 gap-5 md:grid-cols-3 md:gap-5">
             {SUPPORTING_MEMBERS.map((member, idx) => {
               const theme = MEMBER_THEMES[member.accent];
               return (
                 <motion.div
                   key={member.id}
-                  initial={prefersReduced ? { opacity: 1, y: 0 } : { opacity: 0, y: 22 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, amount: 0.25 }}
-                  transition={{
-                    duration: prefersReduced ? 0 : 0.45,
-                    delay: prefersReduced ? 0 : idx * 0.1,
-                    ease: [0.22, 1, 0.36, 1],
-                  }}
-                  className="relative flex flex-col items-stretch"
+                  style={{ y: cardYs[idx] ?? 0, opacity: cardOps[idx] ?? 1 }}
+                  className="relative flex flex-col items-stretch will-change-transform"
                 >
                   {/* Mobile vertical connector between stacked cards */}
                   {idx > 0 && (

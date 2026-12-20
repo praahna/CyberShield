@@ -1,6 +1,7 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { motion, useReducedMotion, useScroll, useSpring, useTransform } from 'framer-motion';
 import {
   ArrowRight,
   BarChart3,
@@ -25,8 +26,15 @@ import {
   Sparkles,
   Volume2,
 } from 'lucide-react';
-import { InteractiveHeroShield } from '../components/CyberShieldLogo';
 import { SpeakButton } from '../components/SpeakButton';
+import {
+  HeroToScannersBridge,
+  ScrollCardReveal,
+  ScrollHeroShield,
+  ScrollSectionHeading,
+  ScrollTimelineSection,
+} from '../components/home/HomeScrollExperience';
+import '../components/home/home-motion.css';
 import { useApp } from '../contexts/AppContext';
 import { api } from '../services/api';
 import type { StatisticsResponse } from '../types';
@@ -103,6 +111,28 @@ const StatMetricCard: React.FC<{
 export const HomePage: React.FC = () => {
   const { t } = useTranslation();
   const { familyMode } = useApp();
+  const prefersReduced = useReducedMotion();
+
+  const heroRef = useRef<HTMLElement>(null);
+  const { scrollYProgress: heroRawProgress } = useScroll({
+    target: heroRef,
+    offset: ['start start', 'end start'],
+  });
+  const heroProgress = useSpring(heroRawProgress, { stiffness: 170, damping: 28, mass: 0.3 });
+
+  const heroGridY = useTransform(heroProgress, [0, 1], prefersReduced ? [0, 0] : [0, 48]);
+  const heroCopyY = useTransform(heroProgress, [0, 1], prefersReduced ? [0, 0] : [0, -28]);
+  const heroCopyOpacity = useTransform(heroProgress, [0, 0.72, 1], prefersReduced ? [1, 1, 1] : [1, 0.86, 0.22]);
+
+  const learnRef = useRef<HTMLElement>(null);
+  const { scrollYProgress: learnProgress } = useScroll({
+    target: learnRef,
+    offset: ['start 90%', 'center 55%'],
+  });
+  const learnSmooth = useSpring(learnProgress, { stiffness: 140, damping: 26 });
+  const simX = useTransform(learnSmooth, [0, 1], prefersReduced ? [0, 0] : [-24, 0]);
+  const quizX = useTransform(learnSmooth, [0, 1], prefersReduced ? [0, 0] : [24, 0]);
+  const learnOpacity = useTransform(learnSmooth, [0, 0.55], prefersReduced ? [1, 1] : [0.25, 1]);
 
   const [stats, setStats] = useState<StatisticsResponse | null>(null);
   const [statsLoading, setStatsLoading] = useState(true);
@@ -348,11 +378,26 @@ export const HomePage: React.FC = () => {
   );
 
   return (
-    <div>
-      {/* 1. HERO SECTION */}
-      <section className="cs-hero-surface border-b border-cs-border">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 md:py-16 lg:grid-cols-12 lg:gap-12 lg:py-20">
-          <div className="space-y-6 lg:col-span-7">
+    <div className="overflow-x-clip">
+      {/* 1. HERO SECTION — Scroll-Driven Cybersecurity Immersion */}
+      <section ref={heroRef} className="cs-hero-surface relative overflow-x-clip border-b border-cs-border">
+        {/* Subtle parallax grid depth veil */}
+        <motion.div
+          aria-hidden="true"
+          style={{ y: heroGridY }}
+          className="cs-grid-bg pointer-events-none absolute inset-0 opacity-65 will-change-transform"
+        />
+
+        {/* Subtle flowing bottom scan accent seam */}
+        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-px overflow-hidden">
+          <div className="cs-home-beam-flow h-full w-1/2 bg-gradient-to-r from-transparent via-cyan-400/70 to-transparent" />
+        </div>
+
+        <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 md:py-16 lg:grid-cols-12 lg:gap-12 lg:py-20">
+          <motion.div
+            style={{ y: heroCopyY, opacity: heroCopyOpacity }}
+            className="space-y-6 will-change-transform lg:col-span-7"
+          >
             <span className="cs-badge">
               <Sparkles className="h-3.5 w-3.5 shrink-0" />
               {t('hero.badge')}
@@ -386,114 +431,87 @@ export const HomePage: React.FC = () => {
                 ),
               )}
             </ul>
-          </div>
+          </motion.div>
 
           <div className="lg:col-span-5">
-            <InteractiveHeroShield />
+            <ScrollHeroShield progress={heroProgress} />
           </div>
         </div>
       </section>
 
+      {/* Natural scroll-linked transition seam into scanners */}
+      <HeroToScannersBridge />
+
       {/* 2. ALL 7 SCANNERS (4 top row + 3 centred bottom row on desktop) */}
-      <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:py-16">
-        <div className="mx-auto mb-10 max-w-2xl text-center">
+      <section className="mx-auto max-w-7xl px-4 pb-14 pt-6 sm:px-6 lg:pb-16 lg:pt-8">
+        <ScrollSectionHeading className="mx-auto mb-10 max-w-2xl text-center">
           <h2 className="font-heading text-2xl font-extrabold tracking-tight text-cs-text sm:text-3xl">
             {t('scanners.sectionTitle')}
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-cs-muted sm:text-base">
             {t('scanners.sectionSubtitle')}
           </p>
-        </div>
+        </ScrollSectionHeading>
 
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:flex lg:flex-wrap lg:justify-center lg:gap-5">
-          {scannerCards.map((card) => {
+          {scannerCards.map((card, idx) => {
             const Icon = card.icon;
             return (
-              <Link
+              <ScrollCardReveal
                 key={card.to}
-                to={card.to}
-                className="cs-card-interactive group flex flex-col justify-between gap-4 p-5 lg:w-[calc(25%-15px)]"
+                index={idx}
+                className="flex lg:w-[calc(25%-15px)]"
               >
-                <div className="space-y-3.5">
-                  <div
-                    className={`inline-flex h-11 w-11 items-center justify-center rounded-xl ${card.accent}`}
-                  >
-                    <Icon className="h-5 w-5" />
+                <Link
+                  to={card.to}
+                  className="cs-card-interactive group flex w-full flex-col justify-between gap-4 p-5"
+                >
+                  <div className="space-y-3.5">
+                    <div
+                      className={`inline-flex h-11 w-11 items-center justify-center rounded-xl transition-transform duration-200 group-hover:scale-105 ${card.accent}`}
+                    >
+                      <Icon className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <h3 className="font-heading text-base font-bold text-cs-text">
+                        {card.title}
+                      </h3>
+                      <p className="mt-1 text-sm leading-relaxed text-cs-muted">
+                        {card.desc}
+                      </p>
+                    </div>
                   </div>
-                  <div>
-                    <h3 className="font-heading text-base font-bold text-cs-text">
-                      {card.title}
-                    </h3>
-                    <p className="mt-1 text-sm leading-relaxed text-cs-muted">
-                      {card.desc}
-                    </p>
-                  </div>
-                </div>
-                <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-cs-accent transition-colors group-hover:text-cs-cyan">
-                  {t('scanners.open')}
-                  <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
-                </span>
-              </Link>
+                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-cs-accent transition-colors group-hover:text-cs-cyan">
+                    {t('scanners.open')}
+                    <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+                  </span>
+                </Link>
+              </ScrollCardReveal>
             );
           })}
         </div>
       </section>
 
-      {/* 3. HOW CYBERSHIELD WORKS — 3-Step Visual Timeline */}
+      {/* 3. HOW CYBERSHIELD WORKS — Scroll-Progress 3-Step Timeline */}
       <section className="cs-grid-bg border-y border-cs-border bg-cs-bg-secondary/50 py-14 lg:py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <div className="mb-10 text-center">
+          <ScrollSectionHeading className="mb-10 text-center">
             <h2 className="font-heading text-2xl font-extrabold tracking-tight text-cs-text sm:text-3xl">
               {t('home.howTitle')}
             </h2>
-          </div>
+          </ScrollSectionHeading>
 
-          <div className="relative grid gap-8 md:grid-cols-3 md:gap-6">
-            {/* Horizontal connecting line (desktop) */}
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute left-[16%] right-[16%] top-7 hidden h-px bg-gradient-to-r from-blue-500/40 via-cyan-400/50 to-emerald-500/40 md:block"
-            />
-            {/* Vertical connecting line (mobile) */}
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute bottom-10 left-7 top-10 w-px bg-gradient-to-b from-blue-500/40 via-cyan-400/50 to-emerald-500/40 md:hidden"
-            />
-
-            {steps.map((step) => {
-              const Icon = step.icon;
-              return (
-                <div
-                  key={step.num}
-                  className="relative flex items-start gap-4 md:flex-col md:items-center md:text-center"
-                >
-                  <div
-                    className={`relative z-10 flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border bg-cs-card shadow-sm ${step.accent}`}
-                  >
-                    <Icon className="h-6 w-6" />
-                  </div>
-                  <div className="space-y-1.5 pt-0.5 md:pt-2">
-                    <span className="text-[11px] font-bold uppercase tracking-widest text-cs-cyan">
-                      {t('home.stepLabel', { num: step.num })}
-                    </span>
-                    <h3 className="font-heading text-lg font-bold text-cs-text">
-                      {step.title}
-                    </h3>
-                    <p className="max-w-xs text-sm leading-relaxed text-cs-muted">
-                      {step.desc}
-                    </p>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
+          <ScrollTimelineSection
+            steps={steps}
+            stepLabel={(num) => t('home.stepLabel', { num })}
+          />
         </div>
       </section>
 
       {/* 4. COMMON CYBER THREATS & SAFETY TIPS */}
       <section className="mx-auto grid max-w-7xl items-stretch gap-8 px-4 py-14 sm:px-6 lg:grid-cols-2 lg:py-16">
         <div className="flex flex-col space-y-4">
-          <div className="flex items-center justify-between gap-2">
+          <ScrollSectionHeading className="flex items-center justify-between gap-2">
             <h2 className="font-heading text-2xl font-extrabold tracking-tight text-cs-text">
               {t('home.threatsTitle')}
             </h2>
@@ -503,41 +521,42 @@ export const HomePage: React.FC = () => {
             >
               {t('home.allGuides')}
             </Link>
-          </div>
+          </ScrollSectionHeading>
 
           <div className="grid flex-1 gap-3">
-            {commonThreats.map((item) => {
+            {commonThreats.map((item, idx) => {
               const Icon = item.icon;
               return (
-                <Link
-                  key={item.to}
-                  to={item.to}
-                  className="cs-card-interactive group flex items-start gap-3.5 p-4"
-                >
-                  <div
-                    className={`mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${item.accent}`}
+                <ScrollCardReveal key={item.to} index={idx} direction="left">
+                  <Link
+                    to={item.to}
+                    className="cs-card-interactive group flex items-start gap-3.5 p-4"
                   >
-                    <Icon className="h-5 w-5" />
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <div className="flex items-center justify-between gap-2">
-                      <h3 className="font-heading text-base font-bold text-cs-text">
-                        {item.title}
-                      </h3>
-                      <ArrowRight className="h-4 w-4 shrink-0 text-cs-muted transition-transform group-hover:translate-x-1 group-hover:text-cs-cyan" />
+                    <div
+                      className={`mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl transition-transform duration-200 group-hover:scale-105 ${item.accent}`}
+                    >
+                      <Icon className="h-5 w-5" />
                     </div>
-                    <p className="mt-1 text-sm leading-relaxed text-cs-muted">
-                      {item.desc}
-                    </p>
-                  </div>
-                </Link>
+                    <div className="min-w-0 flex-1">
+                      <div className="flex items-center justify-between gap-2">
+                        <h3 className="font-heading text-base font-bold text-cs-text">
+                          {item.title}
+                        </h3>
+                        <ArrowRight className="h-4 w-4 shrink-0 text-cs-muted transition-transform group-hover:translate-x-1 group-hover:text-cs-cyan" />
+                      </div>
+                      <p className="mt-1 text-sm leading-relaxed text-cs-muted">
+                        {item.desc}
+                      </p>
+                    </div>
+                  </Link>
+                </ScrollCardReveal>
               );
             })}
           </div>
         </div>
 
         <div className="flex flex-col space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-2">
+          <ScrollSectionHeading className="flex flex-wrap items-center justify-between gap-2">
             <h2 className="font-heading text-2xl font-extrabold tracking-tight text-cs-text">
               {t('home.tipsTitle')}
             </h2>
@@ -545,26 +564,39 @@ export const HomePage: React.FC = () => {
               text={`${t('home.spokenTipsIntro')} ${safetyTips.join(' ')}`}
               label={t('home.listen')}
             />
-          </div>
+          </ScrollSectionHeading>
 
-          <div className="cs-card flex flex-1 flex-col justify-between space-y-3.5 p-6">
-            {safetyTips.map((tip, i) => (
-              <div
-                key={i}
-                className="flex items-start gap-3 text-sm leading-relaxed text-cs-text"
-              >
-                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-cs-success" />
-                <span>{tip}</span>
-              </div>
-            ))}
-          </div>
+          <ScrollCardReveal direction="right" className="flex flex-1">
+            <div className="cs-card flex w-full flex-1 flex-col justify-between space-y-3.5 p-6">
+              {safetyTips.map((tip, i) => (
+                <motion.div
+                  key={i}
+                  initial={prefersReduced ? { opacity: 1, x: 0 } : { opacity: 0, x: 14 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: false, amount: 0.2 }}
+                  transition={{
+                    duration: prefersReduced ? 0 : 0.36,
+                    delay: prefersReduced ? 0 : Math.min(i * 0.05, 0.35),
+                    ease: [0.22, 1, 0.36, 1],
+                  }}
+                  className="flex items-start gap-3 text-sm leading-relaxed text-cs-text"
+                >
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-cs-success" />
+                  <span>{tip}</span>
+                </motion.div>
+              ))}
+            </div>
+          </ScrollCardReveal>
         </div>
       </section>
 
       {/* 5. INTERACTIVE LEARNING SECTION */}
-      <section className="mx-auto max-w-7xl px-4 py-4 sm:px-6">
+      <section ref={learnRef} className="mx-auto max-w-7xl px-4 py-4 sm:px-6">
         <div className="grid gap-5 md:grid-cols-2">
-          <div className="cs-card flex flex-col justify-between gap-6 border-cs-accent/30 bg-gradient-to-br from-blue-500/10 via-cs-card to-cs-bg-secondary p-7">
+          <motion.div
+            style={{ x: simX, opacity: learnOpacity }}
+            className="cs-card flex flex-col justify-between gap-6 border-cs-accent/30 bg-gradient-to-br from-blue-500/10 via-cs-card to-cs-bg-secondary p-7 will-change-transform"
+          >
             <div className="space-y-3">
               <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-cs-accent/20 text-cs-accent">
                 <Gamepad2 className="h-6 w-6" />
@@ -581,9 +613,12 @@ export const HomePage: React.FC = () => {
                 {t('home.simCtaBtn')} <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
-          </div>
+          </motion.div>
 
-          <div className="cs-card flex flex-col justify-between gap-6 border-cs-success/30 bg-gradient-to-br from-emerald-500/10 via-cs-card to-cs-bg-secondary p-7">
+          <motion.div
+            style={{ x: quizX, opacity: learnOpacity }}
+            className="cs-card flex flex-col justify-between gap-6 border-cs-success/30 bg-gradient-to-br from-emerald-500/10 via-cs-card to-cs-bg-secondary p-7 will-change-transform"
+          >
             <div className="space-y-3">
               <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-cs-success/20 text-cs-success">
                 <HelpCircle className="h-6 w-6" />
@@ -603,13 +638,13 @@ export const HomePage: React.FC = () => {
                 {t('home.quizCtaBtn')} <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
-          </div>
+          </motion.div>
         </div>
       </section>
 
       {/* 6. CYBERSHIELD AT A GLANCE (LIVE REAL STATS ONLY) */}
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:py-16">
-        <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+        <ScrollSectionHeading className="mb-6 flex flex-wrap items-end justify-between gap-4">
           <div>
             <h2 className="font-heading text-2xl font-extrabold tracking-tight text-cs-text sm:text-3xl">
               {t('home.statsTitle')}
@@ -623,7 +658,7 @@ export const HomePage: React.FC = () => {
             <BarChart3 className="h-4 w-4" />
             {t('home.viewDashboard')}
           </Link>
-        </div>
+        </ScrollSectionHeading>
 
         {statsLoading ? (
           <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
@@ -642,36 +677,44 @@ export const HomePage: React.FC = () => {
         ) : (
           <>
             <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-              <StatMetricCard
-                icon={ShieldCheck}
-                iconBg="bg-blue-500/10 dark:bg-blue-500/15 text-blue-600 dark:text-blue-400"
-                label={t('home.kpiTotal')}
-                numericValue={stats?.totals.total_scans ?? 0}
-                valueClass="text-cs-text"
-              />
-              <StatMetricCard
-                icon={ShieldAlert}
-                iconBg="bg-red-500/10 dark:bg-red-500/15 text-red-600 dark:text-red-400"
-                label={t('home.kpiHigh')}
-                numericValue={stats?.totals.high_risk ?? 0}
-                valueClass="text-cs-danger"
-              />
-              <StatMetricCard
-                icon={HelpCircle}
-                iconBg="bg-cyan-500/10 dark:bg-cyan-500/15 text-cyan-700 dark:text-cyan-400"
-                label={t('home.kpiQuizzes')}
-                numericValue={stats?.totals.completed_quizzes ?? 0}
-                valueClass="text-cs-cyan"
-              />
-              <StatMetricCard
-                icon={BarChart3}
-                iconBg="bg-emerald-500/10 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-400"
-                label={t('home.kpiAvgQuiz')}
-                numericValue={stats?.totals.average_quiz_score ?? null}
-                suffix="%"
-                decimals={1}
-                valueClass="text-cs-success"
-              />
+              <ScrollCardReveal index={0}>
+                <StatMetricCard
+                  icon={ShieldCheck}
+                  iconBg="bg-blue-500/10 dark:bg-blue-500/15 text-blue-600 dark:text-blue-400"
+                  label={t('home.kpiTotal')}
+                  numericValue={stats?.totals.total_scans ?? 0}
+                  valueClass="text-cs-text"
+                />
+              </ScrollCardReveal>
+              <ScrollCardReveal index={1}>
+                <StatMetricCard
+                  icon={ShieldAlert}
+                  iconBg="bg-red-500/10 dark:bg-red-500/15 text-red-600 dark:text-red-400"
+                  label={t('home.kpiHigh')}
+                  numericValue={stats?.totals.high_risk ?? 0}
+                  valueClass="text-cs-danger"
+                />
+              </ScrollCardReveal>
+              <ScrollCardReveal index={2}>
+                <StatMetricCard
+                  icon={HelpCircle}
+                  iconBg="bg-cyan-500/10 dark:bg-cyan-500/15 text-cyan-700 dark:text-cyan-400"
+                  label={t('home.kpiQuizzes')}
+                  numericValue={stats?.totals.completed_quizzes ?? 0}
+                  valueClass="text-cs-cyan"
+                />
+              </ScrollCardReveal>
+              <ScrollCardReveal index={3}>
+                <StatMetricCard
+                  icon={BarChart3}
+                  iconBg="bg-emerald-500/10 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-400"
+                  label={t('home.kpiAvgQuiz')}
+                  numericValue={stats?.totals.average_quiz_score ?? null}
+                  suffix="%"
+                  decimals={1}
+                  valueClass="text-cs-success"
+                />
+              </ScrollCardReveal>
             </div>
             <p className="mt-3 text-xs text-cs-muted">{t('home.statsDisclaimer')}</p>
           </>
@@ -680,38 +723,40 @@ export const HomePage: React.FC = () => {
 
       {/* 7. EMERGENCY HELP BANNER */}
       <section className="mx-auto max-w-7xl px-4 pb-8 sm:px-6">
-        <div className="cs-card border-cs-danger/40 bg-gradient-to-r from-red-500/10 via-cs-card to-amber-500/5 p-6 sm:p-8">
-          <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
-            <div className="space-y-1.5">
-              <h2 className="flex items-center gap-2 font-heading text-xl font-extrabold text-cs-text sm:text-2xl">
-                <ShieldAlert className="h-6 w-6 shrink-0 text-cs-danger" />
-                {t('home.emergencyTitle')}
-              </h2>
-              <p className="max-w-2xl text-sm leading-relaxed text-cs-muted">
-                {t('home.emergencyDesc')}
-              </p>
-            </div>
-            <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:shrink-0 xl:flex xl:flex-nowrap xl:items-center">
-              <a href="tel:1930" className="cs-btn-danger">
-                <PhoneCall className="h-4 w-4 shrink-0" /> {t('home.call1930')}
-              </a>
-              <a href="tel:112" className="cs-btn-warning">
-                <PhoneCall className="h-4 w-4 shrink-0" /> {t('home.call112')}
-              </a>
-              <a
-                href="https://cybercrime.gov.in/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="cs-btn-secondary"
-              >
-                {t('home.visitPortal')} <ExternalLink className="h-4 w-4 shrink-0" />
-              </a>
-              <Link to="/emergency" className="cs-btn-secondary">
-                {t('home.viewEmergency')} <ArrowRight className="h-4 w-4 shrink-0" />
-              </Link>
+        <ScrollCardReveal>
+          <div className="cs-card border-cs-danger/40 bg-gradient-to-r from-red-500/10 via-cs-card to-amber-500/5 p-6 sm:p-8">
+            <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+              <div className="space-y-1.5">
+                <h2 className="flex items-center gap-2 font-heading text-xl font-extrabold text-cs-text sm:text-2xl">
+                  <ShieldAlert className="h-6 w-6 shrink-0 text-cs-danger" />
+                  {t('home.emergencyTitle')}
+                </h2>
+                <p className="max-w-2xl text-sm leading-relaxed text-cs-muted">
+                  {t('home.emergencyDesc')}
+                </p>
+              </div>
+              <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:shrink-0 xl:flex xl:flex-nowrap xl:items-center">
+                <a href="tel:1930" className="cs-btn-danger">
+                  <PhoneCall className="h-4 w-4 shrink-0" /> {t('home.call1930')}
+                </a>
+                <a href="tel:112" className="cs-btn-warning">
+                  <PhoneCall className="h-4 w-4 shrink-0" /> {t('home.call112')}
+                </a>
+                <a
+                  href="https://cybercrime.gov.in/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="cs-btn-secondary"
+                >
+                  {t('home.visitPortal')} <ExternalLink className="h-4 w-4 shrink-0" />
+                </a>
+                <Link to="/emergency" className="cs-btn-secondary">
+                  {t('home.viewEmergency')} <ArrowRight className="h-4 w-4 shrink-0" />
+                </Link>
+              </div>
             </div>
           </div>
-        </div>
+        </ScrollCardReveal>
       </section>
     </div>
   );
