@@ -20,6 +20,20 @@ export const apiClient = axios.create({
   withCredentials: true,
 });
 
+// Reject SPA HTML fallbacks (e.g. misconfigured static-host rewrites) instead of treating them as API JSON.
+apiClient.interceptors.response.use((response) => {
+  const ct = String(response.headers?.['content-type'] || '').toLowerCase();
+  const isHtmlString =
+    typeof response.data === 'string' &&
+    /^\s*(<!doctype\s+html|<html[\s>])/i.test(response.data);
+  if (ct.includes('text/html') || isHtmlString) {
+    return Promise.reject(
+      new Error('API endpoint returned an HTML page instead of JSON. Check backend routing and proxy configuration.'),
+    );
+  }
+  return response;
+});
+
 export function extractErrorMessage(err: unknown, fallback = 'Request failed. Please check that the backend is running.'): string {
   if (axios.isAxiosError(err)) {
     const data = err.response?.data as { error?: string; limitations?: string; message?: string } | undefined;

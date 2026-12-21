@@ -61,4 +61,4 @@ EXPOSE 5000
 HEALTHCHECK --interval=30s --timeout=10s --start-period=45s --retries=3 \
     CMD curl -fsS "http://127.0.0.1:${PORT}/api/health" || exit 1
 
-CMD ["sh", "-c", "gunicorn --workers ${WEB_CONCURRENCY:-1} --threads 4 --timeout 180 --bind 0.0.0.0:${PORT:-5000} app:app"]
+CMD ["sh", "-c", "exec gunicorn --workers ${WEB_CONCURRENCY:-1} --threads 4 --timeout 180 --bind 0.0.0.0:${PORT:-5000} 'app:create_app()'"]

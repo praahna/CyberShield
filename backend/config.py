@@ -115,7 +115,7 @@ def _parse_origins(raw: str | None) -> list[str]:
             "http://127.0.0.1:5173",
             "http://localhost:4173",
         ]
-    return [o.strip() for o in raw.split(",") if o.strip()]
+    return [o.strip().rstrip("/") for o in raw.split(",") if o.strip()]
 
 
 class Config:

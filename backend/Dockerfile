@@ -54,4 +54,5 @@ HEALTHCHECK --interval=30s --timeout=10s --start-period=25s --retries=3 \
 
 # Single worker with 2 threads fits Render Free (512 MB RAM / 0.1 CPU) and keeps
 # memory:// rate limiting accurate. Set WEB_CONCURRENCY>=2 ONLY with shared Redis.
-CMD ["sh", "-c", "exec gunicorn --workers ${WEB_CONCURRENCY:-1} --threads ${GUNICORN_THREADS:-2} --timeout 120 --graceful-timeout 30 --max-requests 300 --max-requests-jitter 30 --bind 0.0.0.0:${PORT:-5000} app:app"]
+# Uses app:create_app() because Python resolves package app/ ahead of module app.py.
+CMD ["sh", "-c", "exec gunicorn --workers ${WEB_CONCURRENCY:-1} --threads ${GUNICORN_THREADS:-2} --timeout 120 --graceful-timeout 30 --max-requests 300 --max-requests-jitter 30 --bind 0.0.0.0:${PORT:-5000} 'app:create_app()'"]
