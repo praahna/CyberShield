@@ -20,6 +20,22 @@ export const apiClient = axios.create({
   withCredentials: true,
 });
 
+apiClient.interceptors.request.use(async config => {
+  if (!['/audio', '/translate', '/chatbot'].includes(config.url || '')) return config;
+  const { data } = await apiClient.get('/health');
+  if (!data?.cloudflare_configured) return config;
+  const chat = config.url === '/chatbot';
+  const content = chat ? 'this message' : config.url === '/audio' ? 'this audio and its transcript' : 'this text';
+  if (window.confirm('Send ' + content + ' to Cloudflare Workers AI? Remove private details first. ' +
+      (chat ? 'Cancel to use the local FAQ.' : 'Cancel to stop.'))) {
+    config.headers.set('X-Cloud-Consent', 'yes');
+    config.timeout = 90000;
+  } else if (!chat) {
+    throw new Error('Cloud processing cancelled.');
+  }
+  return config;
+});
+
 // Reject SPA HTML fallbacks (e.g. misconfigured static-host rewrites) instead of treating them as API JSON.
 apiClient.interceptors.response.use((response) => {
   const ct = String(response.headers?.['content-type'] || '').toLowerCase();

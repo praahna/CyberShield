@@ -171,7 +171,7 @@ export const ShieldBot: React.FC = () => {
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState('');
   const [loading, setLoading] = useState(false);
-  const [lastMode, setLastMode] = useState<'gemini_ai' | 'local_faq' | null>(null);
+  const [lastMode, setLastMode] = useState<'cloudflare' | 'gemini_ai' | 'local_faq' | null>(null);
   const [lastFallbackNotice, setLastFallbackNotice] = useState<string | null>(null);
   const [messages, setMessages] = useState<ChatMsg[]>([
     {
@@ -246,9 +246,10 @@ export const ShieldBot: React.FC = () => {
     return () => window.removeEventListener('keydown', onKey);
   }, [open]);
 
+  const cloudReady = Boolean((health as { cloudflare_configured?: boolean } | undefined)?.cloudflare_configured);
   const geminiCap = health?.capabilities?.gemini_ai_chatbot;
   const healthGeminiConnected = Boolean(geminiCap?.enabled && geminiCap?.connected);
-  const isGeminiMode = lastMode === 'gemini_ai' || (lastMode === null && healthGeminiConnected);
+  const isGeminiMode = lastMode === 'cloudflare' || lastMode === 'gemini_ai' || (lastMode === null && healthGeminiConnected);
 
   const sendMessage = async (textToSend?: string) => {
     const query = (textToSend ?? input).trim();
@@ -269,7 +270,7 @@ export const ShieldBot: React.FC = () => {
 
     try {
       const resp = await api.chatbot(query, language, sessionHistory);
-      const replyMode: 'gemini_ai' | 'local_faq' =
+      const replyMode = resp.source === 'cloudflare' ? 'cloudflare' :
         resp.source === 'gemini_ai' ? 'gemini_ai' : 'local_faq';
       const unavailable = Boolean((resp as { gemini_unavailable?: boolean }).gemini_unavailable);
       setLastMode(replyMode);
@@ -420,7 +421,7 @@ export const ShieldBot: React.FC = () => {
             )}
             <span>
               {lastFallbackNotice ||
-                (isGeminiMode ? t('chatbot.externalNotice') : t('chatbot.offlineNotice'))}
+                (lastMode === null && cloudReady ? 'Send a question to choose Cloudflare AI or FAQ.' : lastMode === 'cloudflare' ? 'Cloudflare AI · Do not share private details.' : isGeminiMode ? t('chatbot.externalNotice') : t('chatbot.offlineNotice'))}
             </span>
           </div>
 
@@ -449,7 +450,7 @@ export const ShieldBot: React.FC = () => {
                       m.geminiUnavailable ? 'text-amber-600 dark:text-amber-400' : 'text-cs-muted'
                     }`}
                   >
-                    {m.source === 'gemini_ai'
+                    {(m.source === 'gemini_ai' || m.source === 'cloudflare')
                       ? t('chatbot.modeLive')
                       : m.geminiUnavailable
                         ? `${t('chatbot.modeFaq')} · ${t('chatbot.geminiUnavailableShort')}`

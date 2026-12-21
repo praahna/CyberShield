@@ -41,6 +41,7 @@ from app.detection.digital_arrest_detector import analyze_digital_arrest
 from app.detection.message_scanner import scan_message
 from app.detection.risk_engine import RiskAssessment, unable_to_assess
 from app.detection.url_scanner import analyze_url
+from app.services import cloud_ai
 from app.services.audio_service import get_audio_status, transcribe_audio
 from app.services.chatbot_service import ask_shieldbot, get_gemini_status
 from app.services.ocr_service import extract_text_from_image, get_ocr_status
@@ -125,7 +126,13 @@ def health():
         model=current_app.config.get("GEMINI_MODEL", "gemini-3.5-flash-lite"),
     )
 
+    if cloud_ai.READY:
+        audio_status.update(available=bool(audio_status.get("ffmpeg_installed")),
+                            configured_model=cloud_ai.VOICE, preferred_device="Cloudflare", reason=None)
+        translation_status.update(available=True, repo_id=cloud_ai.MODEL, reason=None,
+                                  supported_pairs=[a + "->" + b for a in cloud_ai.LANG for b in cloud_ai.LANG if a != b])
     return jsonify({
+        "cloudflare_configured": cloud_ai.READY,
         "status": "ok" if db_ok else "degraded",
         "service": "CyberShield API",
         "version": "1.0.0",
@@ -154,7 +161,7 @@ def health():
                 "available": translation_status.get("available", False),
                 "repo_id": translation_status.get("repo_id"),
                 "supported_pairs": translation_status.get("supported_pairs", []),
-                "offline": True,
+                "offline": not cloud_ai.READY,
                 "reason": translation_status.get("reason"),
             },
             "qr_opencv": {"available": True},
@@ -412,8 +419,10 @@ def analyze_audio():
     target_lang = (request.form.get("target_language") or "").strip().lower()
     auto_analyze = request.form.get("analyze", "false").lower() == "true"
 
+    if cloud_ai.READY and request.headers.get("X-Cloud-Consent") != "yes":
+        return jsonify(ok=False, error="Cloud audio processing needs consent."), 400
     with temporary_upload(file, suffix=ext) as tmp_path:
-        tx_result = transcribe_audio(
+        tx_result = (cloud_ai.transcribe if cloud_ai.READY else transcribe_audio)(
             tmp_path,
             language=lang_hint,
             model_name=current_app.config.get("WHISPER_MODEL", "medium"),
@@ -449,7 +458,7 @@ def analyze_audio():
         and target_lang in {"en", "kn", "hi"}
         and tx_result.get("transcription_status") != "unreliable"
     ):
-        translation_info = translate_text(
+        translation_info = (cloud_ai.translate if cloud_ai.READY else translate_text)(
             transcript,
             source_lang=detected_lang if detected_lang in {"en", "kn", "hi"} else (lang_hint if lang_hint in {"en", "kn", "hi"} else "en"),
             target_lang=target_lang,
@@ -497,7 +506,9 @@ def translate_endpoint():
         return jsonify({"ok": False, "error": err}), 400
     src = str(payload.get("source_lang") or "en").strip().lower()
     tgt = str(payload.get("target_lang") or "en").strip().lower()
-    res = translate_text(
+    if cloud_ai.READY and request.headers.get("X-Cloud-Consent") != "yes":
+        return jsonify(ok=False, error="Cloud translation needs consent."), 400
+    res = (cloud_ai.translate if cloud_ai.READY else translate_text)(
         text,
         source_lang=src,
         target_lang=tgt,
@@ -525,6 +536,13 @@ def chatbot():
     raw_history = payload.get("history")
     history = raw_history if isinstance(raw_history, list) else []
 
+    if cloud_ai.READY:
+        if request.headers.get("X-Cloud-Consent") == "yes":
+            try:
+                return jsonify(cloud_ai.chat(message, language)), 200
+            except Exception:
+                current_app.logger.warning("Cloud chat unavailable. Using local FAQ.")
+        return jsonify(ask_shieldbot(message=message, language=language, enabled=False)), 200
     reply = ask_shieldbot(
         message=message,
         language=language,
