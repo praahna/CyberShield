@@ -11,7 +11,11 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     CYBERSHIELD_ENV=production \
     FLASK_DEBUG=false \
     PORT=5000 \
-    WEB_CONCURRENCY=1
+    WEB_CONCURRENCY=1 \
+    GUNICORN_THREADS=2 \
+    OMP_THREAD_LIMIT=1 \
+    OPENBLAS_NUM_THREADS=1 \
+    MALLOC_ARENA_MAX=2
 
 # System dependencies: Tesseract (EN/KN/HI), FFmpeg, OpenCV runtime, Indic fonts & HarfBuzz/raqm
 RUN apt-get update && apt-get install -y --no-install-recommends \
@@ -38,7 +42,6 @@ RUN pip install --upgrade pip && pip install -r requirements.txt
 
 COPY app ./app
 COPY app.py config.py ./
-COPY migrations ./migrations
 
 # Run as unprivileged user
 RUN useradd --create-home --shell /bin/bash cybershield && chown -R cybershield:cybershield /app
@@ -49,6 +52,6 @@ EXPOSE 5000
 HEALTHCHECK --interval=30s --timeout=10s --start-period=25s --retries=3 \
     CMD curl -fsS "http://127.0.0.1:${PORT}/api/health" || exit 1
 
-# Single worker by default keeps memory:// rate limiting accurate on free/small hosts.
-# Set WEB_CONCURRENCY>=2 ONLY when RATELIMIT_STORAGE_URI points to a shared Redis store.
-CMD ["sh", "-c", "gunicorn --workers ${WEB_CONCURRENCY:-1} --threads 4 --timeout 120 --bind 0.0.0.0:${PORT:-5000} app:app"]
+# Single worker with 2 threads fits Render Free (512 MB RAM / 0.1 CPU) and keeps
+# memory:// rate limiting accurate. Set WEB_CONCURRENCY>=2 ONLY with shared Redis.
+CMD ["sh", "-c", "exec gunicorn --workers ${WEB_CONCURRENCY:-1} --threads ${GUNICORN_THREADS:-2} --timeout 120 --graceful-timeout 30 --max-requests 300 --max-requests-jitter 30 --bind 0.0.0.0:${PORT:-5000} app:app"]

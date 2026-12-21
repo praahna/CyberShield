@@ -50,7 +50,6 @@ RUN python -m pip install --upgrade pip \
 
 COPY app ./app
 COPY app.py config.py ./
-COPY migrations ./migrations
 
 RUN useradd --create-home --shell /bin/bash cybershield \
     && mkdir -p /app/.cache/huggingface \

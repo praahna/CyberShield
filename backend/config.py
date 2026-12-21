@@ -122,7 +122,18 @@ class Config:
     SECRET_KEY = os.getenv("SECRET_KEY", "dev-only-change-in-production-cybershield")
     SQLALCHEMY_DATABASE_URI = _normalize_database_url(os.getenv("DATABASE_URL"))
     SQLALCHEMY_TRACK_MODIFICATIONS = False
-    SQLALCHEMY_ENGINE_OPTIONS = {"pool_pre_ping": True}
+    SQLALCHEMY_ENGINE_OPTIONS = (
+        {
+            "pool_pre_ping": True,
+            "pool_size": 2,
+            "max_overflow": 3,
+            "pool_recycle": 300,
+            # Required for Supabase / PgBouncer transaction poolers (port 6543) with psycopg3.
+            "connect_args": {"prepare_threshold": None},
+        }
+        if SQLALCHEMY_DATABASE_URI.startswith("postgresql+psycopg://")
+        else {"pool_pre_ping": True}
+    )
 
     # CORS
     ALLOWED_ORIGINS = _parse_origins(os.getenv("ALLOWED_ORIGINS"))
