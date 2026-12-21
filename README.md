@@ -147,7 +147,6 @@ See `DEPLOYMENT.md` for Render/Vercel/PostgreSQL notes and `LOCAL_HTTPS_SETUP.md
 ## Credits & Design
 
 **Design & Development:** Praahna V
-- GitHub: https://github.com/praahna
 - LinkedIn: https://www.linkedin.com/in/v-praahna-505212444/
 
 Built with open-source libraries and datasets including React, Vite, Tailwind CSS, Flask, SQLAlchemy, Chart.js, Framer Motion, Tesseract OCR, OpenCV, ReportLab, Faster Whisper, CTranslate2, and NLLB-200. All third-party packages remain subject to their respective open-source licences.
