@@ -246,7 +246,7 @@ export const ShieldBot: React.FC = () => {
     return () => window.removeEventListener('keydown', onKey);
   }, [open]);
 
-  const geminiCap = health?.capabilities.gemini_ai_chatbot;
+  const geminiCap = health?.capabilities?.gemini_ai_chatbot;
   const healthGeminiConnected = Boolean(geminiCap?.enabled && geminiCap?.connected);
   const isGeminiMode = lastMode === 'gemini_ai' || (lastMode === null && healthGeminiConnected);
 
