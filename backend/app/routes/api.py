@@ -539,7 +539,7 @@ def chatbot():
     if cloud_ai.READY:
         if request.headers.get("X-Cloud-Consent") == "yes":
             try:
-                return jsonify(cloud_ai.chat(message, language)), 200
+                return jsonify(cloud_ai.chat(message, language, history)), 200
             except Exception:
                 current_app.logger.warning("Cloud chat unavailable. Using local FAQ.")
         return jsonify(ask_shieldbot(message=message, language=language, enabled=False)), 200

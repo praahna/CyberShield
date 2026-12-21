@@ -4,6 +4,13 @@ import { Bot, Send, Trash2, X, Info, AlertTriangle } from 'lucide-react';
 import { api, extractErrorMessage } from '../services/api';
 import { useApp } from '../contexts/AppContext';
 
+const preference = 'shieldbot.live.tab.v1';
+const notices: Record<string, string[]> = {
+  en: ['Enable Live AI for this tab? Cloudflare receives your question and up to 6 recent Live messages. Leave out private details.', 'Use Live AI', 'Use FAQ', 'Live is unavailable. FAQ answered. Your next message will retry Live.', 'Live chat uses Cloudflare. Keep private details out.'],
+  kn: ['ಈ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಲೈವ್ AI ಬಳಸಬೇಕೇ? ನಿಮ್ಮ ಪ್ರಶ್ನೆ ಮತ್ತು ಹಿಂದಿನ 6 ಲೈವ್ ಸಂದೇಶಗಳು Cloudflare ಗೆ ಹೋಗುತ್ತವೆ. ಖಾಸಗಿ ಮಾಹಿತಿ ಹಂಚಬೇಡಿ.', 'ಲೈವ್ AI ಬಳಸಿ', 'FAQ ಬಳಸಿ', 'ಲೈವ್ ಲಭ್ಯವಿಲ್ಲ. FAQ ಉತ್ತರ ನೀಡಿದೆ. ಮುಂದಿನ ಪ್ರಶ್ನೆಗೆ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸುತ್ತೇವೆ.', 'ಲೈವ್ ಚಾಟ್ Cloudflare ಬಳಸುತ್ತದೆ. ಖಾಸಗಿ ಮಾಹಿತಿ ಹಂಚಬೇಡಿ.'],
+  hi: ['इस टैब में लाइव AI चालू करें? आपका सवाल और पिछले 6 लाइव संदेश Cloudflare को भेजे जाएंगे। निजी जानकारी साझा न करें।', 'लाइव AI चुनें', 'FAQ चुनें', 'लाइव उपलब्ध नहीं है। जवाब FAQ से है। अगले सवाल पर फिर कोशिश करेंगे।', 'लाइव चैट Cloudflare का उपयोग करती है। निजी जानकारी न दें।'],
+};
+
 interface ChatMsg {
   id: number;
   sender: 'user' | 'bot';
@@ -247,9 +254,25 @@ export const ShieldBot: React.FC = () => {
   }, [open]);
 
   const cloudReady = Boolean((health as { cloudflare_configured?: boolean } | undefined)?.cloudflare_configured);
+  const [consented, setConsented] = useState(() => {
+    try { return sessionStorage.getItem(preference) === 'yes'; } catch { return false; }
+  });
+  const live = cloudReady && consented;
+  const copy = notices[language] || notices.en;
+  const changeMode = () => {
+    if (loading || (!live && !window.confirm(copy[0]))) return;
+    try {
+      if (live) sessionStorage.removeItem(preference);
+      else sessionStorage.setItem(preference, 'yes');
+    } catch { /* Only keep the setting in memory if storage is blocked. */ }
+    setConsented(!live);
+    setLastMode(null);
+    setLastFallbackNotice(null);
+    setMessages(prev => prev.map(m => ({ ...m, includeInHistory: false })));
+  };
   const geminiCap = health?.capabilities?.gemini_ai_chatbot;
   const healthGeminiConnected = Boolean(geminiCap?.enabled && geminiCap?.connected);
-  const isGeminiMode = lastMode === 'cloudflare' || lastMode === 'gemini_ai' || (lastMode === null && healthGeminiConnected);
+  const isLiveMode = live || lastMode === 'gemini_ai' || (lastMode === null && healthGeminiConnected);
 
   const sendMessage = async (textToSend?: string) => {
     const query = (textToSend ?? input).trim();
@@ -257,19 +280,19 @@ export const ShieldBot: React.FC = () => {
 
     const sessionHistory: Array<{ role: 'user' | 'model'; text: string }> = messages
       .filter((m) => m.includeInHistory !== false)
-      .slice(-12)
+      .slice(-6)
       .map((m) => ({
         role: m.sender === 'user' ? 'user' : 'model',
         text: m.text,
       }));
 
-    const userMsg: ChatMsg = { id: Date.now(), sender: 'user', text: query, includeInHistory: true };
+    const userMsg: ChatMsg = { id: Date.now(), sender: 'user', text: query, includeInHistory: live };
     setMessages((prev) => [...prev, userMsg]);
     if (!textToSend) setInput('');
     setLoading(true);
 
     try {
-      const resp = await api.chatbot(query, language, sessionHistory);
+      const resp = await api.chatbot(query, language, sessionHistory, live);
       const replyMode = resp.source === 'cloudflare' ? 'cloudflare' :
         resp.source === 'gemini_ai' ? 'gemini_ai' : 'local_faq';
       const unavailable = Boolean((resp as { gemini_unavailable?: boolean }).gemini_unavailable);
@@ -285,7 +308,7 @@ export const ShieldBot: React.FC = () => {
           modelUsed: resp.model_used,
           notice: unavailable ? resp.notice : undefined,
           geminiUnavailable: unavailable,
-          includeInHistory: true,
+          includeInHistory: live && replyMode === 'cloudflare',
         },
       ]);
     } catch (err) {
@@ -370,15 +393,15 @@ export const ShieldBot: React.FC = () => {
                   </h2>
                   <span
                     className={`inline-flex items-center gap-1.5 rounded-full border px-2 py-0.5 text-[10px] font-semibold ${
-                      isGeminiMode
+                      isLiveMode
                         ? 'border-emerald-500/35 bg-emerald-500/15 text-emerald-700 dark:text-emerald-400'
                         : 'border-cs-border bg-cs-bg-secondary text-cs-muted'
                     }`}
                   >
-                    {isGeminiMode && (
+                    {isLiveMode && (
                       <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500" />
                     )}
-                    {isGeminiMode ? t('chatbot.modeLive') : t('chatbot.modeFaq')}
+                    {isLiveMode ? t('chatbot.modeLive') : t('chatbot.modeFaq')}
                   </span>
                 </div>
                 <p className="truncate text-[11px] text-cs-muted">
@@ -389,6 +412,7 @@ export const ShieldBot: React.FC = () => {
             <div className="flex shrink-0 items-center gap-1">
               <button
                 type="button"
+                disabled={loading}
                 onClick={clearChat}
                 title={t('chatbot.clear')}
                 aria-label={t('chatbot.clear')}
@@ -415,14 +439,20 @@ export const ShieldBot: React.FC = () => {
             ) : (
               <Info
                 className={`mt-0.5 h-3.5 w-3.5 shrink-0 ${
-                  isGeminiMode ? 'text-emerald-600 dark:text-emerald-400' : 'text-cs-cyan'
+                  isLiveMode ? 'text-emerald-600 dark:text-emerald-400' : 'text-cs-cyan'
                 }`}
               />
             )}
-            <span>
-              {lastFallbackNotice ||
-                (lastMode === null && cloudReady ? 'Send a question to choose Cloudflare AI or FAQ.' : lastMode === 'cloudflare' ? 'Cloudflare AI · Do not share private details.' : isGeminiMode ? t('chatbot.externalNotice') : t('chatbot.offlineNotice'))}
+            <span className="flex-1" aria-live="polite">
+              {lastFallbackNotice || (live ? (lastMode === 'local_faq' ? copy[3] : copy[4])
+                : isLiveMode ? t('chatbot.externalNotice') : t('chatbot.offlineNotice'))}
             </span>
+            {cloudReady && (
+              <button type="button" disabled={loading} onClick={changeMode}
+                className="shrink-0 rounded-lg border border-cs-border px-2 py-1 font-semibold text-cs-cyan disabled:opacity-50">
+                {live ? copy[2] : copy[1]}
+              </button>
+            )}
           </div>
 
           {/* Scrollable Messages */}

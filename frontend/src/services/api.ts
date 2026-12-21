@@ -21,16 +21,15 @@ export const apiClient = axios.create({
 });
 
 apiClient.interceptors.request.use(async config => {
-  if (!['/audio', '/translate', '/chatbot'].includes(config.url || '')) return config;
+  if (!['/audio', '/translate'].includes(config.url || '')) return config;
   const { data } = await apiClient.get('/health');
   if (!data?.cloudflare_configured) return config;
-  const chat = config.url === '/chatbot';
-  const content = chat ? 'this message' : config.url === '/audio' ? 'this audio and its transcript' : 'this text';
+  const content = config.url === '/audio' ? 'this audio and its transcript' : 'this text';
   if (window.confirm('Send ' + content + ' to Cloudflare Workers AI? Remove private details first. ' +
-      (chat ? 'Cancel to use the local FAQ.' : 'Cancel to stop.'))) {
+      'Cancel to stop.')) {
     config.headers.set('X-Cloud-Consent', 'yes');
     config.timeout = 90000;
-  } else if (!chat) {
+  } else {
     throw new Error('Cloud processing cancelled.');
   }
   return config;
@@ -132,6 +131,7 @@ export const api = {
     message: string,
     language: string,
     history: Array<{ role: 'user' | 'model'; text: string }> = [],
+    live = false,
   ) =>
     apiClient.post<{
       reply: string;
@@ -146,7 +146,10 @@ export const api = {
       adult_testing_only?: boolean;
       notice?: string;
       category?: string;
-    }>('/chatbot', { message, language, history }).then((r) => r.data),
+    }>('/chatbot', { message, language, history: live ? history : [] }, {
+      headers: live ? { 'X-Cloud-Consent': 'yes' } : {},
+      timeout: 90000,
+    }).then((r) => r.data),
 
   getQuiz: (params: { difficulty?: string; mode?: string; limit?: number; session_code?: string }) =>
     apiClient.get<{

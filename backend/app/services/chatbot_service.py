@@ -243,6 +243,17 @@ def search_local_faq(
 ) -> dict[str, Any]:
     """Match the user's question (EN/KN/HI/Hinglish/Kanglish) against all 32 reviewed FAQs."""
     faq_lang = _faq_lang_code(language)
+    phrase = query.strip(" .!?।,").casefold()
+    greeting = phrase in {"hi", "hello", "hey", "ನಮಸ್ಕಾರ", "नमस्ते"}
+    if greeting or phrase in {"thanks", "thank you", "thank you so much", "ಧನ್ಯವಾದಗಳು", "धन्यवाद", "शुक्रिया"}:
+        replies = {
+            "en": ("Hi! What would you like to check about online safety?", "You’re welcome! Stay safe online."),
+            "kn": ("ನಮಸ್ಕಾರ! ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆಯ ಬಗ್ಗೆ ಏನು ತಿಳಿಯಲು ಬಯಸುತ್ತೀರಿ?", "ಸಂತೋಷ! ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿರಿ."),
+            "hi": ("नमस्ते! ऑनलाइन सुरक्षा के बारे में क्या जानना चाहेंगे?", "आपका स्वागत है! ऑनलाइन सुरक्षित रहें।"),
+        }
+        return dict(reply=replies[faq_lang][0 if greeting else 1], category="Greeting",
+                    source="local_faq", mode="local_faq", detected_language=language,
+                    response_language=faq_lang, matched_question=None, external_ai_used=False, model_used=None)
     best_faq = None
     best_score = 0.0
 
@@ -295,27 +306,9 @@ def search_local_faq(
         }
 
     fallback_by_lang = {
-        "en": (
-            "I couldn't find an exact FAQ match for that question. Here are core safety reminders:\n"
-            "• Never share OTPs, UPI PINs, CVVs, or passwords.\n"
-            "• 'Digital arrest' calls demanding video-call detention or money are always scams.\n"
-            "• Do not install APK files from WhatsApp, Telegram, or SMS.\n"
-            "• For suspected cyber fraud in India, call **1930** or visit https://cybercrime.gov.in/."
-        ),
-        "kn": (
-            "ಆ ಪ್ರಶ್ನೆಗೆ ನಿಖರವಾದ FAQ ಉತ್ತರ ಸಿಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಈ ಮೂಲ ಸುರಕ್ಷತಾ ನಿಯಮಗಳನ್ನು ನೆನಪಿಡಿ:\n"
-            "• **OTP, UPI ಪಿನ್, CVV ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್‌ಗಳನ್ನು** ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ.\n"
-            "• ವಿಡಿಯೋ ಕಾಲ್‌ನಲ್ಲಿ **'ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್'** ಎಂದು ಬೆದರಿಸಿ ಹಣ ಕೇಳುವ ಕರೆಗಳು ಯಾವಾಗಲೂ ವಂಚನೆ.\n"
-            "• WhatsApp, Telegram ಅಥವಾ SMS ಮೂಲಕ ಬಂದ **APK ಫೈಲ್‌ಗಳನ್ನು** ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಬೇಡಿ.\n"
-            "• ಸೈಬರ್ ವಂಚನೆಗೆ **1930** ಗೆ ಕರೆ ಮಾಡಿ ಅಥವಾ https://cybercrime.gov.in/ ಗೆ ಭೇಟಿ ನೀಡಿ."
-        ),
-        "hi": (
-            "उस प्रश्न का सटीक FAQ उत्तर नहीं मिला। कृपया ये मुख्य सुरक्षा नियम याद रखें:\n"
-            "• **OTP, UPI पिन, CVV या पासवर्ड** कभी किसी से साझा न करें।\n"
-            "• वीडियो कॉल पर **'डिजिटल अरेस्ट'** की धमकी और पैसे की मांग हमेशा धोखाधड़ी होती है।\n"
-            "• WhatsApp, Telegram या SMS से मिली **APK फ़ाइलें** कभी इंस्टॉल न करें।\n"
-            "• भारत में साइबर धोखाधड़ी की रिपोर्ट के लिए **1930** पर कॉल करें या https://cybercrime.gov.in/ पर जाएं।"
-        ),
+        "en": "I’m here to help you stay safe online. I can’t answer that from my FAQs, but I can help with suspicious links, scams or account safety. What would you like to check?",
+        "kn": "ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆಯ ಬಗ್ಗೆ ಸಹಾಯ ಮಾಡಲು ನಾನಿದ್ದೇನೆ. ಈ ಪ್ರಶ್ನೆಗೆ ನನ್ನ ಬಳಿ ಸಿದ್ಧ ಉತ್ತರವಿಲ್ಲ. ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್, ವಂಚನೆ ಅಥವಾ ಖಾತೆಯ ಸುರಕ್ಷತೆಯ ಬಗ್ಗೆ ಕೇಳಬಹುದು.",
+        "hi": "मैं ऑनलाइन सुरक्षा में आपकी मदद कर सकता हूँ। मेरे पास इस सवाल का तैयार जवाब नहीं है। क्या आप किसी संदिग्ध लिंक, धोखाधड़ी या खाते की सुरक्षा के बारे में पूछना चाहेंगे?",
     }
     return {
         "reply": fallback_by_lang.get(faq_lang, fallback_by_lang["en"]),
