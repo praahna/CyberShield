@@ -149,7 +149,12 @@ export const HomePage: React.FC = () => {
       .getStatistics('all', 'real', 'all')
       .then((res) => {
         if (!active) return;
-        setStats(res);
+        if (!res?.totals) {
+  setStats(null);
+  setStatsError(true);
+  return;
+}
+setStats(res);
       })
       .catch(() => {
         if (!active) return;
