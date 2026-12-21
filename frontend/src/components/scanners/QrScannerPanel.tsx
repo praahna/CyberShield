@@ -1,3 +1,4 @@
+import jsQR from 'jsqr';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
@@ -45,7 +46,9 @@ export const QrScannerPanel: React.FC = () => {
   const [result, setResult] = useState<RiskAssessment | null>(null);
   const [error, setError] = useState<string | null>(null);
 
+  const generation = useRef(0);
   const stopCamera = useCallback(() => {
+    generation.current++;
     if (intervalRef.current) {
       window.clearInterval(intervalRef.current);
       intervalRef.current = null;
@@ -67,30 +70,42 @@ export const QrScannerPanel: React.FC = () => {
     };
   }, [stopCamera]);
 
-  const sendFrameToOpenCv = useCallback(async () => {
+  const scanFrame = useCallback(() => {
     const video = videoRef.current;
-    if (!video || video.readyState < 2) return;
+    if (!video || video.readyState < 2 || !video.videoWidth || !video.videoHeight) return;
     const canvas = document.createElement('canvas');
-    canvas.width = video.videoWidth;
-    canvas.height = video.videoHeight;
-    const ctx = canvas.getContext('2d');
-    if (!ctx) return;
-    ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
-
-    canvas.toBlob(async (blob) => {
-      if (!blob) return;
-      try {
-        const res = await api.decodeQr(blob, 'frame.png');
-        if (res.ok && res.payload) {
-          setDecoded(res);
-          stopCamera();
-          setError(null);
-        }
-      } catch {
-        // Keep scanning quietly until a QR code enters the frame
-      }
-    }, 'image/png');
-  }, [stopCamera]);
+    const scale = Math.min(1, 960 / Math.max(video.videoWidth, video.videoHeight));
+    const width = canvas.width = Math.round(video.videoWidth * scale);
+    const height = canvas.height = Math.round(video.videoHeight * scale);
+    try {
+      const ctx = canvas.getContext('2d');
+      if (!ctx) throw new Error('Canvas unavailable');
+      ctx.drawImage(video, 0, 0, width, height);
+      const code = jsQR(ctx.getImageData(0, 0, width, height).data, width, height);
+      const payload = code?.data.trim();
+      if (!payload) return;
+      const payment = /^upi:\/\/pay[?]/i.test(payload);
+      const url = /^https?:\/\//i.test(payload);
+      const fields = new URLSearchParams(payload.slice(payload.indexOf('?') + 1));
+      setDecoded({
+        ok: true, payload,
+        qr_type: payment ? 'upi' : url ? 'url' : 'text',
+        qr_type_label: url ? 'Website URL' : 'Text',
+        upi_details: payment ? {
+          payee_address: fields.get('pa') || '',
+          payee_name: fields.get('pn') || '',
+          amount: fields.get('am') || '',
+          currency: fields.get('cu') || 'INR',
+          transaction_note: fields.get('tn') || '',
+        } : undefined,
+      });
+      stopCamera();
+      setError(null);
+    } catch {
+      stopCamera();
+      setError(t('scanUi.qrDecodeErr'));
+    }
+  }, [stopCamera, t]);
 
   const startCamera = async (mode: 'environment' | 'user' = facingMode) => {
     setError(null);
@@ -103,19 +118,26 @@ export const QrScannerPanel: React.FC = () => {
       return;
     }
 
+    const id = generation.current;
     try {
       const stream = await navigator.mediaDevices.getUserMedia({
-        video: { facingMode: { ideal: mode } },
+        video: { facingMode: { ideal: mode }, width: { ideal: 1280 }, height: { ideal: 720 } },
         audio: false,
       });
+      if (generation.current !== id || !videoRef.current) {
+        stream.getTracks().forEach(track => track.stop());
+        return;
+      }
       streamRef.current = stream;
       if (videoRef.current) {
         videoRef.current.srcObject = stream;
         await videoRef.current.play();
       }
+      if (generation.current !== id) return;
       setCameraActive(true);
-      intervalRef.current = window.setInterval(sendFrameToOpenCv, 1300);
+      intervalRef.current = window.setInterval(scanFrame, 400);
     } catch {
+      if (generation.current !== id) return;
       setError(t('scanUi.qrCamDenied'));
       stopCamera();
     }
@@ -129,6 +151,7 @@ export const QrScannerPanel: React.FC = () => {
 
   const handleUpload = async (file: File | null) => {
     if (!file) return;
+    stopCamera();
     setError(null);
     setDecoded(null);
     setResult(null);
@@ -243,7 +266,7 @@ export const QrScannerPanel: React.FC = () => {
             cameraActive ? 'block' : 'hidden'
           } relative overflow-hidden rounded-2xl border border-cs-cyan/40 bg-black`}
         >
-          <video ref={videoRef} playsInline muted className="mx-auto max-h-80 w-full object-cover" />
+          <video ref={videoRef} playsInline muted className="mx-auto max-h-80 w-full object-contain" />
           <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
             <div className="h-44 w-44 rounded-2xl border-2 border-cyan-400/70 shadow-[0_0_0_9999px_rgba(0,0,0,0.3)]" />
           </div>
